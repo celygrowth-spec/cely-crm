@@ -337,7 +337,7 @@
  },
  {
   "id": 890,
-  "noteLinkedin": "Bonjour {{firstName}}, AVISIA défend un cloud souverain « centrée sur la protection des données les plus sensibles ». Curieuse : vos agents juridique et finance anonymisent-ils avant le LLM ?",
+  "noteLinkedin": "Bonjour {{firstName}}, AVISIA défend un cloud souverain « centrée sur la protection des données les plus sensibles ». Curieuse : vos agents juridique et finance anonymisent-ils en amont ?",
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous déployez un agent juridique ou finance chez un client, les contrats et données financières partent-ils au LLM tels quels ? Ou le client exige-t-il qu'on retire noms et montants avant ? J'essaie de comprendre comment les cabinets de conseil IA gèrent ça en vrai.",
   "accrocheEmail": "Dans Maddyness, AVISIA décrit un cloud souverain « centrée sur la protection des données les plus sensibles ». Même logique pour vos agents juridique et finance : pseudonymiser localement avant le LLM, réinsérer au retour. Comment vos clients traitent-ils ce point ?",
   "objetEmail": "AVISIA, agents juridique et données sensibles"
@@ -502,5 +502,187 @@
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : techniquement, dans les agents que vous construisez, y a-t-il une étape qui retire les données personnelles avant l'appel au LLM, puis les réinsère ? Ou est-ce traité au cas par cas, client par client ? J'essaie de comprendre comment les équipes data des cabinets IA gèrent ça en vrai.",
   "accrocheEmail": "Hymaïa recrute des Agent Builders et forme à Claude Code. Une étape de pseudonymisation locale, réversible au retour, peut se brancher dans vos agents dès qu'ils lisent des données personnelles. Comment le gérez-vous aujourd'hui ?",
   "objetEmail": "Hymaïa, agents et données personnelles"
+ },
+ {
+  "id": 886,
+  "noteLinkedin": "Bonjour {{firstName}}, « le problème n’est pas l’IA elle-même », dites-vous dans le rapport JEMS 2026. Curieuse : chez vos clients bancaires, les données nominatives freinent-elles ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans la course aux POC IA dont parlait votre tribune, combien butent sur les données nominatives chez vos clients banque ? Et quand ça passe, comment l'environnement est-il adapté : anonymisation, modèle interne, périmètre réduit ? J'essaie de comprendre comment les ESN data gèrent ça en vrai.",
+  "accrocheEmail": "Votre tribune de novembre sur la course aux POC IA rejoint un constat fréquent : chez les clients bancaires, le POC bute souvent sur les données nominatives. Une pseudonymisation locale et réversible lève ce frein avant le modèle. Le constatez-vous chez JEMS ?",
+  "objetEmail": "JEMS, POC IA et données nominatives"
+ },
+ {
+  "id": 887,
+  "noteLinkedin": "Bonjour {{firstName}}, JEMS rappelait le 14 décembre que la production IA exige « sécurité, traçabilité, supervision ». Curieuse : et les données clients dans ces projets ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un projet comme l'interface conversationnelle d'Artelia, quand le patrimoine documentaire contient contrats et rapports clients, les noms et montants partent-ils au modèle ? Ou sont-ils retirés avant ? J'essaie de comprendre comment les ESN data et IA gèrent ça en vrai.",
+  "accrocheEmail": "JEMS le rappelait le 14 décembre : la production IA exige « disponibilité des données, sécurité, traçabilité, supervision ». Quand un cas d'usage touche des contrats ou dossiers clients, une pseudonymisation locale et réversible le rend industrialisable. Comment le traitez-vous ?",
+  "objetEmail": "JEMS, IA en production et documents clients"
+ },
+ {
+  "id": 882,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre nomination à la tête de Keyrus France. Curieuse : chez vos clients réglementés, les données nominatives freinent-elles les projets IA ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : l'article Keyrus sur Claude Explore demande « qui décide de ce que voient nos collègues quand l'outil change ses règles du jour au lendemain ? ». Chez vos clients banque ou santé, qui décide de ce que voit le modèle ? Anonymisation avant, environnement dédié, ou règles d'usage ? J'essaie de comprendre comment les ESN data gèrent ça en vrai.",
+  "accrocheEmail": "Vous prenez la direction de Keyrus France avec la mission de transformer les offres à l'ère de l'IA. Chez les clients réglementés, une pseudonymisation locale et réversible avant Claude ou Mistral lève le frein des données nominatives. Est-ce un blocage fréquent ?",
+  "objetEmail": "Keyrus France et clients réglementés"
+ },
+ {
+  "id": 883,
+  "noteLinkedin": "Bonjour {{firstName}}, vous présentez le HOM™ comme un système pour que les humains « retain control ». Curieuse : chez vos clients, que contrôle-t-on des données envoyées au LLM ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Keyrus écrit que dès qu'une application « touche des données sensibles », elle passe dans l'environnement du client. Chez vos clients banque et assurance soumis à DORA, est-ce suffisant, ou retirent-ils aussi les noms avant le modèle ? J'essaie de comprendre comment les ESN data gèrent ça en vrai.",
+  "accrocheEmail": "Vous présentez le HOM™ comme un système pour que les humains « retain control » de l'IA. Garder la main, c'est aussi ne pas envoyer de noms clients au LLM : une pseudonymisation locale et réversible le permet. Comment vos clients réglementés l'abordent-ils ?",
+  "objetEmail": "Keyrus, HOM et données clients"
+ },
+ {
+  "id": 884,
+  "noteLinkedin": "Bonjour {{firstName}}, vous parlez de passer « de pilotes prometteurs à des solutions fiables ». Curieuse : en banque ou santé, les données nominatives bloquent-elles ce passage ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un pilote IA chez un client banque ou santé doit passer en production, à quel moment les données nominatives deviennent-elles le blocage ? Et que font vos équipes : anonymisation, environnement client, réduction du périmètre ? J'essaie de comprendre comment les ESN gèrent ça en vrai.",
+  "accrocheEmail": "Vous parlez de passer « de pilotes prometteurs à des solutions fiables ». Chez les clients banque ou santé, ce passage bloque souvent sur les données nominatives : une pseudonymisation locale et réversible, intégrable à vos projets, le facilite. Le constatez-vous aussi ?",
+  "objetEmail": "Keyrus, des pilotes à la production"
+ },
+ {
+  "id": 885,
+  "noteLinkedin": "Bonjour {{firstName}}, « nous gouvernons les agents », disiez-vous à Adopt AI avec Finaxy. Curieuse : gouverner ce que l'agent voit des données d'assurés, est-ce un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez un courtier comme Finaxy, quand un agent lit les fichiers des assureurs en complémentaire santé collective, les données d'assurés passent-elles en clair au modèle ? Ou la couche d'abstraction entre applications et modèles filtre-t-elle aussi ces données ? J'essaie de comprendre comment les équipes tech advisory gèrent ça en vrai.",
+  "accrocheEmail": "« Ce sont les agents qui développent, et nous gouvernons les agents », disiez-vous à Adopt AI. Gouverner, c'est aussi choisir ce que l'agent voit : pseudonymiser localement les données d'assurés avant le modèle. Comment le gérez-vous chez vos clients courtiers ?",
+  "objetEmail": "Finaxy, agents et données d'assurés"
+ },
+ {
+  "id": 888,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu vos trente agents IA pour Adviso Partners en M&A. Curieuse : un pacte d'associés y passe-t-il en clair dans Claude, ou l'anonymisez-vous avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur des dossiers M&A ou private equity sous NDA, quand vos agents passent par Claude, vos clients acceptent-ils que noms de sociétés et montants partent au modèle ? Ou faut-il les masquer, comme chez Doxallia où tout tourne sur l'infrastructure du client ? J'essaie de comprendre comment les agences IA gèrent ça en vrai.",
+  "accrocheEmail": "Vos trente agents pour Adviso Partners traitent des dossiers M&A. Une pseudonymisation locale et réversible (« Société A, Client B ») permet de les passer dans Claude sans nom ni montant réels. Comment vos clients M&A et private equity abordent-ils ce point ?",
+  "objetEmail": "Koïno, agents M&A et confidentialité"
+ },
+ {
+  "id": 889,
+  "noteLinkedin": "Bonjour {{firstName}}, Koïno forme aussi juristes et directions juridiques à l'IA. Curieuse : vos clients mettent-ils de vrais dossiers dans Claude, ou les anonymisent-ils avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous cadrez un projet IA avec une direction juridique ou un fonds, la question « puis-je mettre ce dossier dans Claude ? » arrive-t-elle tôt ? Et que leur répondez-vous : anonymisation manuelle, infrastructure client, ou périmètre limité ? J'essaie de comprendre comment les agences IA gèrent ça en vrai.",
+  "accrocheEmail": "Koïno forme juristes et directions juridiques à l'IA et cadre leurs projets. Pour qu'ils travaillent sur leurs vrais dossiers, une pseudonymisation locale et réversible avant Claude garde le secret côté client. Comment répondez-vous aujourd'hui à cette question ?",
+  "objetEmail": "Koïno, juristes et vrais dossiers"
+ },
+ {
+  "id": 894,
+  "noteLinkedin": "Bonjour {{firstName}}, La Javaness a déployé un socle souverain d'IA générative pour un ministère. Curieuse : quand un client veut un modèle externe, que deviennent ses données ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez vos clients publics, bancaires ou assureurs, quand le socle souverain ne suffit pas et qu'un modèle externe est meilleur, que deviennent les données nominatives ? Retirées avant l'appel, ou le cas d'usage reste-t-il en interne ? J'essaie de comprendre comment les intégrateurs souverains gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez sécurisé et déployé un socle souverain d'IA générative pour le ministère de la Transition énergétique. Quand un client veut aussi un modèle externe, une pseudonymisation locale et réversible garde les données nominatives chez lui. Ce cas se présente-t-il ?",
+  "objetEmail": "La Javaness, socle souverain et modèles externes"
+ },
+ {
+  "id": 892,
+  "noteLinkedin": "Bonjour {{firstName}}, Mister IA forme 1 000 notaires avec la Chambre de Paris. Curieuse : après la formation, osent-ils mettre un vrai acte dans Claude ou ChatGPT ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : après vos formations, les notaires et avocats vous demandent-ils si un vrai acte ou une vraie pièce peut aller dans Claude ou ChatGPT ? Et que leur répondez-vous : anonymisation à la main, licence entreprise, ou interdiction ? J'essaie de comprendre comment les formateurs IA du droit gèrent ça en vrai.",
+  "accrocheEmail": "Avec 1 000 notaires formés avec la Chambre de Paris, la question suivante est souvent : puis-je mettre un vrai acte dans Claude ? Une pseudonymisation locale et réversible y répond. Que conseillez-vous aujourd'hui aux notaires sur ce point ?",
+  "objetEmail": "notaires, Claude et vrais actes"
+ },
+ {
+  "id": 893,
+  "noteLinkedin": "Bonjour {{firstName}}, Mister IA connecte Claude à Légifrance et Word « dans le respect du secret professionnel ». Curieuse : les pièces clients y partent-elles anonymisées ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un cabinet que vous équipez de Claude connecté à Word veut travailler sur une vraie pièce client, comment le secret professionnel est-il tenu en pratique ? Paramétrage RGPD, anonymisation manuelle, ou pièces exclues ? J'essaie de comprendre comment les intégrateurs IA du droit gèrent ça en vrai.",
+  "accrocheEmail": "Mister IA connecte Claude à Légifrance et à Word pour des avocats, « dans le respect du secret professionnel ». Une pseudonymisation locale, réversible au retour, permet d'y envoyer de vraies pièces clients. Comment vos cabinets clients procèdent-ils aujourd'hui ?",
+  "objetEmail": "Claude, Word et secret professionnel"
+ },
+ {
+  "id": 900,
+  "noteLinkedin": "Bonjour {{firstName}}, SQLI écrit que la sécurité « ne viendra pas des modèles, mais du harnais ». Curieuse : côté données d'assurés, que met ce harnais avant Claude Code ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un projet comme l'application santé de votre client mutualiste, quand Claude Code ou un autre modèle touche des données réelles d'assurés (tests, specs, logs), sont-elles anonymisées avant ? Ou l'équipe travaille-t-elle uniquement sur des données fictives ? J'essaie de comprendre comment les ESN gèrent ça en vrai.",
+  "accrocheEmail": "SQLI l'écrit : la sécurité « ne viendra pas des modèles, mais du harnais ». Côté données, même logique : une pseudonymisation locale et réversible avant Claude Code, sur vos comptes assurance santé. Comment ce point est-il traité aujourd'hui ?",
+  "objetEmail": "SQLI, le harnais et les données d'assurés"
+ },
+ {
+  "id": 901,
+  "noteLinkedin": "Bonjour {{firstName}}, vos équipes utilisent Claude Code jusque chez un assureur santé. Curieuse : dans votre delivery augmentée, les données d'assurés sont-elles masquées avant le modèle ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans une delivery augmentée par l'IA chez un client santé, quand une spec, un jeu de test ou un log contient des données d'assurés, comment évitez-vous qu'elles partent au modèle ? Règle d'équipe, données fictives, ou masquage automatique ? J'essaie de comprendre comment les directions delivery des ESN gèrent ça en vrai.",
+  "accrocheEmail": "Vos équipes utilisent Claude Code jusque chez un assureur santé, et SQLI place la sécurité dans « le harnais ». Une pseudonymisation locale, réversible, avant chaque appel au modèle peut devenir un standard de delivery réglementée. Comment le gérez-vous aujourd'hui ?",
+  "objetEmail": "SQLI, delivery augmentée et données santé"
+ },
+ {
+  "id": 873,
+  "noteLinkedin": "Bonjour {{firstName}}, Saegus déploie Claude avec « Claude Runway » et publie sur la souveraineté IA. Curieuse : vos clients réglementés y envoient-ils des données nominatives ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans vos déploiements Claude Runway, quand un client banque, assurance ou santé veut travailler sur des documents nominatifs, que se passe-t-il ? Feu vert, anonymisation avant, ou cas d'usage écarté ? Votre livre blanc parle de passer « du débat à la décision », d'où ma question. J'essaie de comprendre comment les cabinets IA gèrent ça en vrai.",
+  "accrocheEmail": "Vous déployez Claude chez vos clients avec « Claude Runway » et avez publié sur la souveraineté IA. Une pseudonymisation locale et réversible, avant l'envoi à Claude, ouvre ce programme aux clients réglementés. Comment ces clients abordent-ils leurs données aujourd'hui ?",
+  "objetEmail": "Claude Runway et clients réglementés"
+ },
+ {
+  "id": 874,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu « Claude Runway » et votre livre blanc sur la souveraineté IA. Curieuse : chez vos clients, la donnée nominative bloque-t-elle des cas d'usage ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos clients cherchent du temps gagné et « de la charge mentale en moins » avec des agents, combien de cas d'usage s'arrêtent parce que les documents contiennent des noms de clients ou de salariés ? Et comment les traitez-vous ? J'essaie de comprendre comment les cabinets IA gèrent ça en vrai.",
+  "accrocheEmail": "Votre programme « Claude Runway » et votre livre blanc sur la souveraineté IA touchent un même point : ce que l'on peut envoyer à Claude. Une pseudonymisation locale et réversible permet d'y passer des documents nominatifs. Comment vos clients tranchent-ils aujourd'hui ?",
+  "objetEmail": "Saegus, Claude Runway et souveraineté"
+ },
+ {
+  "id": 875,
+  "noteLinkedin": "Bonjour {{firstName}}, entre démo et service, « il y a un écart que peu savent franchir », disiez-vous. Curieuse : en banque, cet écart tient-il aux données clients ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un projet comme Mon Coach IA ou d'autres chez vos clients bancaires, quand l'IA doit traiter de vraies données clients, comment franchissez-vous l'écart : modèle souverain, anonymisation avant le modèle, ou périmètre réduit ? J'essaie de comprendre comment les ESN bancaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous parlez de l'écart entre une démo d'IA et un service utilisé chaque semaine. Dans la banque, cet écart tient souvent aux données clients : une pseudonymisation locale et réversible, intégrée aux projets, aide à le franchir. Est-ce aussi votre constat ?",
+  "objetEmail": "Sopra Steria, de la démo au service"
+ },
+ {
+  "id": 876,
+  "noteLinkedin": "Bonjour {{firstName}}, l'enjeu est de déployer l'IA « dans des environnements critiques », disiez-vous en juin. Curieuse : comment y protégez-vous les données avant le modèle ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez vos clients banque, défense ou secteur public, quand un cas d'usage IA doit lire des données sensibles, la protection repose-t-elle sur l'hébergement souverain (Mistral, Curiosity), ou aussi sur un retrait des données avant le modèle ? J'essaie de comprendre comment les directions techniques des ESN gèrent ça en vrai.",
+  "accrocheEmail": "Vous disiez en juin que l'enjeu est de déployer l'IA « dans des environnements critiques ». Une pseudonymisation locale et réversible, qui retire les données sensibles avant le modèle, complète l'hébergement souverain. Est-ce un besoin chez vos clients ?",
+  "objetEmail": "Sopra Steria, IA et environnements critiques"
+ },
+ {
+  "id": 905,
+  "noteLinkedin": "Bonjour {{firstName}}, « l'IA crée de la valeur le jour où elle transforme les métiers », disiez-vous. Curieuse : chez vos clients bretons, la confidentialité des données freine-t-elle ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Le Poool et la French Tech Rennes, quand une entreprise bretonne veut passer un vrai dossier client dans l'IA, est-ce la confidentialité des données qui la retient ? Et que lui conseillez-vous ? J'essaie de comprendre comment les ESN gèrent ça en vrai.",
+  "accrocheEmail": "Vous ouvrez aux entreprises bretonnes votre expérience de l'industrialisation de l'IA, là où « la sécurité des données est clé ». Une pseudonymisation locale et réversible, avant le modèle, répond à ce point. Est-ce une question fréquente dans ces échanges ?",
+  "objetEmail": "Sopra Steria Bretagne et sécurité des données"
+ },
+ {
+  "id": 865,
+  "noteLinkedin": "Bonjour {{firstName}}, vous pilotez l'équipe IA de Wavestone, où l'IA pèse 17 % du CA. Curieuse : chez vos clients bancaires, des dossiers nominatifs partent-ils aux copilotes ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez vos clients banque, assurance ou secteur public, quand un métier veut passer un dossier client dans Microsoft 365 Copilot ou Gemini, les données nominatives sont-elles retirées avant ? Ou la gouvernance se contente-t-elle de règles d'usage ? J'essaie de comprendre comment les cabinets de conseil gèrent ça en vrai.",
+  "accrocheEmail": "Vous pilotez l'équipe IA de Wavestone, dont 17 % du chiffre d'affaires vient désormais de l'IA. Pour vos clients bancaires, une pseudonymisation locale et réversible permet d'envoyer les dossiers aux copilotes sans données nominatives. Comment le traitent-ils aujourd'hui ?",
+  "objetEmail": "Wavestone, copilotes et dossiers bancaires"
+ },
+ {
+  "id": 866,
+  "noteLinkedin": "Bonjour {{firstName}}, avec « Lead the shift », 17 % du CA de Wavestone vient de l'IA. Curieuse : chez vos clients banque et public, le secret des données freine-t-il les copilotes ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans vos missions banque et secteur public, à quel point la confidentialité des données clients limite-t-elle l'usage des copilotes ? Est-ce un frein qui ralentit le passage à l'échelle, ou un sujet déjà réglé par la gouvernance ? J'essaie de comprendre comment les cabinets de conseil gèrent ça en vrai.",
+  "accrocheEmail": "Avec « Lead the shift », 17 % de votre chiffre d'affaires vient de l'IA. En banque et secteur public, le secret des données revient à chaque copilote : une pseudonymisation locale et réversible le traite avant le modèle. Est-ce un frein récurrent ?",
+  "objetEmail": "Wavestone, Lead the shift et données"
+ },
+ {
+  "id": 867,
+  "noteLinkedin": "Bonjour {{firstName}}, votre AI Cyber Benchmark : 88 % gouvernent l'IA, 8 % relient ses journaux au SOC. Curieuse : contrôler ce qui part vers le modèle, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez les organisations de votre benchmark, le contrôle des données envoyées aux systèmes d'IA se fait-il en amont (filtrage, anonymisation), ou plutôt a posteriori via les journaux ? Et lequel des deux vos clients privilégient-ils ? J'essaie de comprendre comment les équipes cyber gèrent ça en vrai.",
+  "accrocheEmail": "Votre AI Cyber Benchmark 2026 montre que 88 % des organisations gouvernent l'IA, mais 8 % seulement relient ses journaux au SOC. Contrôler en amont ce qui part vers le modèle, par une pseudonymisation locale et réversible, complète la détection. Vos clients y pensent-ils ?",
+  "objetEmail": "AI Cyber Benchmark et données envoyées"
+ },
+ {
+  "id": 868,
+  "noteLinkedin": "Bonjour {{firstName}}, Wavestone a modernisé les applications d'une grande banque avec l'IA agentique. Curieuse : chez ces clients, les données clients bloquent-elles les cas d'usage ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez vos clients banque et assurance, quand un cas d'usage d'IA générative doit lire des données clients ou d'assurés, qu'est-ce qui décide du feu vert ? La DPO, la sécurité, l'hébergement du modèle ? Et l'anonymisation en amont fait-elle partie de la réponse ? J'essaie de comprendre comment les cabinets de conseil financiers gèrent ça en vrai.",
+  "accrocheEmail": "Wavestone modernise les applications d'une grande banque avec l'IA agentique et étudie l'IA générative en assurance. Chez ces clients, chaque cas d'usage bute sur les données clients : une pseudonymisation locale et réversible lève ce frein. Le constatez-vous aussi ?",
+  "objetEmail": "Wavestone, IA générative et assurance"
+ },
+ {
+  "id": 398,
+  "noteLinkedin": "Bonjour, nous étions tous deux inscrits à Transformations du droit. Curieuse : anonymiser vos documents avant ChatGPT ou Claude, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci pour la connexion ! Vraie question : quand vous voulez utiliser ChatGPT, Claude ou Copilot sur un dossier, l'anonymisation des pièces (noms, montants, identifiants), c'est un problème concret pour vous ? Ou vous évitez simplement ces outils sur les documents sensibles ? J'essaie de comprendre comment les juristes gèrent ça en vrai.",
+  "accrocheEmail": "Nous étions tous deux inscrits au séminaire Transformations du droit. Pour utiliser ChatGPT, Claude ou Copilot sur des documents confidentiels, une pseudonymisation locale remplace les noms par « Société A, Client B » avant l'envoi. Est-ce un usage qui vous parle ?",
+  "objetEmail": "Transformations du droit et IA générative"
+ },
+ {
+  "id": 400,
+  "noteLinkedin": "Bonjour, nous étions tous deux inscrits à Transformations du droit. Curieuse : anonymiser vos documents avant ChatGPT ou Claude, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci pour la connexion ! Vraie question : quand vous voulez utiliser ChatGPT, Claude ou Copilot sur un dossier, l'anonymisation des pièces (noms, montants, identifiants), c'est un problème concret pour vous ? Ou vous évitez simplement ces outils sur les documents sensibles ? J'essaie de comprendre comment les juristes gèrent ça en vrai.",
+  "accrocheEmail": "Nous étions tous deux inscrits au séminaire Transformations du droit. Pour utiliser ChatGPT, Claude ou Copilot sur des documents confidentiels, une pseudonymisation locale remplace les noms par « Société A, Client B » avant l'envoi. Est-ce un usage qui vous parle ?",
+  "objetEmail": "Transformations du droit et IA générative"
+ },
+ {
+  "id": 401,
+  "noteLinkedin": "Bonjour, nous étions tous deux inscrits à Transformations du droit. Curieuse : anonymiser vos documents avant ChatGPT ou Claude, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci pour la connexion ! Vraie question : quand vous voulez utiliser ChatGPT, Claude ou Copilot sur un dossier, l'anonymisation des pièces (noms, montants, identifiants), c'est un problème concret pour vous ? Ou vous évitez simplement ces outils sur les documents sensibles ? J'essaie de comprendre comment les juristes gèrent ça en vrai.",
+  "accrocheEmail": "Nous étions tous deux inscrits au séminaire Transformations du droit. Pour utiliser ChatGPT, Claude ou Copilot sur des documents confidentiels, une pseudonymisation locale remplace les noms par « Société A, Client B » avant l'envoi. Est-ce un usage qui vous parle ?",
+  "objetEmail": "Transformations du droit et IA générative"
+ },
+ {
+  "id": 402,
+  "noteLinkedin": "Bonjour, nous étions tous deux inscrits à Transformations du droit. Curieuse : anonymiser vos documents avant ChatGPT ou Claude, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci pour la connexion ! Vraie question : quand vous voulez utiliser ChatGPT, Claude ou Copilot sur un dossier, l'anonymisation des pièces (noms, montants, identifiants), c'est un problème concret pour vous ? Ou vous évitez simplement ces outils sur les documents sensibles ? J'essaie de comprendre comment les juristes gèrent ça en vrai.",
+  "accrocheEmail": "Nous étions tous deux inscrits au séminaire Transformations du droit. Pour utiliser ChatGPT, Claude ou Copilot sur des documents confidentiels, une pseudonymisation locale remplace les noms par « Société A, Client B » avant l'envoi. Est-ce un usage qui vous parle ?",
+  "objetEmail": "Transformations du droit et IA générative"
  }
 ]
