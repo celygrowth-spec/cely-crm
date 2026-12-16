@@ -44,6 +44,11 @@ for i, r in enumerate(d):
     att = f"À l'attention de {pr} {nm}, {r.get('poste','')}".strip(', ') if gen and nm else ''
     note = o.get('noteLinkedin', '')
     if not pr: note = note.replace('Bonjour {{firstName}},', 'Bonjour,'); o['vraieQuestion'] = o.get('vraieQuestion','').replace('Merci {{firstName}} pour', 'Merci pour')
+    for k in ('noteLinkedin','vraieQuestion','accrocheEmail','objetEmail'):
+        v = (note if k == 'noteLinkedin' else o.get(k, '')) or ''
+        v = v.replace('{{firstName}}', pr).replace('{{ firstName }}', pr).replace('{{companyName}}', r['entreprise'])
+        if k == 'noteLinkedin': note = v
+        else: o[k] = v
     flag = ''
     t = (r.get('qualif_commentaire','') + ' ' + r.get('statut_verification','')).lower()
     if 'à vérifier' in t or 'a verifier' in t: flag = 'oui'
