@@ -1,0 +1,177 @@
+[
+ {
+  "id": 842,
+  "noteLinkedin": "Bonjour {{firstName}}, ENGIE teste Copilot et défend une IA responsable. Curieuse : anonymiser contrats et dossiers d'éthique avant l'IA, est-ce un sujet pour votre direction ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos équipes juridique et éthique veulent passer un contrat ou un dossier de compliance dans Copilot, les noms des contreparties et les montants, c'est un frein concret ? Ou ces documents restent-ils simplement hors de l'IA ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "ENGIE teste Copilot et revendique une IA responsable au service des collaborateurs. Côté juridique et éthique, une pseudonymisation locale retire contreparties et montants des contrats avant l'envoi au modèle. Vos équipes utilisent-elles déjà l'IA sur ces dossiers ?",
+  "objetEmail": "ENGIE, Copilot et les contrats sensibles"
+ },
+ {
+  "id": 806,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre pitch Disrupt AI sur la conformité face à une réglementation mouvante. Curieuse : anonymiser les données d'abonnés avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : à Eau de Paris, quand une équipe veut utiliser Copilot ou une IA interne sur des données d'abonnés ou des plans de réseau, qui décide de ce qui peut partir au modèle ? L'anonymisation se fait-elle en amont, ou ces données restent-elles hors IA ? J'essaie de comprendre comment les CDO gèrent ça en vrai.",
+  "accrocheEmail": "Votre pitch à Disrupt AI portait sur la conformité dans un cadre réglementaire mouvant. Pseudonymiser localement les données d'abonnés avant tout modèle reste valable quand l'AI Act ou le RGPD évoluent. Comment Eau de Paris traite-t-il ce point aujourd'hui ?",
+  "objetEmail": "Eau de Paris, conformité et IA"
+ },
+ {
+  "id": 767,
+  "noteLinkedin": "Bonjour {{firstName}}, Edenred multiplie par six ses investissements data et IA. Curieuse : anonymiser données de paiement et de salariés avant Copilot ou l'IA interne, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une équipe Edenred veut faire analyser des données de paiement ou de salariés bénéficiaires par un LLM (Copilot ou votre plateforme Databricks), l'anonymisation se fait-elle en amont, ou ces cas d'usage sont-ils bloqués par la gouvernance ? J'essaie de comprendre comment les responsables gouvernance IA gèrent ça en vrai.",
+  "accrocheEmail": "Edenred multiplie par six ses investissements data et IA d'ici 2028. Quand l'IA touche des données de paiement ou de salariés, une pseudonymisation locale, hors ligne, peut les retirer avant Copilot ou votre plateforme interne. Ces cas d'usage sont-ils freinés aujourd'hui ?",
+  "objetEmail": "Edenred, gouvernance IA et données de paiement"
+ },
+ {
+  "id": 769,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le 1er prix Data & AI pour la maintenance prédictive du Transgabonais. Curieuse : anonymiser contrats et données géologiques avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : au-delà du prédictif, quand une équipe Eramet veut passer un contrat minier ou un rapport géologique dans Copilot ou un assistant interne, la confidentialité bloque-t-elle ? Ou ces documents restent-ils hors de l'IA générative ? J'essaie de comprendre comment les équipes data des industriels gèrent ça en vrai.",
+  "accrocheEmail": "Votre équipe a été primée pour la maintenance prédictive du Transgabonais. Pour l'IA générative sur contrats miniers ou données géologiques, une pseudonymisation locale, hors ligne, retire noms et références avant Copilot ou votre IA interne. Ces documents sont-ils dans votre périmètre ?",
+  "objetEmail": "Eramet, IA générative et contrats miniers"
+ },
+ {
+  "id": 774,
+  "noteLinkedin": "Bonjour {{firstName}}, vous écrivez que l'IA fait partie de l'ADN d'Estreem. Curieuse : anonymiser les données de paiement et de litiges avant vos LLM, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une plateforme carte « opérée et hébergée en Europe », quand vos agents ou un LLM interne doivent lire un dossier de litige ou de chargeback, les numéros de carte et noms de porteurs sont-ils masqués en amont ? Ou ces flux restent-ils hors IA ? J'essaie de comprendre comment les équipes IA du paiement gèrent ça en vrai.",
+  "accrocheEmail": "Vous écrivez que l'IA fait partie de l'ADN d'Estreem, plateforme opérée et hébergée en Europe. Pour des usages LLM sur des données de paiement et de litiges, une anonymisation locale, hors ligne, en amont de votre IA interne vous serait-elle utile ?",
+  "objetEmail": "Estreem, LLM et litiges carte"
+ },
+ {
+  "id": 761,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre retour ANDSI sur Fidal IA : « Nous faisons confiance aux avocats ». Curieuse : automatiser l'anonymisation avant le RAG, est-ce un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans Fidal IA, l'anonymisation avant le RAG repose sur les avocats. En pratique, avez-vous une idée de la part de pièces qui arrivent dans Azure OpenAI ou Copilot Chat avec les noms des clients ? Ou le module côté SharePoint suffit-il ? J'essaie de comprendre comment les DSI de cabinets gèrent ça en vrai.",
+  "accrocheEmail": "Dans votre retour ANDSI sur Fidal IA, l'anonymisation avant le RAG repose sur la rigueur des avocats. Une pseudonymisation automatique, locale, en amont d'Azure OpenAI et de Copilot Chat retirerait ce risque humain sans toucher à l'architecture. Est-ce une piste étudiée ?",
+  "objetEmail": "Fidal IA et l'anonymisation avant le RAG"
+ },
+ {
+  "id": 820,
+  "noteLinkedin": "Bonjour {{firstName}}, votre DEU 2025 cite Copilot pour 845 collaborateurs et un agent juridique. Curieuse : anonymiser les données clients avant Copilot, c'est un sujet chez Fnac Darty ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Copilot chez 845 collaborateurs et un agent IA sur une application juridique, comment gérez-vous les données clients et contractuelles qui passent dans les requêtes ? Anonymisation en amont, règles d'usage, ou documents exclus ? J'essaie de comprendre comment les directions digitales du retail gèrent ça en vrai.",
+  "accrocheEmail": "Votre DEU 2025 mentionne Copilot pour 845 collaborateurs et un agent IA sur une application juridique. Une pseudonymisation locale, hors ligne, retire données clients et contractuelles avant l'envoi au modèle. Comment ces données sont-elles traitées aujourd'hui ?",
+  "objetEmail": "Fnac Darty, Copilot et données clients"
+ },
+ {
+  "id": 777,
+  "noteLinkedin": "Bonjour {{firstName}}, Groupama a généralisé Copilot en 2025. Curieuse : anonymiser les dossiers sinistres et santé avant Copilot ou votre IA interne, est-ce un sujet chez Gan ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : depuis le déploiement généralisé de Copilot, quand un gestionnaire Gan veut résumer un dossier sinistre ou santé, que fait-il des noms, adresses et données médicales ? Anonymisation manuelle, interdiction, ou outil dédié ? J'essaie de comprendre comment les équipes Data & IA des assureurs gèrent ça en vrai.",
+  "accrocheEmail": "Groupama a généralisé Copilot en 2025, avec de la prévention cyber pour un « usage sécurisé ». Pour les dossiers sinistres et santé de Gan, une pseudonymisation locale, hors ligne, retire l'identité de l'assuré avant le modèle. Est-ce un sujet pour votre équipe ?",
+  "objetEmail": "Gan, Copilot et dossiers sinistres"
+ },
+ {
+  "id": 861,
+  "noteLinkedin": "Bonjour {{firstName}}, Generali a ouvert Copilot Chat à 100 % de ses collaborateurs. Curieuse : anonymiser un dossier sinistre IARD avant Copilot, est-ce un sujet pour vos équipes ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Copilot Chat ouvert à tous chez Generali France, quand un gestionnaire IARD colle un dossier sinistre, les noms, adresses et IBAN d'assurés partent-ils tels quels ? Ou des règles les excluent-elles ? Vous venez de lancer un service contre les fuites de données personnelles, d'où ma question. J'essaie de comprendre comment les assureurs gèrent ça en vrai.",
+  "accrocheEmail": "Chez Generali France, 100 % des collaborateurs ont Copilot Chat et 3 700 Microsoft 365 Copilot. Une pseudonymisation locale, hors ligne, ferait qu'un dossier sinistre IARD n'arrive dans Copilot qu'avec « Assuré A ». Comment ces dossiers sont-ils traités aujourd'hui ?",
+  "objetEmail": "Copilot chez Generali et les sinistres IARD"
+ },
+ {
+  "id": 780,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre entretien LMI sur le broker de LLM de BPCE. Curieuse : anonymiser les requêtes sensibles avant le routage, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : votre broker renvoie vers l'on-premise ce qui n'est pas compatible avec les tenants cloud. Si ces requêtes étaient pseudonymisées avant routage, une partie pourrait-elle aller vers OpenAI, Google, Anthropic ou Mistral ? Ou le tri par sensibilité est-il définitif ? J'essaie de comprendre comment les CDAO bancaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre broker de LLM renvoie vers l'on-premise ce qui ne peut pas aller sur les tenants cloud. Pseudonymiser localement ces requêtes, avant le routage, permettrait d'en envoyer davantage vers les meilleurs modèles sans exposer de données clients. Est-ce une piste envisagée chez BPCE ?",
+  "objetEmail": "BPCE, broker de LLM et données clients"
+ },
+ {
+  "id": 781,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu que vos équipes ont bâti le broker de LLM de BPCE après l'arrêt de GitHub Copilot. Curieuse : filtrer les données clients avant le broker, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans l'infrastructure de brokers que vos équipes ont construite, y a-t-il une étape qui retire les données clients avant l'appel à un modèle externe ? Ou la règle est-elle simplement de router le sensible vers l'on-premise ? J'essaie de comprendre comment les centres d'expertise technologique des banques gèrent ça en vrai.",
+  "accrocheEmail": "Vos équipes sécurité ont interdit GitHub Copilot et vous avez construit votre propre broker de LLM. Une couche de pseudonymisation locale, branchée devant ce broker, filtrerait les données clients avant tout appel externe. Est-ce un besoin identifié chez BPCE ?",
+  "objetEmail": "le broker de LLM de BPCE"
+ },
+ {
+  "id": 807,
+  "noteLinkedin": "Bonjour {{firstName}}, « ce n'est pas une révolution au niveau des risques », disiez-vous de l'IA à Cyber IA Expo. Curieuse : anonymiser avant Mistral, est-ce un sujet à la CDC ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec 40 000 licences Mistral dans le groupe, quand un collaborateur veut soumettre un document contenant des données sensibles, l'anonymisation se fait-elle en amont, ou repose-t-on sur l'hébergement sécurisé seul ? J'essaie de comprendre comment les directions des risques gèrent ça en vrai.",
+  "accrocheEmail": "Vous disiez à Cyber IA Expo que l'IA n'est pas une révolution au niveau des risques. Avec 40 000 licences Mistral, la fuite de données reste un risque connu : une pseudonymisation locale le traite à la source. Comment la CDC l'aborde-t-elle ?",
+  "objetEmail": "CDC, Mistral et risque de fuite"
+ },
+ {
+  "id": 808,
+  "noteLinkedin": "Bonjour {{firstName}}, vous parliez souveraineté et résilience aux Rencontres de la DSI. Curieuse : anonymiser les données avant Mistral ou l'IA interne, est-ce un sujet à la CDC ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec le déploiement de Mistral à grande échelle dans le groupe, comment traitez-vous les documents qui contiennent des données de consignations, retraites ou prêts aux collectivités ? Hébergement sécurisé seulement, ou anonymisation avant le modèle ? J'essaie de comprendre comment les CTO du secteur public gèrent ça en vrai.",
+  "accrocheEmail": "Le groupe Caisse des Dépôts déploie Mistral à grande échelle et vous parliez de résilience aux Rencontres de la DSI. Une pseudonymisation locale, hors ligne, garantit qu'un changement de modèle n'aura jamais exposé une donnée sensible. Est-ce un angle étudié chez Eurocommons ?",
+  "objetEmail": "Caisse des Dépôts, Mistral et résilience"
+ },
+ {
+  "id": 809,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre table ronde Disrupt AI sur le rôle du CDO face à l'IA. Curieuse : anonymiser les données clients avant l'IA générative, c'est un sujet à La Poste ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec l'accord-cadre Mistral, quand une équipe La Poste veut passer des données clients (courrier, colis, banque) dans un assistant, est-ce le CDO qui décide de ce qui part au modèle ? Anonymisation en amont ou exclusion pure ? J'essaie de comprendre comment les CDO gèrent ça en vrai.",
+  "accrocheEmail": "Avec l'accord-cadre Caisse des Dépôts–Mistral, La Poste va massifier l'IA générative. À Disrupt AI, vous parliez du rôle du CDO : garantir que rien d'identifiant ne parte vers un modèle peut passer par une pseudonymisation locale. Comment l'organisez-vous aujourd'hui ?",
+  "objetEmail": "La Poste, Mistral et le CDO"
+ },
+ {
+  "id": 810,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre intervention à Disrupt AI comme délégué à l'IA de confiance. Curieuse : anonymiser les données avant le modèle, est-ce dans votre périmètre ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : pour un délégué à l'IA de confiance, la question « que voit le modèle ? » est-elle traitée par des règles d'usage, par l'hébergement, ou par une anonymisation en amont des données personnelles ? J'essaie de comprendre comment les responsables IA de confiance gèrent ça en vrai.",
+  "accrocheEmail": "Votre fonction de délégué à l'IA de confiance pose une question concrète : que voit le modèle ? Avec une pseudonymisation locale, il ne voit jamais de nom ni d'adresse, même quand l'outil est externe. Comment La Poste y répond-elle aujourd'hui ?",
+  "objetEmail": "IA de confiance à La Poste"
+ },
+ {
+  "id": 791,
+  "noteLinkedin": "Bonjour {{firstName}}, avec Zelros, la Matmut ouvre GPT-4o, Mistral et Claude aux pièces justificatives. Curieuse : anonymiser ces pièces avant le modèle, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une pièce justificative ou un contrat de sociétaire passe par la plateforme Zelros vers GPT-4o, Mistral ou Claude, les noms et données de santé sont-ils retirés avant ? Ou la confiance repose-t-elle sur le contrat avec l'éditeur ? J'essaie de comprendre comment les DSI d'assureurs gèrent ça en vrai.",
+  "accrocheEmail": "Avec Zelros, la Matmut ouvre GPT-4o, Mistral et Claude aux pièces justificatives et contrats de sociétaires. Une pseudonymisation locale, hors ligne, ferait que ces modèles ne voient jamais le nom ni l'adresse d'un sociétaire. Est-ce déjà traité dans votre architecture ?",
+  "objetEmail": "Matmut, Zelros et pièces de sociétaires"
+ },
+ {
+  "id": 848,
+  "noteLinkedin": "Bonjour {{firstName}}, Traduction Live promet qu'aucune conversation ne sert à entraîner l'IA. Curieuse : en interne, anonymiser les données d'abonnés avant un LLM, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Traduction Live a été conçu en interne avec un engagement fort sur les conversations. Pour les autres usages, quand une équipe Free veut passer des données d'abonnés dans un LLM, l'anonymisation se fait-elle en amont, ou ces données restent-elles hors IA ? J'essaie de comprendre comment les directions techniques des opérateurs gèrent ça en vrai.",
+  "accrocheEmail": "Avec Traduction Live, vos équipes ont promis qu'aucune conversation n'est enregistrée ni utilisée pour entraîner un modèle. Une pseudonymisation locale, hors ligne, applique la même promesse aux usages internes de LLM sur les données d'abonnés. Comment ces usages sont-ils cadrés ?",
+  "objetEmail": "Free, Traduction Live et données d'abonnés"
+ },
+ {
+  "id": 849,
+  "noteLinkedin": "Bonjour {{firstName}}, Free s'est engagé à ne pas entraîner l'IA sur les conversations de Traduction Live. Curieuse : anonymiser contrats et contentieux avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : à la direction juridique d'iliad, quand un juriste veut faire résumer un contrat opérateur ou un dossier de contentieux par Copilot ou ChatGPT, les noms et montants sont-ils retirés avant ? Ou ces documents restent-ils hors de l'IA ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Free a conçu Traduction Live en interne en s'engageant à ce qu'aucune conversation ne serve à entraîner l'IA. Votre direction juridique peut appliquer la même règle aux contrats et contentieux, par une pseudonymisation locale avant tout LLM. Vos juristes utilisent-ils déjà l'IA ?",
+  "objetEmail": "iliad, contrats et IA générative"
+ },
+ {
+  "id": 792,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre table ronde Disrupt AI sur la qualité de la donnée et le CDO. Curieuse : anonymiser les données de santé avant un LLM, c'est un sujet chez Harmonie ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier de remboursement ou de prévoyance, la donnée utile est une donnée de santé. Vos équipes l'excluent-elles des usages d'IA générative, ou l'anonymisent-elles avant Copilot ou un modèle interne ? J'essaie de comprendre comment les directions Data & IA des mutuelles gèrent ça en vrai.",
+  "accrocheEmail": "À Disrupt AI, vous parliez de qualité de la donnée et du rôle du CDO face à l'IA. Sur un dossier de remboursement, la donnée utile est une donnée de santé : la pseudonymiser localement permet de l'envoyer au LLM. Comment traitez-vous ce cas ?",
+  "objetEmail": "Harmonie Mutuelle, IA et données de santé"
+ },
+ {
+  "id": 838,
+  "noteLinkedin": "Bonjour {{firstName}}, vous êtes le premier Chief Digital, AI & IT Officer de Kering. Curieuse : anonymiser les données clients des maisons avant un LLM, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une maison veut utiliser Copilot ou une IA interne sur du clienteling ou des historiques d'achat de clients VIC, les noms sont-ils retirés avant le modèle ? Ou ces données restent-elles hors IA ? J'essaie de comprendre comment les directions digitales du luxe gèrent ça en vrai.",
+  "accrocheEmail": "Depuis mars, vous êtes le premier Chief Digital, AI & IT Officer de Kering. Pour les données clients des maisons, une anonymisation locale, hors ligne, avant tout envoi à un LLM évite l'arbitrage sur l'hébergement. Ces cas d'usage sont-ils déjà envisagés ?",
+  "objetEmail": "Kering, IA et données clients des maisons"
+ },
+ {
+  "id": 773,
+  "noteLinkedin": "Bonjour {{firstName}}, le groupe Liébot vient de créer une direction Innovation. Curieuse : anonymiser devis, plans et tarifs clients avant Copilot ou ChatGPT, c'est un sujet chez K•LINE ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez K•LINE, quand une équipe veut passer un devis chantier, un plan ou une grille de tarifs négociés dans Copilot ou ChatGPT, comment gérez-vous les noms de clients et les prix ? Interdiction, anonymisation manuelle, ou rien de formalisé ? J'essaie de comprendre comment les DSI industriels gèrent ça en vrai.",
+  "accrocheEmail": "Le groupe Liébot vient de créer une direction Innovation et Développement Produits. Si vos équipes passent devis, plans ou tarifs clients dans Copilot ou ChatGPT, une pseudonymisation locale retire noms et prix avant l'envoi. Comment ces usages sont-ils encadrés chez K•LINE ?",
+  "objetEmail": "K•LINE, devis chantiers et IA"
+ },
+ {
+  "id": 839,
+  "noteLinkedin": "Bonjour {{firstName}}, vous prenez l'IA et LVMH Gaïa en charge au 1er janvier. Curieuse : anonymiser les données clients omnicanal avant l'IA générative, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une maison veut mettre ses données clients omnicanal (historiques d'achat, clienteling) au service d'un LLM, l'anonymisation est-elle faite en amont, ou ces données restent-elles hors IA générative ? J'essaie de comprendre comment les directions data du luxe gèrent ça en vrai.",
+  "accrocheEmail": "Vous prenez l'IA de LVMH en charge au 1er janvier, avec LVMH Gaïa. Pour mettre les données clients omnicanal au service de l'IA générative, une anonymisation locale, hors ligne, avant le modèle lève un frein majeur. Comment les maisons l'abordent-elles aujourd'hui ?",
+  "objetEmail": "LVMH, IA et données clients omnicanal"
+ },
+ {
+  "id": 784,
+  "noteLinkedin": "Bonjour {{firstName}}, votre plateforme Mistral tourne on-premise pour garder la maîtrise des données. Curieuse : anonymiser avant un modèle externe, est-ce un sujet à La Banque Postale ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur les cas d'usage LCB-FT et fraude, tout reste-t-il sur la plateforme Mistral on-premise ? Ou certains cas gagneraient-ils à appeler un modèle externe si noms de clients et IBAN étaient retirés avant ? J'essaie de comprendre comment les banques gèrent ça en vrai.",
+  "accrocheEmail": "Votre plateforme Mistral tourne on-premise pour garder la maîtrise des données. Quand un modèle externe reste meilleur, une pseudonymisation locale permet d'y recourir sans qu'un nom de client ou un IBAN ne sorte. Ce cas se présente-t-il sur la LCB-FT ou la fraude ?",
+  "objetEmail": "La Banque Postale, Mistral et LCB-FT"
+ },
+ {
+  "id": 785,
+  "noteLinkedin": "Bonjour {{firstName}}, « IA for all » donnera Le Chat hébergé en interne à 17 000 collaborateurs. Curieuse : anonymiser avant Copilot ou un modèle externe, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec un assistant Le Chat hébergé chez vous, que se passe-t-il quand un métier veut aussi Copilot ou un modèle externe sur un document client ? Interdiction, anonymisation en amont, ou cas par cas ? J'essaie de comprendre comment les directions de la transformation des banques gèrent ça en vrai.",
+  "accrocheEmail": "Avec « IA for all », vos collaborateurs auront un assistant Le Chat hébergé chez vous. Pour les métiers qui voudront aussi Copilot ou un modèle externe, une pseudonymisation locale, hors ligne, garde le secret bancaire intact. Ce besoin remonte-t-il déjà ?",
+  "objetEmail": "IA for all et le secret bancaire"
+ },
+ {
+  "id": 788,
+  "noteLinkedin": "Bonjour {{firstName}}, vous disiez ne faire transiter les données que « de manière éphémère » hors d'Europe. Curieuse : les anonymiser avant un LLM, est-ce un sujet à la MAIF ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un usage IA à la MAIF passe par Azure, même en transit éphémère, les données de sociétaires sont-elles anonymisées avant d'atteindre le modèle ? Ou le transit court suffit-il au regard de votre charte numérique ? J'essaie de comprendre comment les CTO d'assureurs gèrent ça en vrai.",
+  "accrocheEmail": "Vous expliquiez que les données des sociétaires ne font que transiter, de façon éphémère, par les clouds non européens. Avec une pseudonymisation locale, même ce transit vers un modèle d'IA ne contient plus aucune donnée identifiante. Est-ce cohérent avec votre charte numérique ?",
+  "objetEmail": "MAIF, transit éphémère et IA"
+ }
+]

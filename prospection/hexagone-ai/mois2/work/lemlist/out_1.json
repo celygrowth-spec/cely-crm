@@ -1,0 +1,688 @@
+[
+ {
+  "id": 618,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous cédez officines et laboratoires à Lyon. Curieuse : anonymiser prix et noms des pharmaciens avant d'utiliser l'IA, c'est un sujet au cabinet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un protocole de cession d'officine (prix, pharmaciens titulaires, CA par activité), faire relire la GAP par Claude, c'est envisageable chez vous ? Ou ces pièces restent hors IA par principe ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Dans un protocole de cession d'officine, prix, identité des pharmaciens et chiffre d'affaires figurent en clair. Claude pourrait relire la garantie de passif en ne voyant que « Cédant A / Officine B », la correspondance restant chez ACO. Est-ce envisageable chez vous ?",
+  "objetEmail": "cessions d'officines et Claude"
+ },
+ {
+  "id": 619,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous structurez le patrimoine de professionnels de santé. Curieuse : masquer le nom du client avant de faire challenger une note par l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une note d'apport-cession ou un projet de rescrit, avec le patrimoine nominatif du pharmacien, vous le feriez challenger par Claude ou ChatGPT ? Ou c'est exclu tant que les noms et montants sont en clair ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avant un rescrit ou une note d'apport-cession, Claude peut challenger le raisonnement fiscal, à condition que le nom du pharmacien et le prix de cession ne sortent pas : remplacés sur votre poste, réinsérés au retour. Est-ce un besoin chez ACO ?",
+  "objetEmail": "apport-cession, pharmaciens et IA"
+ },
+ {
+  "id": 665,
+  "noteLinkedin": "Bonjour {{firstName}}, vous tenez chez AEGO la fiscalité et le M&A depuis sa création en 2023. Curieuse : anonymiser les données des dirigeants avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une réponse à proposition de rectification ou une convention de cession, avec le patrimoine nominatif du dirigeant, vous la passeriez dans Claude ou ChatGPT ? Ou ces pièces restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous tenez chez AEGO la fiscalité des dirigeants et les cessions. Une réponse à proposition de rectification pourrait passer dans Claude en « Dirigeant A / Société B », pseudonymisée sur votre poste et réidentifiée au retour. Est-ce un usage que vous envisagez ?",
+  "objetEmail": "AEGO, fiscalité des dirigeants et Claude"
+ },
+ {
+  "id": 666,
+  "noteLinkedin": "Bonjour {{firstName}}, vous portez le social et le contentieux commercial chez AEGO. Curieuse : anonymiser les salariés et données médicales avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier prud'homal ou de faute inexcusable (arrêts maladie, rémunérations, salariés nommés), faire relire la chronologie par ChatGPT, vous le feriez ? Ou vous l'évitez sur ces pièces ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En prud'hommes ou en faute inexcusable, vos conclusions citent salariés, arrêts maladie et rémunérations. ChatGPT pourrait relire la chronologie des faits en ne voyant que « Salarié A / Société B », les noms restant chez AEGO. Est-ce envisageable pour vous ?",
+  "objetEmail": "prud'hommes, données médicales et ChatGPT"
+ },
+ {
+  "id": 560,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Incontournable » en distribution. Curieuse : masquer prix nets et remises avant de passer une convention dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une convention unique avec prix nets et remises arrière, vous la feriez relire par Claude pendant les négociations annuelles ? Ou le secret des affaires vous fait éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vos négociations annuelles mettent en jeu conventions, prix nets et remises arrière confidentiels. Claude pourrait relire une convention unique en ne voyant que « Fournisseur A / Enseigne B », les chiffres restant chez APG. Est-ce un usage envisageable ?",
+  "objetEmail": "conventions annuelles chez APG et Claude"
+ },
+ {
+  "id": 561,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Incontournable » en distribution. Curieuse : anonymiser marges et CA des parties avant d'utiliser l'IA en rupture brutale, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un contentieux de rupture brutale, le calcul du préjudice repose sur les marges réelles du distributeur. Le faire vérifier par Claude, c'est envisageable ? Ou ces pièces restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En rupture brutale, le calcul du préjudice repose sur les marges et le chiffre d'affaires réels du distributeur. Claude pourrait le vérifier en ne voyant que « Fournisseur A / Distributeur B ». Est-ce que ce serait utile chez APG ?",
+  "objetEmail": "rupture brutale, marges et Claude"
+ },
+ {
+  "id": 522,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le classement « Excellent » d'AVA Law en capital-risque. Curieuse : anonymiser pactes et cap tables avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un pacte d'associés ou une cap table de start-up pas encore annoncée, vous le feriez relire par Claude avant le closing ? Ou ces documents restent hors IA tant que les noms sont dedans ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avant chaque closing, vous relisez des pactes d'associés. Claude pourrait y repérer clauses de leaver ou de ratchet en ne voyant que « Start-up A / Fonds B », les noms restant sur vos postes. Est-ce un usage envisageable chez AVA Law ?",
+  "objetEmail": "AVA Law, pactes d'associés et Claude"
+ },
+ {
+  "id": 639,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu l'entrée d'Arkéa Capital au capital d'Utilis. Curieuse : anonymiser pacte et management package avant d'utiliser l'IA, c'est un sujet chez Adven ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une opération comme Arkéa / Utilis, le pacte et le management package restent confidentiels jusqu'à l'annonce. Les faire relire par Claude avant, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Pour l'entrée d'Arkéa Capital au capital d'Utilis, pacte d'associés et management package étaient confidentiels jusqu'à l'annonce. Claude aurait pu les relire en ne voyant que « Fonds A / Groupe B », les noms restant chez Adven. Est-ce envisageable pour vous ?",
+  "objetEmail": "Arkéa / Utilis et Claude"
+ },
+ {
+  "id": 640,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le volet fiscal de l'acquisition de SOSOLIC par Gillet Tools. Curieuse : anonymiser prix et plus-values avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une note de structuration fiscale comme sur Gillet Tools / SOSOLIC, avec prix, holding et plus-values des cédants, vous la feriez challenger par Claude ? Ou ces chiffres ne sortent jamais du cabinet ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur l'acquisition de SOSOLIC Industries par Gillet Tools, la note fiscale détaille prix, holding et plus-values des cédants. Claude pourrait la challenger en ne voyant que « Acquéreur A / Cible B », sans que ces chiffres quittent Adven. Est-ce un usage envisageable ?",
+  "objetEmail": "Gillet Tools / SOSOLIC et Claude"
+ },
+ {
+  "id": 515,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la cession d'AL DENTE à Labelium côté vendeurs. Curieuse : anonymiser SPA et garantie de passif avant d'utiliser l'IA, c'est un sujet chez Agilys ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un SPA et sa garantie de passif se négocient ligne à ligne, comparer les versions avec Claude, vous le faites ? Ou les noms et prix vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Côté vendeurs, comme pour AL DENTE face à Labelium, le SPA et la garantie de passif se négocient ligne à ligne. Claude pourrait comparer les versions en ne voyant que « Vendeur A / Acquéreur B ». Est-ce un usage envisageable chez Agilys ?",
+  "objetEmail": "AL DENTE / Labelium et Claude"
+ },
+ {
+  "id": 549,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Excellent » en financement d'acquisitions. Curieuse : masquer covenants et nom de la cible avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un contrat de crédit senior avant closing, avec covenants et nom de la cible, vous le feriez comparer par Claude ? Ou ces documents restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats de crédit senior contiennent covenants, ratios et nom de la cible avant closing. Claude pourrait comparer deux versions du term sheet bancaire en ne voyant que « Emprunteur A / Banque B ». Est-ce un usage envisageable chez Agilys ?",
+  "objetEmail": "crédit senior, covenants et Claude"
+ },
+ {
+  "id": 648,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous accompagnez des cessions-reprises à Marseille. Curieuse : anonymiser le patrimoine du dirigeant avant d'utiliser l'IA, c'est un sujet chez Akheos ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un schéma d'apport-cession ou de LBO familial, avec la valorisation du dirigeant, vous le feriez vérifier par Claude ? Ou ces données restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une reprise de PME, le schéma d'apport-cession et la valorisation du dirigeant sont le cœur du dossier. Claude pourrait vérifier le montage en ne voyant que « Dirigeant A / Holding B », les noms restant sur vos postes. Est-ce envisageable chez Akheos ?",
+  "objetEmail": "reprises de PME chez Akheos et Claude"
+ },
+ {
+  "id": 641,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que votre cabinet de 25 avocats est certifié ISO 9001. Curieuse : anonymiser les données clients avant d'utiliser l'IA, c'est un sujet dans votre démarche ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un contrat de distribution sélective avec remises et prix nets, vous le feriez vérifier par Claude côté concurrence ? Ou ces documents restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un contrat de distribution sélective contient remises, prix nets et territoires. Claude pourrait en vérifier la conformité concurrence en ne voyant que « Fournisseur A / Distributeur B », dans une démarche ISO 9001 tracée. Est-ce un sujet pour vous ?",
+  "objetEmail": "distribution sélective, ISO 9001 et Claude"
+ },
+ {
+  "id": 503,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu l'alliance Arago x MSB. Curieuse : avec plus de dossiers M&A partagés, anonymiser data rooms et SPA avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec l'alliance Arago x MSB, quand vos équipes partagent un SPA sous NDA, le passer dans Claude, c'est envisageable ? Ou les noms et prix vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avec l'alliance Arago x MSB, vos équipes partagent davantage de dossiers M&A. Avant d'envoyer un SPA à Claude, noms et prix seraient remplacés sur le poste (« Cible A / Acquéreur B »), puis réinsérés. Est-ce un usage envisageable ?",
+  "objetEmail": "Arago x MSB et Claude"
+ },
+ {
+  "id": 504,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le classement d'Arago en capital-risque. Curieuse : anonymiser pactes et BSPCE avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un pacte avec plan de BSPCE et liquidité préférentielle d'une start-up pas encore annoncée, vous le feriez relire par Claude ? Ou c'est exclu tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un pacte d'associés avec plan de BSPCE et liquidité préférentielle pourrait être relu par Claude en ne voyant que « Start-up A / Fonds B », les noms restant chez vous. Est-ce un usage envisageable chez Arago ?",
+  "objetEmail": "pactes, BSPCE et Claude"
+ },
+ {
+  "id": 675,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création d'Altarion après Cleary Gottlieb. Curieuse : anonymiser une information privilégiée avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un projet de note d'information sur une offre publique pas encore annoncée, vous le feriez relire par Claude ? Ou la MAR rend ça impensable tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une offre publique en préparation, le projet de note d'information est une information privilégiée au sens de MAR. Claude pourrait le relire en ne voyant que « Initiateur A / Cible B », les noms restant chez Altarion. Est-ce envisageable ?",
+  "objetEmail": "Altarion, MAR et Claude"
+ },
+ {
+  "id": 676,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création d'Altarion après CMS Francis Lefebvre. Curieuse : anonymiser une demande de rescrit avant de la passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une demande de rescrit décrit l'opération et ses montants en détail. En tester l'argumentation avec Claude, vous le feriez ? Ou ces données restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Une demande de rescrit décrit l'opération, la société et ses montants. Claude pourrait en tester l'argumentation en ne voyant que « Société A / Opération B », les données réelles restant sur vos postes et réinsérées au retour. Est-ce utile chez Altarion ?",
+  "objetEmail": "rescrits chez Altarion et Claude"
+ },
+ {
+  "id": 667,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre étude sur les management packages au JCP S. Curieuse : anonymiser une grille d'allocation nominative avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une grille d'allocation de management package, avec prix d'entrée et ratchet par manager, vous la passeriez dans ChatGPT ou Claude ? Ou c'est exclu tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez écrit sur les management packages. Une grille d'allocation nominative avec prix d'entrée et ratchet est exactement ce qu'on n'envoie pas à ChatGPT, sauf si les noms deviennent « Manager A, B, C » sur votre poste. Est-ce un sujet chez Alva ?",
+  "objetEmail": "management packages et ChatGPT"
+ },
+ {
+  "id": 668,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu l'analyse d'Alva sur le plafonnement des indemnités de rupture (PLF 2027). Curieuse : anonymiser les simulations nominatives avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec le PLF 2027, vous allez refaire des simulations de départ de dirigeants. Les faire vérifier par Claude, avec rémunérations nominatives, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avec le plafonnement des indemnités de rupture prévu par le PLF 2027, vous allez refaire des simulations de départ. Claude pourrait les vérifier en ne voyant que « Dirigeant A / Société B », les noms restant chez Alva. Est-ce envisageable ?",
+  "objetEmail": "PLF 2027, indemnités de rupture et Claude"
+ },
+ {
+  "id": 661,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création d'Anders Avocats et votre pratique trilingue. Curieuse : anonymiser un SPA avant de le faire traduire par l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un SPA négocié en anglais avec un acquéreur allemand, faire traduire les annexes par Claude, vous le feriez ? Ou les noms et prix vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur un SPA négocié en anglais avec un acquéreur allemand, Claude peut comparer les versions et traduire les annexes. Noms et prix seraient remplacés sur votre poste (« Käufer A / Cible B ») puis réinsérés. Est-ce un usage envisageable chez Anders ?",
+  "objetEmail": "Anders, SPA bilingues et Claude"
+ },
+ {
+  "id": 662,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous faites de l'immobilier commercial depuis 2005 chez Anders. Curieuse : anonymiser preneurs et loyers avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un audit de baux sur un portefeuille (preneurs, loyers, indexation), le faire extraire en tableau par Claude, vous le feriez ? Ou les noms et loyers vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un audit de baux commerciaux, c'est des dizaines de loyers, preneurs et clauses d'indexation. Claude pourrait les extraire en tableau en ne voyant que « Preneur A / Bailleur B », les noms restant sur vos postes. Est-ce un usage envisageable chez Anders ?",
+  "objetEmail": "audit de baux et Claude"
+ },
+ {
+  "id": 487,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le rapprochement AI Builders / Wavestone puis vos deals en imagerie. Curieuse : anonymiser les data rooms santé avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur ImaOne-Medigroup ou Loire-Forez-Elsan, les data rooms contenaient des données d'activité de centres de santé. Les faire relire par Claude, vous l'auriez fait ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Après AI Builders chez Wavestone, vous enchaînez les deals en imagerie médicale (ImaOne-Medigroup, Loire-Forez-Elsan). Claude pourrait relire ces SPA en ne voyant que « Centre A / Acquéreur B », les chiffres d'activité restant chez Archers. Est-ce envisageable ?",
+  "objetEmail": "imagerie médicale, SPA et Claude"
+ },
+ {
+  "id": 488,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Archers aux côtés d'AI Builders pour Wavestone. Curieuse : anonymiser valorisation et fondateurs d'une term sheet avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une term sheet avec pré-money et identité des fondateurs, la comparer à vos standards avec Claude, vous le feriez ? Ou ces documents restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En capital-risque, vos term sheets contiennent valorisation pré-money et identité des fondateurs. Claude pourrait les comparer à vos standards en ne voyant que « Start-up A / Fonds B », les noms restant chez Archers. Est-ce un usage envisageable ?",
+  "objetEmail": "term sheets chez Archers et Claude"
+ },
+ {
+  "id": 542,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Excellent » en fiscalité des transactions. Curieuse : anonymiser vos clients privés avant de passer un montage dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une note de contrôle fiscal ou un schéma de holding pour un client privé international, vous le feriez challenger par Claude ? Ou la discrétion exigée l'exclut ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vos clients privés internationaux attendent une discrétion totale. Une note de contrôle fiscal ou un schéma de holding pourrait être challengé par Claude en ne voyant que « Client A / Holding B », les noms restant chez Armand. Est-ce envisageable ?",
+  "objetEmail": "structurations internationales et Claude"
+ },
+ {
+  "id": 659,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création d'Aurès en management advisory. Curieuse : anonymiser la répartition du sweet equity avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous négociez pour les managers face au fonds, la répartition nominative du sweet equity, vous la feriez relire par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Face au fonds, la répartition nominative du sweet equity est le document le plus sensible. Claude pourrait la relire en ne voyant que « Manager A / Fonds B », les noms restant chez Aurès. Est-ce un usage envisageable pour vous ?",
+  "objetEmail": "sweet equity chez Aurès et Claude"
+ },
+ {
+  "id": 660,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous conseillez sur enquêtes de régulateurs et conflits d'actionnaires. Curieuse : anonymiser une information privilégiée avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : la chronologie d'une enquête AMF, avec informations privilégiées, vous la feriez structurer par Claude ? Ou c'est exclu tant que les noms d'émetteurs y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une enquête AMF, la chronologie contient des informations privilégiées. Claude pourrait la structurer en ne voyant que « Émetteur A / Actionnaire B », les vrais noms restant sur vos postes. Est-ce un usage envisageable chez Aurès ?",
+  "objetEmail": "enquêtes AMF et Claude"
+ },
+ {
+  "id": 489,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le renfort du pôle Technologie de BERSAY sur l'IA. Curieuse : côté M&A, anonymiser data rooms et SPA avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : votre pôle Tech conseille sur l'IA, mais côté M&A, une data room sous NDA, vous la passeriez dans Claude ? Ou les noms et prix vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous venez de renforcer le pôle Technologie de BERSAY sur l'IA. Côté M&A, un SPA pourrait passer dans Claude en « Cible A / Acquéreur B », pseudonymisé sur vos postes et réidentifié au retour. Est-ce un usage envisageable ?",
+  "objetEmail": "BERSAY, data rooms et Claude"
+ },
+ {
+  "id": 490,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Excellent » en M&A et capital-risque. Curieuse : anonymiser pactes et term sheets avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une term sheet circule en plusieurs versions, faire repérer les écarts par Claude, vous le feriez ? Ou les noms des fondateurs vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En capital-risque, term sheet et pacte circulent en plusieurs versions avant signature. Claude pourrait signaler les écarts en ne voyant que « Start-up A / Fonds B », les noms restant chez BERSAY. Est-ce un usage envisageable ?",
+  "objetEmail": "versions de pactes et Claude"
+ },
+ {
+  "id": 473,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu le blog de BOLD sur les risques de l'IA générative. Curieuse : chez vous, anonymiser les pactes avant de les passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec le volume de levées chez BOLD, un pacte avec cap table et noms de fondateurs, vous le passeriez dans Claude ? Ou vous appliquez à vous-mêmes les précautions de votre blog ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre blog alerte sur les risques de l'IA générative. Avec le volume de levées chez BOLD, Claude pourrait relire chaque pacte en ne voyant que « Start-up A / Fonds B », les noms restant chez vous. Est-ce un usage envisageable ?",
+  "objetEmail": "BOLD, pactes et IA générative"
+ },
+ {
+  "id": 474,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai écouté « Sous le capot » sur l'abonnement illimité de BOLD. Curieuse : anonymiser les pactes clients avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un modèle d'abonnement illimité vit de la productivité. Une term sheet avec noms de fondateurs, vous la passeriez dans Claude ? Ou le secret professionnel vous fait l'éviter ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Dans « Sous le capot », vous expliquez l'abonnement illimité de BOLD. Ce modèle vit de la productivité : Claude pourrait absorber term sheets et pactes en ne voyant que « Start-up A / Fonds B ». Est-ce un usage envisageable ?",
+  "objetEmail": "abonnement illimité et Claude"
+ },
+ {
+  "id": 546,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le financement du parc éolien Vallée de Joie pour CIC. Curieuse : anonymiser contrat de crédit et modèle financier avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un financement comme Vallée de Joie, comparer les versions du contrat de crédit avec Claude, vous le feriez ? Ou le secret bancaire l'exclut ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur le financement de Vallée de Joie pour CIC, contrat de crédit et modèle financier sont couverts par le secret bancaire. Claude pourrait comparer les versions en ne voyant que « Prêteur A / Projet B », rien ne quittant Bentam. Est-ce envisageable ?",
+  "objetEmail": "Vallée de Joie, crédit et Claude"
+ },
+ {
+  "id": 484,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous faites du M&A santé chez Berrylaw. Curieuse : anonymiser une data room de clinique avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans une cession de clinique ou de laboratoire, la data room contient parfois des données de patients. La faire relire par Claude, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Dans une cession de clinique ou de laboratoire, la data room contient données d'activité et parfois de patients. Claude pourrait relire la due diligence en ne voyant que « Établissement A / Acquéreur B ». Est-ce un usage envisageable chez Berrylaw ?",
+  "objetEmail": "cessions de cliniques et Claude"
+ },
+ {
+  "id": 533,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le volet fiscal d'Halgand / Jogam dans la défense. Curieuse : anonymiser une structure fiscale avant d'utiliser l'IA, c'est un sujet sur ces deals ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un deal défense comme Jogam / Halgand, passer la note de structuration fiscale dans Claude, c'était envisageable ? Ou ces dossiers restent entièrement hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur l'acquisition d'Halgand par Jogam, envoyer la structure fiscale à ChatGPT était exclu. Pseudonymisée sur votre poste (« Acquéreur A / Cible B »), Claude aurait pu la challenger. Est-ce un usage envisageable chez Berrylaw ?",
+  "objetEmail": "Jogam / Halgand et Claude"
+ },
+ {
+  "id": 517,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous accompagnez des start-up d'IA industrielle en série A. Curieuse : anonymiser leur data room avant d'utiliser l'IA vous-mêmes, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : le pacte d'une start-up deeptech en série A, avec ses secrets techniques, vous le feriez relire par Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Pour une start-up d'IA industrielle en série A, data room technique et pacte sont ultra-confidentiels. Claude pourrait relire le pacte en ne voyant que « Start-up A / Fonds B », les noms restant chez Bonnier Saint-Félix. Est-ce envisageable ?",
+  "objetEmail": "start-up deeptech, pactes et Claude"
+ },
+ {
+  "id": 518,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu vos nouvelles cellules d'enquêtes internes. Curieuse : anonymiser entretiens et e-mails de salariés avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une enquête interne, les comptes rendus d'entretiens et e-mails extraits sont nominatifs. En tirer une chronologie avec Claude, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avec vos cellules d'enquête interne, comptes rendus d'entretiens et e-mails sont nominatifs. Claude pourrait en tirer une chronologie en ne voyant que « Salarié A / Dirigeant B », les noms restant chez vous. Est-ce un usage envisageable ?",
+  "objetEmail": "enquêtes internes et Claude"
+ },
+ {
+  "id": 573,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre intervention à Zurich sur la confidentialité face aux régulateurs étrangers. Curieuse : anonymiser les pièces avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une enquête transfrontière, trier des milliers d'e-mails avec Claude, vous le feriez ? Ou la confidentialité dont vous parliez à Zurich l'exclut tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "À Zurich, vous avez parlé de préserver la confidentialité face aux régulateurs étrangers. En enquête interne, Claude pourrait trier des milliers d'e-mails en ne voyant que « Salarié A / Société B », rien ne quittant le cabinet. Est-ce envisageable ?",
+  "objetEmail": "Zurich, enquêtes transfrontières et Claude"
+ },
+ {
+  "id": 574,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre citation dans Le Monde sur LVMH/Hermès. Curieuse : sur des dossiers aussi exposés, anonymiser les pièces avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier pénal médiatisé, dresser la chronologie des pièces avec Claude, vous le feriez ? Ou ces outils sont exclus tant que les noms y figurent ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur un dossier aussi exposé que LVMH/Hermès, aucune pièce ne peut transiter par ChatGPT en clair. Pseudonymisées sur votre poste (« Société A / Dirigeant B »), Claude pourrait en dresser la chronologie. Est-ce envisageable ?",
+  "objetEmail": "dossiers pénaux exposés et Claude"
+ },
+ {
+  "id": 627,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu l'analyse de Bremens sur le règlement UE 2026/1386. Curieuse : anonymiser un dossier de filtrage avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un dossier de filtrage pour un acquéreur étranger détaille cible et technologies. Le préparer avec Claude, vous le feriez ? Ou c'est exclu sur ces secteurs sensibles ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avec le règlement UE 2026/1386, une cession à un acquéreur étranger passe par un dossier de filtrage détaillant cible et technologies. Claude pourrait le préparer en ne voyant que « Cible A / Investisseur B ». Est-ce envisageable chez Bremens ?",
+  "objetEmail": "filtrage IEF et Claude"
+ },
+ {
+  "id": 628,
+  "noteLinkedin": "Bonjour {{firstName}}, vous qui écrivez sur les contrats informatiques et l'IA : curieuse, anonymiser une licence logicielle non signée avant de la passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un contrat de licence de logiciel non signé, vous le passeriez dans ChatGPT ou Claude ? Ou, au vu de votre pratique RGPD, vous l'évitez tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous conseillez sur les contrats d'IA : que vaut l'envoi d'une licence logicielle non signée à ChatGPT ? Pseudonymisée sur le poste (« Licencié A / Éditeur B ») puis réinsérée au retour, elle ne quitte jamais Bremens. Est-ce un usage envisageable ?",
+  "objetEmail": "contrats informatiques et ChatGPT"
+ },
+ {
+  "id": 499,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu June Partners rejoindre BDO France avec Cleach. Curieuse : anonymiser SPA et garantie de passif avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une cession de cabinet de conseil (prix, clients, associés nommés), faire relire la garantie de passif par Claude, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez conseillé June Partners dans son rapprochement avec BDO France. Sur ce type de cession, SPA et garantie de passif pourraient passer dans Claude en « Cédant A / Acquéreur B », réidentifiés chez vous. Est-ce envisageable ?",
+  "objetEmail": "June Partners / BDO et Claude"
+ },
+ {
+  "id": 500,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous mêlez corporate et fiscal chez CLEACH. Curieuse : anonymiser les associés cédants avant de passer une note dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une cession de PME, la note d'apport-cession avec la situation patrimoniale des associés, vous la feriez relire par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une cession de PME, la note d'apport-cession et le pacte pourraient passer dans Claude en « Associé A / Holding B », les noms et montants restant chez CLEACH. Est-ce un usage envisageable pour vous ?",
+  "objetEmail": "apport-cession chez CLEACH et Claude"
+ },
+ {
+  "id": 513,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu CLP auprès d'Ortec et Arkolia avec la Banque des Territoires. Curieuse : anonymiser sponsors et prêteurs avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un pacte de coentreprise ou une documentation de financement de projet, avec sponsors et modèle financier, vous la passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "CLP conseille Ortec et Arkolia sur leurs partenariats avec la Banque des Territoires. Le pacte de coentreprise pourrait passer dans Claude en « Sponsor A / Prêteur B », sans que rien ne quitte le cabinet. Est-ce un usage envisageable ?",
+  "objetEmail": "Banque des Territoires, coentreprises et Claude"
+ },
+ {
+  "id": 514,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu CLP aux côtés des investisseurs d'Atawey Hydrogen. Curieuse : anonymiser prix et plus-values avant de passer un SPA dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une structuration fiscale ou un SPA avec les plus-values des cédants, vous le feriez challenger par Claude ? Ou ces chiffres restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "CLP a conseillé les investisseurs d'Atawey Hydrogen (22 M€). Sur ce type d'opération, la structuration fiscale pourrait passer dans Claude en « Investisseur A / Cible B », la réidentification restant au cabinet. Est-ce envisageable ?",
+  "objetEmail": "Atawey Hydrogen et Claude"
+ },
+ {
+  "id": 511,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que CPC accompagne sport, médias et aviation. Curieuse : anonymiser un pacte de club ou de média avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une prise de participation dans un club, le pacte avec investisseurs et valorisation, vous le feriez relire par Claude ? Ou les noms exposés vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une prise de participation dans un club ou un média, le pacte pourrait passer dans Claude en « Société A / Investisseur B », les noms restant chez CPC. Est-ce un usage envisageable pour vous ?",
+  "objetEmail": "pactes de clubs et Claude"
+ },
+ {
+  "id": 512,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois CPC classé en capital-risque cette année. Curieuse : anonymiser term sheets et cap tables avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une term sheet avec valorisation et noms des investisseurs avant signature, vous la feriez relire par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En capital-risque, term sheet et cap table ne doivent pas sortir du cabinet. Claude pourrait pourtant les relire en ne voyant que « Société A / Fonds B », la correspondance restant chez CPC. Est-ce un usage envisageable ?",
+  "objetEmail": "term sheets chez CPC et Claude"
+ },
+ {
+  "id": 631,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous pratiquez M&A et contrats du numérique chez Ratheaux. Curieuse : anonymiser une data room SaaS avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : auditer les contrats clients d'une cible SaaS avec Claude, vous le feriez ? Ou les noms de clients vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous savez ce que contient une data room de cible SaaS. Claude pourrait auditer ses contrats clients en ne voyant que « Client A / Éditeur B », les noms restant sur les postes de Ratheaux. Est-ce envisageable pour vous ?",
+  "objetEmail": "data rooms SaaS et Claude"
+ },
+ {
+  "id": 636,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Camille Avocats dans 6 classements Leaders League 2026. Curieuse : anonymiser le patrimoine des dirigeants avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une transmission de PME familiale, protocole de cession et note patrimoniale, vous les feriez relire par Claude ? Ou ces pièces restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une transmission de PME familiale, protocole de cession et note patrimoniale vont ensemble. Claude pourrait les relire en ne voyant que « Cédant A / Société B », les noms restant chez Camille Avocats. Est-ce envisageable ?",
+  "objetEmail": "transmissions de PME et Claude"
+ },
+ {
+  "id": 637,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous animez le contentieux fiscal et douanier chez Camille. Curieuse : anonymiser une rectification avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une proposition de rectification ou un AMR douanier, avec noms et flux, vous feriez préparer la réponse avec Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Une proposition de rectification ou un AMR douanier contient noms, montants et flux. Claude pourrait préparer la réponse en ne voyant que « Contribuable A / Société B », les données restant sur vos postes. Est-ce envisageable ?",
+  "objetEmail": "rectifications, douane et Claude"
+ },
+ {
+  "id": 545,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu les financements Finansens et Métagram pour BNP Paribas. Curieuse : anonymiser covenants et emprunteurs avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : comparer deux versions d'un contrat de crédit senior avec Claude, vous le feriez ? Ou le secret bancaire l'exclut ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur Finansens et Métagram pour BNP Paribas, le contrat de crédit senior et ses covenants relèvent du secret bancaire. Claude pourrait comparer les versions en ne voyant que « Emprunteur A / Banque B ». Est-ce envisageable ?",
+  "objetEmail": "Finansens / Métagram et Claude"
+ },
+ {
+  "id": 523,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Cazals Manzo classé « Excellent » en fiscalité des LBO. Curieuse : anonymiser une vendor tax due diligence avant de la passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une vendor tax due diligence pleine de noms et de plus-values, vous la feriez relire par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vos vendor tax due diligences sont pleines de noms et de plus-values. Claude pourrait les relire en ne voyant que « Cible A / Fonds B », les chiffres réels restant chez Cazals Manzo. Est-ce un usage envisageable ?",
+  "objetEmail": "vendor tax due diligence et Claude"
+ },
+ {
+  "id": 524,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Cazals Manzo classé « Excellent » en fiscalité des LBO. Curieuse : anonymiser un rescrit sur management package avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un rescrit sur un management package décrit chaque dirigeant et ses gains. En tester l'argumentation avec Claude, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un rescrit sur un management package décrit chaque dirigeant et ses gains. Claude pourrait en tester l'argumentation en ne voyant que « Manager A / Holding B », pseudonymisé sur vos postes. Est-ce envisageable chez Cazals Manzo ?",
+  "objetEmail": "rescrits management package et Claude"
+ },
+ {
+  "id": 525,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le carve-out des activités Airbus de Sogeclair vers Akkodis. Curieuse : anonymiser une note fiscale multi-pays avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un carve-out comme Sogeclair / Akkodis, la note fiscale relève de l'information privilégiée avant annonce. La passer dans Claude, vous l'auriez fait ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur le carve-out des activités Airbus de Sogeclair vers Akkodis, la note fiscale aurait pu passer dans Claude en « Cédant A / Acquéreur B », montants masqués, sans que rien ne quitte le cabinet. Est-ce envisageable ?",
+  "objetEmail": "Sogeclair / Akkodis et Claude"
+ },
+ {
+  "id": 526,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre article sur les management packages et le PEA. Curieuse : anonymiser les managers avant de passer une note dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une note sur un management package, avec noms des managers et prix d'entrée, vous la feriez relire par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez écrit sur les management packages et le PEA. Ces notes mêlent noms de managers et prix d'entrée : Claude pourrait les relire en ne voyant que « Manager A / Holding B ». Est-ce un usage envisageable ?",
+  "objetEmail": "management packages, PEA et Claude"
+ },
+ {
+  "id": 509,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le pre-seed de Fleuret AI avec Raise Ventures. Curieuse : anonymiser term sheet et cap table avant d'utiliser l'IA vous-mêmes, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un tour comme Fleuret AI, la term sheet et le pacte avant annonce, vous les feriez relire par Claude ? Ou les noms des fondateurs l'excluent ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez conseillé Raise Ventures sur le pre-seed de Fleuret AI. Sur ce type de tour, term sheet et pacte pourraient passer dans Claude en « Start-up A / Fonds B », la réidentification se faisant au cabinet. Est-ce envisageable ?",
+  "objetEmail": "Fleuret AI et Claude"
+ },
+ {
+  "id": 510,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la revue juridique de la Série A de HyLight. Curieuse : anonymiser les contrats clients d'une data room avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une revue comme HyLight, faire passer les contrats clients nominatifs dans Claude, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur la Série A de HyLight, votre équipe a mené la revue juridique pour les leads. Cette data room pourrait passer dans Claude en « Start-up A / Client B », sans qu'aucun contrat nominatif ne quitte le cabinet. Est-ce envisageable ?",
+  "objetEmail": "HyLight, revue juridique et Claude"
+ },
+ {
+  "id": 527,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le classement « Excellent » du cabinet en contentieux fiscal. Curieuse : anonymiser le contribuable avant de passer un dossier dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une proposition de rectification avec nom du contribuable et montants redressés, vous la feriez analyser par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Une proposition de rectification et votre réponse contiennent nom du contribuable et montants redressés. Claude pourrait les analyser en ne voyant que « Société A » et des montants masqués. Est-ce envisageable chez Chaumont Quéré ?",
+  "objetEmail": "rectifications et Claude"
+ },
+ {
+  "id": 528,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le classement « Excellent » en contentieux fiscal et Best Lawyers 2026. Curieuse : anonymiser un mémoire avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un mémoire devant le tribunal administratif, avec comptes et montage du client, vous le feriez relire par Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un mémoire devant le tribunal administratif expose comptes et montage du client. Claude pourrait le relire en ne voyant que « Société A / Dirigeant B », rien ne sortant du cabinet. Est-ce envisageable chez Chaumont Quéré ?",
+  "objetEmail": "mémoires fiscaux et Claude"
+ },
+ {
+  "id": 685,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création de Clayton sur les actifs immatériels. Curieuse : anonymiser une licence de marque avant de la passer dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une licence de marque ou une mise en demeure de contrefaçon, avec redevances, vous la passeriez dans Claude ? Ou c'est exclu tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Chez Clayton, une licence de marque peut passer dans Claude en « Titulaire A / Licencié B », redevances masquées : la pseudonymisation se fait sur votre poste, les noms reviennent dans la réponse. Est-ce un usage envisageable ?",
+  "objetEmail": "licences de marque et Claude"
+ },
+ {
+  "id": 686,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création de Clayton en PI, IT et données. Curieuse : anonymiser un audit RGPD ou un DPA avant de le passer dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un registre de traitements ou un DPA avec prestataires nommés, vous le passeriez dans ChatGPT ? Ou votre pratique données vous le fait éviter ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Chez Clayton, un audit RGPD ou un DPA peut passer dans ChatGPT en « Responsable A / Sous-traitant B », pseudonymisé sur votre poste, les vrais noms revenant dans la réponse. Est-ce un usage envisageable ?",
+  "objetEmail": "audits RGPD et ChatGPT"
+ },
+ {
+  "id": 655,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création de Clover et votre pôle IT-Data. Curieuse : quelles données client passent dans le LLM d'un cabinet, c'est un sujet que vos clients vous posent ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : vous conseillez sur l'IA et le Data Act, mais chez Clover, un prompt avec le nom d'un client, vous l'envoyez dans Claude ou ChatGPT ? Ou vous l'évitez ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous conseillez sur l'IA et le Data Act : un prompt avec le nom d'un client reste un transfert de données. La pseudonymisation locale avant Claude ou ChatGPT règle ce point. Est-ce un sujet chez Clover ?",
+  "objetEmail": "Clover, Data Act et Claude"
+ },
+ {
+  "id": 656,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre distinction Best Lawyers 2027 en M&A, peu après le lancement de Clover. Curieuse : anonymiser SPA et data room avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une cession, le SPA avec noms des fondateurs et prix, vous le passeriez dans Claude pour comparer les versions ? Ou ces documents restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Distinguée Best Lawyers 2027 en M&A peu après le lancement de Clover : sur une cession, SPA et data room peuvent passer dans Claude en « Société A / Fondateur B », pseudonymisés sur votre poste. Est-ce un usage envisageable ?",
+  "objetEmail": "Clover, SPA et Claude"
+ },
+ {
+  "id": 602,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le classement « Excellent » du cabinet en pénal des affaires. Curieuse : anonymiser un dossier AMF avant de le passer dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un dossier AMF, c'est de l'information privilégiée par définition. Faire analyser les pièces par ChatGPT, vous le feriez si seuls « Émetteur A, Dirigeant B » sortaient ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier AMF, c'est de l'information privilégiée par définition : rien ne peut partir chez OpenAI en clair. ChatGPT pourrait pourtant analyser vos pièces en ne voyant que « Émetteur A / Dirigeant B ». Est-ce envisageable pour vous ?",
+  "objetEmail": "dossiers AMF et ChatGPT"
+ },
+ {
+  "id": 603,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre offre enquêtes internes. Curieuse : anonymiser mails et auditions de salariés avant de faire le premier tri avec l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une enquête interne, ce sont des milliers de mails et des auditions nominatives. Faire le premier tri avec Claude, vous le feriez ? Ou c'est exclu tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Une enquête interne, ce sont des milliers de mails et des auditions nominatives. L'IA peut faire le premier tri en ne voyant que « Salarié A / Fournisseur B », les vrais noms restant au cabinet. Est-ce un usage envisageable ?",
+  "objetEmail": "enquêtes internes et Claude"
+ },
+ {
+  "id": 663,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu l'article de Colbert : RGPD et IA générative, « un idéal impossible ». Curieuse : anonymiser un plan de sauvegarde avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : en restructuring, liste des créanciers et plan de sauvegarde sont confidentiels. Les passer dans ChatGPT, vous le feriez si débiteur et créanciers étaient pseudonymisés avant ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre cabinet a écrit que la conformité RGPD des IA génératives était « un idéal impossible ». Sur un plan de sauvegarde, débiteur et créanciers pourraient être pseudonymisés sur le poste avant ChatGPT. Est-ce envisageable ?",
+  "objetEmail": "restructuring, créanciers et ChatGPT"
+ },
+ {
+  "id": 664,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu l'article de Colbert : RGPD et IA générative, « un idéal impossible ». Curieuse : anonymiser vos conclusions avant l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : votre équipe assiste des acteurs de l'IA, mais en contentieux, des conclusions avec l'identité des parties, vous les passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Colbert a qualifié la conformité RGPD des IA génératives d'« idéal impossible ». Vos conclusions pourraient passer dans Claude en « Société A contre Société B », pseudonymisées sur le poste et réidentifiées au retour. Est-ce envisageable ?",
+  "objetEmail": "conclusions, RGPD et Claude"
+ },
+ {
+  "id": 683,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création de Corduas Cren et son desk italien. Curieuse : anonymiser un pacte franco-italien avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un pacte ou un litige d'associés franco-italien, en deux langues, vous le feriez relire par Claude ? Ou les noms des groupes vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous traitez des « dossiers complexes et sensibles », souvent franco-italiens : un pacte peut passer dans Claude en « Società A / Socio B », pseudonymisé sur votre poste et réidentifié au retour. Est-ce envisageable ?",
+  "objetEmail": "desk italien, pactes et Claude"
+ },
+ {
+  "id": 684,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous faites du pénal des affaires chez Corduas Cren. Curieuse : anonymiser un PV d'audition avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un procès-verbal d'audition ou un rapport d'expert-comptable, vous le passeriez dans ChatGPT ou Claude ? Ou c'est exclu tant que noms et montants y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En pénal des affaires, un procès-verbal d'audition ne doit jamais partir tel quel dans un LLM. Noms et montants peuvent être pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinjectés. Est-ce un usage envisageable ?",
+  "objetEmail": "pénal des affaires et ChatGPT"
+ },
+ {
+  "id": 497,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre travail avec les institutions ordinales sur la legaltech. Curieuse : anonymiser les pièces clients avant l'IA, c'est un sujet que l'Ordre aborde ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un pacte que Claude ne verrait qu'en « Société A / Client B », réidentifié au cabinet, répondrait-il selon vous aux exigences déontologiques ? Ou l'Ordre attend autre chose ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous travaillez avec l'Ordre sur la legaltech. Un pacte d'associés que Claude ne verrait qu'en « Société A / Client B », réidentifié au cabinet, répondrait-il aux exigences déontologiques selon vous ?",
+  "objetEmail": "legaltech, déontologie et Claude"
+ },
+ {
+  "id": 498,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu DELCADE aux côtés des managers de CO-NECT face à Innerinvest. Curieuse : anonymiser un pacte avant de le passer dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une opération comme CO-NECT, le pacte avec managers associés et prix, vous le feriez relire par Claude ? Ou il reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "DELCADE a accompagné les managers de CO-NECT lors de l'entrée d'Innerinvest. Le pacte pourrait passer dans Claude en « Manager A / Investisseur B », sans qu'aucun nom ne quitte le cabinet. Est-ce envisageable pour vous ?",
+  "objetEmail": "CO-NECT / Innerinvest et Claude"
+ },
+ {
+  "id": 475,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la Série A de Vocca avec Norrsken VC. Curieuse : anonymiser une data room de start-up santé avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une revue comme Vocca, contrats et données de partenaires médicaux, vous les passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez conseillé Norrsken VC sur la Série A de 20 M$ de Vocca. Data room et pacte pourraient passer dans Claude en « Start-up A / Fonds B », sans qu'aucun nom ne quitte le cabinet. Est-ce un usage envisageable ?",
+  "objetEmail": "Vocca / Norrsken et Claude"
+ },
+ {
+  "id": 531,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu que vous tenez à « une stricte confidentialité dans le suivi des dossiers ». Curieuse : est-ce ce qui vous retient d'utiliser l'IA sur un rescrit ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une restructuration patrimoniale ou un rescrit avec le patrimoine d'une famille, vous le passeriez dans Claude si seuls « Holding A / Famille B » sortaient ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre fiche insiste sur « une stricte confidentialité dans le suivi des dossiers ». Sur un rescrit, Claude ne verrait que « Holding A / Famille B » et des montants masqués, rien ne quittant le cabinet. Est-ce envisageable ?",
+  "objetEmail": "fiscalité patrimoniale et Claude"
+ },
+ {
+  "id": 529,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le cabinet aux côtés des dirigeants de Sebia face à Warburg Pincus. Curieuse : anonymiser un management package avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un management package comme sur Sebia, avec noms, prix d'entrée et gains attendus, vous le feriez analyser par Claude ? Ou il reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur l'entrée de Warburg Pincus chez Sebia, vous conseilliez l'équipe dirigeante. Claude pourrait analyser ce type de management package en ne voyant que « Manager A / Holding B », montants masqués. Est-ce envisageable ?",
+  "objetEmail": "Sebia, management package et Claude"
+ },
+ {
+  "id": 530,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu les fonds de continuation Olyos et Syclef du cabinet. Curieuse : anonymiser le réinvestissement des managers avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un fonds de continuation, le mémo fiscal des managers avec plus-values, vous le passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur un fonds de continuation comme Olyos ou Syclef, le mémo fiscal des managers pourrait passer dans Claude en « Manager A / Fonds B », sans que rien ne quitte le cabinet. Est-ce un usage envisageable ?",
+  "objetEmail": "fonds de continuation et Claude"
+ },
+ {
+  "id": 568,
+  "noteLinkedin": "Bonjour {{firstName}}, ancien de la DGCCRF, vous défendez des groupes alimentaires et cosmétiques. Curieuse : anonymiser un PV DGCCRF avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : DDG forme à l'IA Act, mais en interne, un procès-verbal DGCCRF avec produit et client nommés, vous le passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un procès-verbal ou une injonction DGCCRF nomme le produit et le client. Claude pourrait l'analyser en ne voyant que « Fabricant A / Produit B », rien ne quittant DDG. Est-ce un usage envisageable pour vous ?",
+  "objetEmail": "DGCCRF, procès-verbaux et Claude"
+ },
+ {
+  "id": 521,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu l'alliance avec Fairhurst & Pisarenko et l'accord avec Qianhai. Curieuse : anonymiser holdings et familles avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une structuration de trust ou de holding qui circule entre cabinets alliés, avec bénéficiaires nommés, vous la passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avec Fairhurst & Pisarenko et Qianhai, vos structurations de holdings et de trusts circulent entre cabinets. Claude pourrait les relire en ne voyant que « Holding A / Famille B », les noms restant chez vous. Est-ce envisageable ?",
+  "objetEmail": "trusts, alliances et Claude"
+ },
+ {
+  "id": 638,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous mêlez entreprises et fiscal chez Eleom Montpellier. Curieuse : anonymiser un montage de dirigeant avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une cession de parts ou un montage fiscal de dirigeant, vous le passeriez dans Claude ? Ou noms et montants vous font éviter ces outils ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Une cession de parts ou un montage fiscal de dirigeant contient des noms et montants qu'on ne veut pas voir chez OpenAI. Claude pourrait travailler en ne voyant que « Société A / Associé B ». Est-ce envisageable chez Eleom ?",
+  "objetEmail": "cessions de parts et Claude"
+ },
+ {
+  "id": 682,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la création d'Ether, dédié à la fiscalité de l'innovation. Curieuse : anonymiser un dossier CIR avant de le passer dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un dossier de CIR décrit des travaux de R&D non publiés. Le passer dans Claude pour le structurer, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier de CIR décrit des travaux de R&D que vos clients n'ont pas encore publiés. Pseudonymisé sur votre poste, il pourrait passer dans Claude, les vrais noms revenant dans la réponse. Est-ce envisageable chez Ether ?",
+  "objetEmail": "dossiers CIR et Claude"
+ },
+ {
+  "id": 569,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Excellent » en contentieux fiscal. Curieuse : anonymiser un dossier prix de transfert avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une proposition de rectification sur des prix de transfert, avec comptes du groupe, vous la feriez analyser par Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Une proposition de rectification sur des prix de transfert pourrait passer dans Claude en « Société mère A / Filiale B », montants masqués, sans que rien ne quitte le cabinet. Est-ce envisageable chez Everlaw & Tax ?",
+  "objetEmail": "prix de transfert et Claude"
+ },
+ {
+  "id": 570,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre classement « Excellent » en fiscalité des LBO. Curieuse : anonymiser un mémo de structuration avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un mémo fiscal de LBO avec management package et dette, vous le passeriez dans Claude ? Ou noms et montants l'excluent ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une structuration LBO, le mémo fiscal pourrait passer dans Claude en « Holding A / Manager B », montants masqués, sans que rien ne quitte le cabinet. Est-ce un usage envisageable chez Everlaw & Tax ?",
+  "objetEmail": "mémos LBO et Claude"
+ },
+ {
+  "id": 477,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu GATE classé « Excellent » en capital-risque et distressed M&A. Curieuse : anonymiser la data room d'une cible en difficulté avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : en distressed M&A, offres de reprise et data room de la cible, vous les passeriez dans Claude ? Ou c'est exclu tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "En distressed M&A comme en capital-risque, la data room contient ce qu'il y a de plus sensible. Claude pourrait la relire en ne voyant que « Cible A / Repreneur B », les noms restant chez GATE. Est-ce envisageable ?",
+  "objetEmail": "distressed M&A et Claude"
+ },
+ {
+  "id": 478,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous faites du M&A chez GATE depuis plus de 20 ans. Curieuse : anonymiser SPA et garantie de passif avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un SPA avec prix, cédants et risques identifiés, vous le soumettriez à Claude ? Ou ces documents restent hors IA tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vingt ans de SPA et de garanties de passif : Claude pourrait les relire en ne voyant que « Vendeur A / Acquéreur B », la réidentification se faisant au retour, dans le cabinet. Est-ce un usage envisageable chez GATE ?",
+  "objetEmail": "SPA, garanties de passif et Claude"
+ },
+ {
+  "id": 501,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous avez fondé GCA, 15 avocats entre M&A et pénal. Curieuse : anonymiser SPA et pactes avant d'utiliser l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un SPA ou un pacte de PME, avec prix et cédants, vous le feriez relire par Claude ? Ou ces documents restent hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Avec 15 avocats, chaque heure compte. Claude pourrait relire vos SPA et pactes en ne voyant que « Société A / Client B », la réidentification restant chez GCA. Est-ce un usage envisageable pour vous ?",
+  "objetEmail": "SPA chez GCA et Claude"
+ },
+ {
+  "id": 502,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu GCA classé en contentieux d'acquisition. Curieuse : anonymiser un mémoire de garantie de passif avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un mémoire sur une garantie de passif, avec cédants, acquéreur et chiffres, vous le feriez travailler par Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un mémoire sur une garantie de passif cite cédants, acquéreur et chiffres. Claude pourrait le travailler en ne voyant que « Cédant A / Acquéreur B », les noms restant chez GCA. Est-ce un usage envisageable ?",
+  "objetEmail": "contentieux de garantie de passif et Claude"
+ },
+ {
+  "id": 553,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Galm aux côtés d'ETERNAM et votre conférence sur les fonds immobiliers. Curieuse : anonymiser un état locatif avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une acquisition d'actif, la promesse et l'état locatif avec loyers nominatifs, vous les passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une acquisition d'actif, la promesse et l'état locatif pourraient passer dans Claude en « Vendeur A / Actif B », loyers masqués, rien ne quittant le cabinet. Est-ce un usage envisageable chez Galm ?",
+  "objetEmail": "états locatifs et Claude"
+ },
+ {
+  "id": 558,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre note « Legal privilege à la française : les décrets sont parus ». Curieuse : une consultation protégée passée dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : vous décrivez le formalisme de confidentialité des consultations. Une consultation envoyée dans ChatGPT, est-ce compatible selon vous ? Ou faut-il d'abord en retirer noms et chiffres ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez décrypté les décrets sur le legal privilege. Une consultation protégée qui part dans ChatGPT perd son intérêt, sauf si noms et chiffres sont pseudonymisés sur le poste avant envoi. Est-ce un sujet chez Grall ?",
+  "objetEmail": "legal privilege et ChatGPT"
+ },
+ {
+  "id": 559,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la note de Grall sur le legal privilege. Curieuse : même exigence pour l'IA, anonymiser une convention annuelle avant de l'y passer, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : une convention annuelle avec conditions tarifaires fournisseur/distributeur, vous la passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre cabinet vient de décrypter le legal privilege. Même exigence pour l'IA : une convention annuelle pourrait passer dans Claude en « Fournisseur A / Distributeur B », prix masqués. Est-ce envisageable chez Grall ?",
+  "objetEmail": "conventions annuelles et Claude"
+ },
+ {
+  "id": 646,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous mêlez fiscal et M&A chez Hepta-Conseil à Lille. Curieuse : anonymiser la note fiscale d'un cédant avant de l'utiliser dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : la note fiscale du cédant (apport-cession, plus-values, holding), vous la feriez relire par Claude ? Ou elle reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Sur une cession, la note fiscale du cédant est l'un des documents les plus personnels du dossier. Claude pourrait la relire en ne voyant que « Cédant A / Holding B ». Est-ce envisageable chez Hepta-Conseil ?",
+  "objetEmail": "notes fiscales de cédants et Claude"
+ },
+ {
+  "id": 647,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous pratiquez sociétés et M&A chez Hepta-Conseil. Curieuse : anonymiser un pacte d'associés avant de le passer dans l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un pacte d'associés avec noms, prix et clauses de sortie, vous le feriez relire par Claude ? Ou il reste hors IA ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre pacte d'associés, Claude ne le verrait qu'en « Société A / Associé B » : noms, prix et clauses restent sur vos postes, la réponse revient en clair. Est-ce un usage envisageable chez Hepta-Conseil ?",
+  "objetEmail": "pactes d'associés et Claude"
+ },
+ {
+  "id": 577,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre lettre sur les préconisations du médecin du travail. Curieuse : anonymiser un dossier d'inaptitude avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un dossier d'inaptitude, c'est un nom de salarié et un avis médical. Le faire analyser par ChatGPT, vous le feriez ? Ou c'est exclu tant que ces données y sont ? J'essaie de comprendre comment les avocats en droit social gèrent ça en vrai.",
+  "accrocheEmail": "Votre lettre du 6 novembre sur le médecin du travail le montre : un dossier d'inaptitude, c'est un nom de salarié et des données de santé. Comment le faire analyser par ChatGPT sans que ces informations sortent du cabinet ?",
+  "objetEmail": "inaptitude, données de santé et ChatGPT"
+ },
+ {
+  "id": 616,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre article Option Finance sur DORA et la résilience bancaire. Curieuse : anonymiser les pièces d'un client bancaire avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : DORA encadre les prestataires TIC des banques. Un cabinet qui passe les pièces d'un client bancaire dans ChatGPT, est-ce un risque que vous voyez ? Ou c'est simplement exclu chez vous ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous expliquez dans Option Finance comment DORA encadre les prestataires TIC des banques. Un cabinet qui envoie les pièces d'un client bancaire à ChatGPT crée ce risque, sauf si rien d'identifiant ne sort. Comment le gérez-vous ?",
+  "objetEmail": "DORA, secret bancaire et ChatGPT"
+ },
+ {
+  "id": 606,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que le cabinet promet un traitement « parfaitement confidentiel ». Curieuse : est-ce ce qui vous retient d'utiliser l'IA sur un dossier d'abus de marché ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier d'abus de marché, l'information privilégiée rend ChatGPT impensable. Et si l'outil ne voyait que « Émetteur A, Initié B », ce serait envisageable ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous promettez un traitement « parfaitement confidentiel ». C'est précisément ce qui bloque ChatGPT sur un dossier d'abus de marché, sauf si l'IA ne voit que « Émetteur A / Initié B ». Est-ce envisageable pour vous ?",
+  "objetEmail": "abus de marché et ChatGPT"
+ },
+ {
+  "id": 607,
+  "noteLinkedin": "Bonjour {{firstName}}, je vois que vous traitez corruption, blanchiment et abus de marché. Curieuse : anonymiser virements et intermédiaires avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un dossier de corruption internationale mêle virements, intermédiaires et dirigeants nommés. En faire cartographier les flux par ChatGPT, vous le feriez ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier de corruption internationale mêle virements, intermédiaires et dirigeants nommés. ChatGPT en dresserait la cartographie en minutes, s'il ne voyait que des pseudonymes. Est-ce un usage envisageable pour vous ?",
+  "objetEmail": "corruption internationale et ChatGPT"
+ },
+ {
+  "id": 650,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Jaberson s'implanter dans les Landes et promouvoir une associée financement. Curieuse : anonymiser les pactes avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec plus d'avocats, plus de tentations ChatGPT. Un pacte de levée de fonds ou une cession de PME, vous le passeriez dans Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Jaberson s'étend : nouveaux bureaux, nouvelle associée financement. Un pacte de levée de fonds peut passer dans Claude en ne montrant que « Start-up A / Fonds B », pseudonymisé sur vos postes. Est-ce envisageable ?",
+  "objetEmail": "croissance de Jaberson et Claude"
+ },
+ {
+  "id": 540,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le pôle IA créé par le cabinet pour « expérimenter avec rigueur ». Curieuse : anonymiser un management package avant de le tester, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : votre pôle IA identifie les usages pertinents. Un management package avec rémunérations nominatives, vous le testeriez dans Claude ? Ou c'est exclu tant que les noms y sont ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre cabinet a créé un pôle IA pour « expérimenter avec rigueur ». Sur un management package, Claude ne verrait que « Manager A / Holding B », la pseudonymisation se faisant sur vos postes. Est-ce un usage à tester ?",
+  "objetEmail": "pôle IA et management packages"
+ },
+ {
+  "id": 541,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre analyse du BOFiP d'octobre sur les management packages. Curieuse : anonymiser les gains des managers avant de passer un package dans l'IA, un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un management package avec gains nominatifs et plafonds par personne, vous le feriez relire par Claude via votre pôle IA ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre analyse du BOFiP sur les management packages croise le pôle IA du cabinet. Claude pourrait relire un package en ne voyant que « Manager A / Holding B », montants masqués. Est-ce un usage envisageable ?",
+  "objetEmail": "BOFiP, management packages et Claude"
+ },
+ {
+  "id": 578,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu J&Actu Tech & Data n°30 sur la consultation AI Act. Curieuse : côté cabinet, anonymiser un registre RGPD avant de le passer dans l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous passez un contrat de licence ou un registre RGPD dans ChatGPT, comment garantissez-vous que les données du client ne sortent pas ? Ou vous l'évitez ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Votre J&Actu Tech & Data décortique l'analyse d'impact de l'AI Act. Côté cabinet, quand un contrat de licence passe dans ChatGPT, comment garantissez-vous que les données du client ne sortent pas ?",
+  "objetEmail": "AI Act, registres RGPD et ChatGPT"
+ },
+ {
+  "id": 579,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre article sur les deepfakes et le droit à l'image face à l'IA. Curieuse : anonymiser un dossier de contrefaçon avant de l'y passer, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier de contrefaçon, pièces et stratégie avec la marque cliente, vous les feriez analyser par Claude ? Ou c'est exclu ? J'essaie de comprendre comment les avocats d'affaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez écrit sur les deepfakes face à l'IA. Sur un dossier de contrefaçon, Claude peut analyser les pièces en ne voyant que « Titulaire A / Contrefacteur B », le nom du client restant chez Joffe. Est-ce envisageable ?",
+  "objetEmail": "contrefaçon et Claude"
+ },
+ {
+  "id": 643,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre rubrique « Entreprises à reprendre ». Curieuse : une cession de PME restant secrète jusqu'au closing, anonymiser avant d'utiliser l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : un protocole de cession et sa garantie de passif avant closing, vous les feriez relire par Claude ? Ou l'identité du cédant l'exclut ? J'essaie de comprendre comment les avocats en transmission gèrent ça en vrai.",
+  "accrocheEmail": "Une cession de PME reste secrète jusqu'au closing. Claude pourrait relire protocole et garantie de passif en ne voyant que « Cédant A / Repreneur B », pseudonymisés sur votre poste. Est-ce envisageable chez Kacertis ?",
+  "objetEmail": "transmission de PME et Claude"
+ }
+]
