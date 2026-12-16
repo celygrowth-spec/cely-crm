@@ -140,216 +140,6 @@
   "objetEmail": "Sumeria, réquisitions et ChatGPT"
  },
  {
-  "id": 57,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat avec une école chez Mainbot, données d'élèves, anonymisé avant l'IA ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat avec un établissement scolaire ou un dossier élèves avec ChatGPT, les données de mineurs, c'est un frein concret ? Ou vous évitez tout simplement l'IA sur ces documents ? J'essaie de comprendre comment les general counsels à temps partagé gèrent ça en vrai.",
-  "accrocheEmail": "Mainbot intègre l'IA dans ses solutions d'apprentissage. Un contrat avec une école ou un dossier élèves relu par ChatGPT, ce sont des données de mineurs : les pseudonymiser sur le poste avant l'envoi, est-ce un sujet pour vous ?",
-  "objetEmail": "Mainbot, données d'élèves et IA"
- },
- {
-  "id": 272,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. L'IA, 2e compétence demandée chez Malt. Curieuse : un contrat-cadre dans l'IA, anonymisé avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat-cadre grand compte ou un dossier freelance avec ChatGPT ou Claude, les noms de clients et de freelances, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Selon le rapport Tech Trends 2026 de Malt, l'IA est la 2e compétence la plus demandée. Côté juridique, pseudonymiser clients et freelances sur le poste avant de relire un contrat-cadre avec ChatGPT : est-ce un sujet pour vous ?",
-  "objetEmail": "Malt, contrats-cadres et IA"
- },
- {
-  "id": 59,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un dossier KYC de plateforme chez Mangopay relu par l'IA, vous l'anonymisez avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez faire relire un contrat plateforme ou un dossier KYC par ChatGPT ou Claude, les noms et données de paiement, c'est un problème concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les établissements de monnaie électronique gèrent ça en vrai.",
-  "accrocheEmail": "Mangopay communique sur la conformité des paiements multi-parties. Un dossier KYC ou un contrat plateforme relu par ChatGPT expose identités et flux : les pseudonymiser sur le poste avant l'envoi, est-ce un besoin pour vous ?",
-  "objetEmail": "Mangopay, dossiers KYC et IA"
- },
- {
-  "id": 261,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : une demande d'accès RGPD chez Mangopay, données de paiement, anonymisée avant l'IA ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez traiter une demande d'accès RGPD ou relire un DPA plateforme avec ChatGPT, les données de paiement et KYC des utilisateurs finaux, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
-  "accrocheEmail": "Mangopay communique sur la conformité des paiements multi-parties. Une demande d'accès RGPD passée dans ChatGPT, ce sont des données de paiement : les pseudonymiser sur le poste avant l'envoi, puis les réinsérer, est-ce un sujet ?",
-  "objetEmail": "Mangopay, privacy et ChatGPT"
- },
- {
-  "id": 120,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un litige vendeur ManoMano relu par l'IA, noms et données clients, vous les masquez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat vendeur ou un litige consommateur avec ChatGPT ou Claude, les noms de vendeurs et de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques de marketplaces gèrent ça en vrai.",
-  "accrocheEmail": "Chez ManoMano, un litige consommateur ou un contrat vendeur contient noms et données clients. Les pseudonymiser sur le poste avant ChatGPT ou Claude, puis les réinsérer : est-ce un besoin pour votre équipe ?",
-  "objetEmail": "ManoMano, litiges vendeurs et IA"
- },
- {
-  "id": 44,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Juridique et RH chez ManoMano : curieuse, un dossier salarié dans l'IA, vous l'anonymisez avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez utiliser ChatGPT ou Claude sur un contrat marketplace ou un dossier RH, les noms de vendeurs et de salariés, c'est un problème concret ? Ou vous évitez ces outils sur ces documents ? J'essaie de comprendre comment les secrétaires généraux gèrent ça en vrai.",
-  "accrocheEmail": "Vous dirigez juridique et RH de ManoMano. Un contrat marketplace ou un dossier salarié passé dans ChatGPT expose des noms : les pseudonymiser sur le poste avant l'envoi, puis les réinsérer, est-ce un sujet pour vos équipes ?",
-  "objetEmail": "ManoMano, dossiers RH et IA"
- },
- {
-  "id": 331,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un PV d'AG ou un impayé chez Matera relu par l'IA, les copropriétaires, anonymisés ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un procès-verbal d'AG ou un dossier d'impayés avec ChatGPT, les noms de copropriétaires, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes de syndics gèrent ça en vrai.",
-  "accrocheEmail": "Chez Matera, un procès-verbal d'AG ou un dossier d'impayés contient noms de copropriétaires. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour votre équipe ?",
-  "objetEmail": "Matera, PV d'AG et ChatGPT"
- },
- {
-  "id": 146,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Meta, un contentieux relu par un LLM, les données personnelles, anonymisées avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez faire tourner un LLM, même interne, sur une pièce de contentieux, les données personnelles des parties, c'est un frein concret ? Ou vous évitez l'IA sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Meta édite lui-même des modèles d'IA. Côté contentieux, une pièce relue par un LLM contient des données personnelles : les pseudonymiser sur le poste avant l'envoi, puis les réinsérer, est-ce un sujet pour vous ?",
-  "objetEmail": "Meta, contentieux et LLM"
- },
- {
-  "id": 281,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Meta, éditeur de Llama, l'anonymisation avant l'IA, un sujet de débat public ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans vos échanges avec les pouvoirs publics, l'anonymisation des données avant de les confier à un LLM revient-elle comme un sujet concret ? Ou le débat se concentre-t-il ailleurs ? J'essaie de comprendre comment les affaires publiques gèrent ça en vrai.",
-  "accrocheEmail": "Meta édite lui-même des modèles d'IA (Llama). Dans vos échanges publics, la pseudonymisation des données sur le poste avant tout envoi à un LLM revient-elle comme une attente concrète ?",
-  "objetEmail": "Llama et pseudonymisation des données"
- },
- {
-  "id": 198,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Bercy teste un assistant IA. Curieuse : un avis juridique nominatif, vous l'anonymisez avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec l'assistant IA testé à Bercy, quand vous voulez l'utiliser sur une note ou un dossier contentieux, les noms d'entreprises et de personnes, c'est un frein concret ? Ou ces dossiers restent hors IA ? J'essaie de comprendre comment les juristes du ministère gèrent ça en vrai.",
-  "accrocheEmail": "Bercy teste un assistant IA auprès de 2 500 agents et a créé la DIAN. Un avis ou un contentieux nominatif ne peut pas tout y passer : le pseudonymiser sur le poste avant l'envoi, est-ce un sujet ?",
-  "objetEmail": "assistant IA de Bercy et contentieux"
- },
- {
-  "id": 230,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un litige hôte/voyageur chez Misterb&b dans ChatGPT, vous l'anonymisez avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un ticket support ou un litige hôte/voyageur avec ChatGPT, les noms, adresses et données de profils, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les DPO de plateformes gèrent ça en vrai.",
-  "accrocheEmail": "Chez Misterb&b, un litige hôte/voyageur mêle noms, adresses et données de profils sensibles. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
-  "objetEmail": "Misterb&b, litiges et ChatGPT"
- },
- {
-  "id": 31,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Vous défendez le juriste augmenté. Curieuse : les clients réglementés anonymisent-ils avant Le Chat ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : les clients réglementés de Mistral (banques, défense, santé) hésitent-ils à envoyer des documents nominatifs à un LLM, même souverain ? Et vous-même, quand vous utilisez Le Chat sur un contrat, vous anonymisez avant ? J'essaie de comprendre comment les general counsels de l'IA gèrent ça en vrai.",
-  "accrocheEmail": "Vous portez la vision du juriste augmenté par l'IA. Les clients réglementés hésitent à envoyer des documents nominatifs à un LLM, même souverain : pseudonymiser sur le poste avant l'envoi lève-t-il ce frein selon vous ?",
-  "objetEmail": "Mistral AI et documents nominatifs"
- },
- {
-  "id": 318,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : une réclamation commerçant chez Monext relue par l'IA, numéros de compte, anonymisés ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat d'acquisition ou une réclamation commerçant avec ChatGPT, les numéros de compte et noms de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Chez Monext, une réclamation commerçant ou une annexe PCI DSS contient numéros de compte et noms. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un besoin pour votre équipe ?",
-  "objetEmail": "Monext, réclamations et ChatGPT"
- },
- {
-  "id": 159,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : des relevés de cartes Mooncard relus par l'IA, noms et dépenses, vous les masquez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un litige client ou des relevés de cartes affaires avec ChatGPT, les noms de salariés, fournisseurs et dépenses, c'est un frein concret ? Ou vous évitez ces outils à cause du secret professionnel ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Agent de Treezor, Mooncard traite des relevés de cartes affaires : noms de salariés, fournisseurs, dépenses. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
-  "objetEmail": "Mooncard, relevés de cartes et IA"
- },
- {
-  "id": 144,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un dossier KYC créateur chez MYM relu par l'IA, l'identité réelle, vous la masquez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un contrat créateur ou un signalement avec ChatGPT, les identités réelles derrière les pseudonymes, c'est un problème concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Chez MYM, contrats créateurs et dossiers KYC révèlent les identités réelles derrière les pseudonymes. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour votre équipe ?",
-  "objetEmail": "MYM, dossiers créateurs et IA"
- },
- {
-  "id": 107,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Mytraffic lance Gini aux États-Unis. Curieuse : un contrat enseigne dans l'IA, anonymisé avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat client ou des données de fréquentation d'enseignes avec ChatGPT ou Claude, les noms de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Mytraffic ouvre Gini aux États-Unis. Vos contrats clients et données de fréquentation d'enseignes restent confidentiels : les pseudonymiser sur le poste avant ChatGPT ou Claude, puis les réinsérer, est-ce un sujet pour vous ?",
-  "objetEmail": "Mytraffic, Gini et contrats clients"
- },
- {
-  "id": 67,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. N26 a mis Claude dans 15 cas d'usage. Curieuse : côté juridique, une réquisition, anonymisée avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : N26 utilise Claude sur plus de 15 cas d'usage internes. Côté juridique France, quand vous voulez l'utiliser sur une réquisition ou un litige client, les noms, IBAN et soldes, c'est un frein concret ? Ou ces dossiers restent hors IA ? J'essaie de comprendre comment les directions juridiques bancaires gèrent ça en vrai.",
-  "accrocheEmail": "N26 utilise Claude sur plus de 15 cas d'usage internes. Côté juridique, une réquisition ou un litige client contient noms et IBAN : les pseudonymiser sur le poste avant Claude, puis les réinsérer, est-ce un sujet pour vous ?",
-  "objetEmail": "N26, Claude et les réquisitions"
- },
- {
-  "id": 93,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. n8n prône l'IA auto-hébergée. Curieuse : vos DPA relus dans Claude, vous les anonymisez avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un DPA ou un contrat SaaS B2B avec ChatGPT ou Claude, les noms de clients et données traitées, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les heads of legal SaaS gèrent ça en vrai.",
-  "accrocheEmail": "n8n prône l'auto-hébergement de la stack IA pour garder les données chez le client. Même logique pour vos DPA : les pseudonymiser sur le poste avant ChatGPT ou Claude, puis les réinsérer, est-ce un sujet pour vous ?",
-  "objetEmail": "n8n, DPA et Claude"
- },
- {
-  "id": 115,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Nagra lance Venturi. Curieuse : une licence de brevets relue par l'IA, l'opérateur, vous le masquez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire une licence de brevets ou un contrat opérateur TV avec Copilot ou ChatGPT, les noms et conditions, c'est un frein concret ? Ou vous évitez l'IA sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Nagra lance Venturi, IA agentique intégrée à Azure. Vos licences de brevets et contrats opérateurs restent sous secret des affaires : les pseudonymiser sur le poste avant un outil IA, est-ce un sujet pour vous ?",
-  "objetEmail": "Nagra Venturi et vos licences"
- },
- {
-  "id": 248,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Nestlé a déployé NesGPT. Curieuse : ce qui y entre, vous l'anonymisez avant ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec NesGPT utilisé jusque dans les équipes juridiques, quand quelqu'un veut y passer un dossier consommateur, RH ou fournisseur, les données personnelles, c'est un frein concret ? Comment cadrez-vous ce qui y entre ? J'essaie de comprendre comment les juristes data gèrent ça en vrai.",
-  "accrocheEmail": "NesGPT est utilisé jusque dans les équipes juridiques de Nestlé. Les données consommateurs, RH ou fournisseurs qui y entrent pourraient être pseudonymisées sur le poste avant l'envoi : est-ce un sujet pour vous ?",
-  "objetEmail": "NesGPT et données personnelles"
- },
- {
-  "id": 128,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. newcleo face au débat CNDP. Curieuse : un contrat industriel relu par l'IA, vous l'anonymisez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat industriel ou un dossier lié au projet de réacteur avec un outil IA, les noms et données sensibles, c'est un frein concret ? Ou vous excluez l'IA sur ces documents ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Le réacteur de newcleo a fait l'objet d'un débat public CNDP. Contrats industriels et dossiers de sûreté restent confidentiels : les pseudonymiser sur le poste avant un outil IA, hors ligne, est-ce un sujet pour vous ?",
-  "objetEmail": "newcleo, contrats industriels et IA"
- },
- {
-  "id": 95,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat de licence nextProtein relu par l'IA, le procédé, vous l'anonymisez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat de licence ou un pacte d'investisseurs avec ChatGPT, les procédés et noms de partenaires, c'est un frein concret ? Ou vous évitez ces outils sur ces documents ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Chez nextProtein, procédés, licences et pactes d'investisseurs relèvent du secret des affaires. Les pseudonymiser sur le poste avant de les relire avec ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
-  "objetEmail": "nextProtein, licences et ChatGPT"
- },
- {
-  "id": 113,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Nexway détecte la fraude par IA. Curieuse : un chargeback relu par ChatGPT, l'acheteur, masqué ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un chargeback ou un contrat éditeur avec ChatGPT, les données acheteurs et noms d'éditeurs, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques et conformité gèrent ça en vrai.",
-  "accrocheEmail": "Nexway combine IA et règles pour détecter la fraude. Côté juridique, un chargeback ou un contrat éditeur contient données acheteurs : les pseudonymiser sur le poste avant ChatGPT, est-ce un sujet pour vous ?",
-  "objetEmail": "Nexway, chargebacks et ChatGPT"
- },
- {
-  "id": 191,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Kiln lance un serveur MCP. Curieuse : un contrat de staking relu par l'IA, le client, masqué ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat de staking ou un dossier KYC institutionnel avec Claude ou ChatGPT, les noms de clients et volumes, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Kiln se rend « AI-Agent Ready » avec un serveur MCP. Vos contrats de staking sous MiCA contiennent clients et volumes : les pseudonymiser sur le poste avant Claude, puis les réinsérer, est-ce un sujet pour vous ?",
-  "objetEmail": "Kiln, MCP et contrats de staking"
- },
- {
-  "id": 350,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat IT ou un jeu-concours NRJ relu par l'IA, données d'auditeurs, masquées ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat informatique ou un dossier de jeu-concours avec ChatGPT, les données d'auditeurs, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes IT des médias gèrent ça en vrai.",
-  "accrocheEmail": "Chez NRJ, jeux-concours et contrats informatiques brassent des données d'auditeurs en masse. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour votre équipe ?",
-  "objetEmail": "NRJ, données d'auditeurs et IA"
- },
- {
-  "id": 324,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Odigo mise sur l'IA agentique. Curieuse : un enregistrement d'appel analysé, vous l'anonymisez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une transcription d'appel d'un client bancaire ou public passe par un LLM, l'anonymisation des noms et données, c'est un sujet réglementaire concret pour vous ? Ou c'est réglé par contrat ? J'essaie de comprendre comment les responsables réglementaires gèrent ça en vrai.",
-  "accrocheEmail": "Odigo met en avant l'IA agentique pour ses centres de contact. Les conversations de vos donneurs d'ordre (banques, assureurs, public) pourraient être pseudonymisées avant tout LLM : est-ce un sujet réglementaire pour vous ?",
-  "objetEmail": "Odigo, IA agentique et appels clients"
- },
- {
-  "id": 108,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Onepilot, un ticket de client final dans l'IA, noms et adresses, anonymisés ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos agents ou vous-même voulez passer un ticket de client final dans ChatGPT, les noms, commandes et adresses, c'est un frein concret vis-à-vis des marques clientes ? Ou c'est interdit par contrat ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Chez Onepilot, les tickets traités pour les marques contiennent noms, commandes et adresses de leurs clients. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
-  "objetEmail": "Onepilot, tickets clients et ChatGPT"
- },
- {
-  "id": 258,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Onfido, un dossier avec pièces d'identité relu par l'IA, vous l'anonymisez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un dossier réglementaire contenant pièces d'identité ou données biométriques avec un LLM, c'est tout simplement exclu ? Ou vous anonymisez avant ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
-  "accrocheEmail": "Chez Onfido, pièces d'identité et biométrie sont des données sensibles RGPD. Les pseudonymiser sur le poste avant un outil IA, puis les réinsérer : est-ce un sujet pour votre équipe compliance ?",
-  "objetEmail": "Onfido, données biométriques et IA"
- },
- {
-  "id": 208,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Oodrive vend de la Diffusion Restreinte. Curieuse : chez vous, un contrat dans l'IA, anonymisé ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat client défense ou santé avec un outil IA, les noms et données sensibles, c'est exclu d'emblée ? Ou vous anonymisez avant ? J'essaie de comprendre comment les juristes IP/IT gèrent ça en vrai.",
-  "accrocheEmail": "Oodrive propose SecNumCloud et une offre Diffusion Restreinte. Vos contrats clients défense ou santé ne peuvent pas aller vers un LLM public : les pseudonymiser sur le poste, hors ligne, est-ce un sujet ?",
-  "objetEmail": "Oodrive, Diffusion Restreinte et IA"
- },
- {
-  "id": 295,
-  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Oodrive est qualifié SecNumCloud. Curieuse : un contrat client dans l'IA, vous l'anonymisez ?",
-  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez faire relire un contrat client du secteur public ou de la santé par un LLM, c'est tout simplement exclu chez Oodrive ? Ou vous anonymisez noms et données avant ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
-  "accrocheEmail": "Oodrive vend une collaboration souveraine qualifiée SecNumCloud. Vos contrats clients publics ou santé, eux, ne doivent pas partir vers un LLM public : les pseudonymiser sur le poste, est-ce un sujet ?",
-  "objetEmail": "Oodrive, SecNumCloud et contrats clients"
- },
- {
   "id": 83,
   "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. OpenClassrooms lance des programmes IA. Curieuse : un dossier d'apprenant, anonymisé avant l'IA ?",
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat employeur ou un dossier d'apprenant (CPF, alternance) avec ChatGPT, les données personnelles, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
@@ -684,5 +474,215 @@
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec l'application Sephora dans ChatGPT, quand vous voulez relire un contrat avec un éditeur IA à l'aide d'un LLM, les données clients et conditions, c'est un frein concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les juristes nouvelles technologies gèrent ça en vrai.",
   "accrocheEmail": "Sephora a lancé son application dans ChatGPT. Vos contrats avec les éditeurs IA touchent données fidélité et conditions : les pseudonymiser sur le poste avant un LLM, puis les réinsérer, est-ce un sujet ?",
   "objetEmail": "Sephora, ChatGPT et contrats IA"
+ },
+ {
+  "id": 57,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat avec une école chez Mainbot, données d'élèves, anonymisé avant l'IA ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat avec un établissement scolaire ou un dossier élèves avec ChatGPT, les données de mineurs, c'est un frein concret ? Ou vous évitez tout simplement l'IA sur ces documents ? J'essaie de comprendre comment les general counsels à temps partagé gèrent ça en vrai.",
+  "accrocheEmail": "Mainbot intègre l'IA dans ses solutions d'apprentissage. Un contrat avec une école ou un dossier élèves relu par ChatGPT, ce sont des données de mineurs : les pseudonymiser sur le poste avant l'envoi, est-ce un sujet pour vous ?",
+  "objetEmail": "Mainbot, données d'élèves et IA"
+ },
+ {
+  "id": 272,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. L'IA, 2e compétence demandée chez Malt. Curieuse : un contrat-cadre dans l'IA, anonymisé avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat-cadre grand compte ou un dossier freelance avec ChatGPT ou Claude, les noms de clients et de freelances, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Selon le rapport Tech Trends 2026 de Malt, l'IA est la 2e compétence la plus demandée. Côté juridique, pseudonymiser clients et freelances sur le poste avant de relire un contrat-cadre avec ChatGPT : est-ce un sujet pour vous ?",
+  "objetEmail": "Malt, contrats-cadres et IA"
+ },
+ {
+  "id": 59,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un dossier KYC de plateforme chez Mangopay relu par l'IA, vous l'anonymisez avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez faire relire un contrat plateforme ou un dossier KYC par ChatGPT ou Claude, les noms et données de paiement, c'est un problème concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les établissements de monnaie électronique gèrent ça en vrai.",
+  "accrocheEmail": "Mangopay communique sur la conformité des paiements multi-parties. Un dossier KYC ou un contrat plateforme relu par ChatGPT expose identités et flux : les pseudonymiser sur le poste avant l'envoi, est-ce un besoin pour vous ?",
+  "objetEmail": "Mangopay, dossiers KYC et IA"
+ },
+ {
+  "id": 261,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : une demande d'accès RGPD chez Mangopay, données de paiement, anonymisée avant l'IA ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez traiter une demande d'accès RGPD ou relire un DPA plateforme avec ChatGPT, les données de paiement et KYC des utilisateurs finaux, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
+  "accrocheEmail": "Mangopay communique sur la conformité des paiements multi-parties. Une demande d'accès RGPD passée dans ChatGPT, ce sont des données de paiement : les pseudonymiser sur le poste avant l'envoi, puis les réinsérer, est-ce un sujet ?",
+  "objetEmail": "Mangopay, privacy et ChatGPT"
+ },
+ {
+  "id": 120,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un litige vendeur ManoMano relu par l'IA, noms et données clients, vous les masquez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat vendeur ou un litige consommateur avec ChatGPT ou Claude, les noms de vendeurs et de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques de marketplaces gèrent ça en vrai.",
+  "accrocheEmail": "Chez ManoMano, un litige consommateur ou un contrat vendeur contient noms et données clients. Les pseudonymiser sur le poste avant ChatGPT ou Claude, puis les réinsérer : est-ce un besoin pour votre équipe ?",
+  "objetEmail": "ManoMano, litiges vendeurs et IA"
+ },
+ {
+  "id": 44,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Juridique et RH chez ManoMano : curieuse, un dossier salarié dans l'IA, vous l'anonymisez avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez utiliser ChatGPT ou Claude sur un contrat marketplace ou un dossier RH, les noms de vendeurs et de salariés, c'est un problème concret ? Ou vous évitez ces outils sur ces documents ? J'essaie de comprendre comment les secrétaires généraux gèrent ça en vrai.",
+  "accrocheEmail": "Vous dirigez juridique et RH de ManoMano. Un contrat marketplace ou un dossier salarié passé dans ChatGPT expose des noms : les pseudonymiser sur le poste avant l'envoi, puis les réinsérer, est-ce un sujet pour vos équipes ?",
+  "objetEmail": "ManoMano, dossiers RH et IA"
+ },
+ {
+  "id": 331,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un PV d'AG ou un impayé chez Matera relu par l'IA, les copropriétaires, anonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un procès-verbal d'AG ou un dossier d'impayés avec ChatGPT, les noms de copropriétaires, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes de syndics gèrent ça en vrai.",
+  "accrocheEmail": "Chez Matera, un procès-verbal d'AG ou un dossier d'impayés contient noms de copropriétaires. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "Matera, PV d'AG et ChatGPT"
+ },
+ {
+  "id": 146,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Meta, un contentieux relu par un LLM, les données personnelles, anonymisées avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez faire tourner un LLM, même interne, sur une pièce de contentieux, les données personnelles des parties, c'est un frein concret ? Ou vous évitez l'IA sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Meta édite lui-même des modèles d'IA. Côté contentieux, une pièce relue par un LLM contient des données personnelles : les pseudonymiser sur le poste avant l'envoi, puis les réinsérer, est-ce un sujet pour vous ?",
+  "objetEmail": "Meta, contentieux et LLM"
+ },
+ {
+  "id": 281,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Meta, éditeur de Llama, l'anonymisation avant l'IA, un sujet de débat public ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans vos échanges avec les pouvoirs publics, l'anonymisation des données avant de les confier à un LLM revient-elle comme un sujet concret ? Ou le débat se concentre-t-il ailleurs ? J'essaie de comprendre comment les affaires publiques gèrent ça en vrai.",
+  "accrocheEmail": "Meta édite lui-même des modèles d'IA (Llama). Dans vos échanges publics, la pseudonymisation des données sur le poste avant tout envoi à un LLM revient-elle comme une attente concrète ?",
+  "objetEmail": "Llama et pseudonymisation des données"
+ },
+ {
+  "id": 198,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Bercy teste un assistant IA. Curieuse : un avis juridique nominatif, vous l'anonymisez avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec l'assistant IA testé à Bercy, quand vous voulez l'utiliser sur une note ou un dossier contentieux, les noms d'entreprises et de personnes, c'est un frein concret ? Ou ces dossiers restent hors IA ? J'essaie de comprendre comment les juristes du ministère gèrent ça en vrai.",
+  "accrocheEmail": "Bercy teste un assistant IA auprès de 2 500 agents et a créé la DIAN. Un avis ou un contentieux nominatif ne peut pas tout y passer : le pseudonymiser sur le poste avant l'envoi, est-ce un sujet ?",
+  "objetEmail": "assistant IA de Bercy et contentieux"
+ },
+ {
+  "id": 230,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un litige hôte/voyageur chez Misterb&b dans ChatGPT, vous l'anonymisez avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un ticket support ou un litige hôte/voyageur avec ChatGPT, les noms, adresses et données de profils, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les DPO de plateformes gèrent ça en vrai.",
+  "accrocheEmail": "Chez Misterb&b, un litige hôte/voyageur mêle noms, adresses et données de profils sensibles. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
+  "objetEmail": "Misterb&b, litiges et ChatGPT"
+ },
+ {
+  "id": 31,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Vous défendez le juriste augmenté. Curieuse : les clients réglementés anonymisent-ils avant Le Chat ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : les clients réglementés de Mistral (banques, défense, santé) hésitent-ils à envoyer des documents nominatifs à un LLM, même souverain ? Et vous-même, quand vous utilisez Le Chat sur un contrat, vous anonymisez avant ? J'essaie de comprendre comment les general counsels de l'IA gèrent ça en vrai.",
+  "accrocheEmail": "Vous portez la vision du juriste augmenté par l'IA. Les clients réglementés hésitent à envoyer des documents nominatifs à un LLM, même souverain : pseudonymiser sur le poste avant l'envoi lève-t-il ce frein selon vous ?",
+  "objetEmail": "Mistral AI et documents nominatifs"
+ },
+ {
+  "id": 318,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : une réclamation commerçant chez Monext relue par l'IA, numéros de compte, anonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat d'acquisition ou une réclamation commerçant avec ChatGPT, les numéros de compte et noms de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Chez Monext, une réclamation commerçant ou une annexe PCI DSS contient numéros de compte et noms. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un besoin pour votre équipe ?",
+  "objetEmail": "Monext, réclamations et ChatGPT"
+ },
+ {
+  "id": 159,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : des relevés de cartes Mooncard relus par l'IA, noms et dépenses, vous les masquez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un litige client ou des relevés de cartes affaires avec ChatGPT, les noms de salariés, fournisseurs et dépenses, c'est un frein concret ? Ou vous évitez ces outils à cause du secret professionnel ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Agent de Treezor, Mooncard traite des relevés de cartes affaires : noms de salariés, fournisseurs, dépenses. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
+  "objetEmail": "Mooncard, relevés de cartes et IA"
+ },
+ {
+  "id": 144,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un dossier KYC créateur chez MYM relu par l'IA, l'identité réelle, vous la masquez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un contrat créateur ou un signalement avec ChatGPT, les identités réelles derrière les pseudonymes, c'est un problème concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Chez MYM, contrats créateurs et dossiers KYC révèlent les identités réelles derrière les pseudonymes. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "MYM, dossiers créateurs et IA"
+ },
+ {
+  "id": 107,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Mytraffic lance Gini aux États-Unis. Curieuse : un contrat enseigne dans l'IA, anonymisé avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat client ou des données de fréquentation d'enseignes avec ChatGPT ou Claude, les noms de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Mytraffic ouvre Gini aux États-Unis. Vos contrats clients et données de fréquentation d'enseignes restent confidentiels : les pseudonymiser sur le poste avant ChatGPT ou Claude, puis les réinsérer, est-ce un sujet pour vous ?",
+  "objetEmail": "Mytraffic, Gini et contrats clients"
+ },
+ {
+  "id": 67,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. N26 a mis Claude dans 15 cas d'usage. Curieuse : côté juridique, une réquisition, anonymisée avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : N26 utilise Claude sur plus de 15 cas d'usage internes. Côté juridique France, quand vous voulez l'utiliser sur une réquisition ou un litige client, les noms, IBAN et soldes, c'est un frein concret ? Ou ces dossiers restent hors IA ? J'essaie de comprendre comment les directions juridiques bancaires gèrent ça en vrai.",
+  "accrocheEmail": "N26 utilise Claude sur plus de 15 cas d'usage internes. Côté juridique, une réquisition ou un litige client contient noms et IBAN : les pseudonymiser sur le poste avant Claude, puis les réinsérer, est-ce un sujet pour vous ?",
+  "objetEmail": "N26, Claude et les réquisitions"
+ },
+ {
+  "id": 93,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. n8n prône l'IA auto-hébergée. Curieuse : vos DPA relus dans Claude, vous les anonymisez avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un DPA ou un contrat SaaS B2B avec ChatGPT ou Claude, les noms de clients et données traitées, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les heads of legal SaaS gèrent ça en vrai.",
+  "accrocheEmail": "n8n prône l'auto-hébergement de la stack IA pour garder les données chez le client. Même logique pour vos DPA : les pseudonymiser sur le poste avant ChatGPT ou Claude, puis les réinsérer, est-ce un sujet pour vous ?",
+  "objetEmail": "n8n, DPA et Claude"
+ },
+ {
+  "id": 115,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Nagra lance Venturi. Curieuse : une licence de brevets relue par l'IA, l'opérateur, vous le masquez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire une licence de brevets ou un contrat opérateur TV avec Copilot ou ChatGPT, les noms et conditions, c'est un frein concret ? Ou vous évitez l'IA sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Nagra lance Venturi, IA agentique intégrée à Azure. Vos licences de brevets et contrats opérateurs restent sous secret des affaires : les pseudonymiser sur le poste avant un outil IA, est-ce un sujet pour vous ?",
+  "objetEmail": "Nagra Venturi et vos licences"
+ },
+ {
+  "id": 248,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Nestlé a déployé NesGPT. Curieuse : ce qui y entre, vous l'anonymisez avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec NesGPT utilisé jusque dans les équipes juridiques, quand quelqu'un veut y passer un dossier consommateur, RH ou fournisseur, les données personnelles, c'est un frein concret ? Comment cadrez-vous ce qui y entre ? J'essaie de comprendre comment les juristes data gèrent ça en vrai.",
+  "accrocheEmail": "NesGPT est utilisé jusque dans les équipes juridiques de Nestlé. Les données consommateurs, RH ou fournisseurs qui y entrent pourraient être pseudonymisées sur le poste avant l'envoi : est-ce un sujet pour vous ?",
+  "objetEmail": "NesGPT et données personnelles"
+ },
+ {
+  "id": 128,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. newcleo face au débat CNDP. Curieuse : un contrat industriel relu par l'IA, vous l'anonymisez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat industriel ou un dossier lié au projet de réacteur avec un outil IA, les noms et données sensibles, c'est un frein concret ? Ou vous excluez l'IA sur ces documents ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Le réacteur de newcleo a fait l'objet d'un débat public CNDP. Contrats industriels et dossiers de sûreté restent confidentiels : les pseudonymiser sur le poste avant un outil IA, hors ligne, est-ce un sujet pour vous ?",
+  "objetEmail": "newcleo, contrats industriels et IA"
+ },
+ {
+  "id": 95,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat de licence nextProtein relu par l'IA, le procédé, vous l'anonymisez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat de licence ou un pacte d'investisseurs avec ChatGPT, les procédés et noms de partenaires, c'est un frein concret ? Ou vous évitez ces outils sur ces documents ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Chez nextProtein, procédés, licences et pactes d'investisseurs relèvent du secret des affaires. Les pseudonymiser sur le poste avant de les relire avec ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
+  "objetEmail": "nextProtein, licences et ChatGPT"
+ },
+ {
+  "id": 113,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Nexway détecte la fraude par IA. Curieuse : un chargeback relu par ChatGPT, l'acheteur, masqué ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un chargeback ou un contrat éditeur avec ChatGPT, les données acheteurs et noms d'éditeurs, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques et conformité gèrent ça en vrai.",
+  "accrocheEmail": "Nexway combine IA et règles pour détecter la fraude. Côté juridique, un chargeback ou un contrat éditeur contient données acheteurs : les pseudonymiser sur le poste avant ChatGPT, est-ce un sujet pour vous ?",
+  "objetEmail": "Nexway, chargebacks et ChatGPT"
+ },
+ {
+  "id": 191,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Kiln lance un serveur MCP. Curieuse : un contrat de staking relu par l'IA, le client, masqué ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat de staking ou un dossier KYC institutionnel avec Claude ou ChatGPT, les noms de clients et volumes, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Kiln se rend « AI-Agent Ready » avec un serveur MCP. Vos contrats de staking sous MiCA contiennent clients et volumes : les pseudonymiser sur le poste avant Claude, puis les réinsérer, est-ce un sujet pour vous ?",
+  "objetEmail": "Kiln, MCP et contrats de staking"
+ },
+ {
+  "id": 350,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat IT ou un jeu-concours NRJ relu par l'IA, données d'auditeurs, masquées ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat informatique ou un dossier de jeu-concours avec ChatGPT, les données d'auditeurs, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes IT des médias gèrent ça en vrai.",
+  "accrocheEmail": "Chez NRJ, jeux-concours et contrats informatiques brassent des données d'auditeurs en masse. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "NRJ, données d'auditeurs et IA"
+ },
+ {
+  "id": 324,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Odigo mise sur l'IA agentique. Curieuse : un enregistrement d'appel analysé, vous l'anonymisez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une transcription d'appel d'un client bancaire ou public passe par un LLM, l'anonymisation des noms et données, c'est un sujet réglementaire concret pour vous ? Ou c'est réglé par contrat ? J'essaie de comprendre comment les responsables réglementaires gèrent ça en vrai.",
+  "accrocheEmail": "Odigo met en avant l'IA agentique pour ses centres de contact. Les conversations de vos donneurs d'ordre (banques, assureurs, public) pourraient être pseudonymisées avant tout LLM : est-ce un sujet réglementaire pour vous ?",
+  "objetEmail": "Odigo, IA agentique et appels clients"
+ },
+ {
+  "id": 108,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Onepilot, un ticket de client final dans l'IA, noms et adresses, anonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos agents ou vous-même voulez passer un ticket de client final dans ChatGPT, les noms, commandes et adresses, c'est un frein concret vis-à-vis des marques clientes ? Ou c'est interdit par contrat ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Chez Onepilot, les tickets traités pour les marques contiennent noms, commandes et adresses de leurs clients. Les pseudonymiser sur le poste avant ChatGPT, puis les réinsérer : est-ce un sujet pour vous ?",
+  "objetEmail": "Onepilot, tickets clients et ChatGPT"
+ },
+ {
+  "id": 258,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : chez Onfido, un dossier avec pièces d'identité relu par l'IA, vous l'anonymisez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez analyser un dossier réglementaire contenant pièces d'identité ou données biométriques avec un LLM, c'est tout simplement exclu ? Ou vous anonymisez avant ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Chez Onfido, pièces d'identité et biométrie sont des données sensibles RGPD. Les pseudonymiser sur le poste avant un outil IA, puis les réinsérer : est-ce un sujet pour votre équipe compliance ?",
+  "objetEmail": "Onfido, données biométriques et IA"
+ },
+ {
+  "id": 208,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Oodrive vend de la Diffusion Restreinte. Curieuse : chez vous, un contrat dans l'IA, anonymisé ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez relire un contrat client défense ou santé avec un outil IA, les noms et données sensibles, c'est exclu d'emblée ? Ou vous anonymisez avant ? J'essaie de comprendre comment les juristes IP/IT gèrent ça en vrai.",
+  "accrocheEmail": "Oodrive propose SecNumCloud et une offre Diffusion Restreinte. Vos contrats clients défense ou santé ne peuvent pas aller vers un LLM public : les pseudonymiser sur le poste, hors ligne, est-ce un sujet ?",
+  "objetEmail": "Oodrive, Diffusion Restreinte et IA"
+ },
+ {
+  "id": 295,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Oodrive est qualifié SecNumCloud. Curieuse : un contrat client dans l'IA, vous l'anonymisez ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vous voulez faire relire un contrat client du secteur public ou de la santé par un LLM, c'est tout simplement exclu chez Oodrive ? Ou vous anonymisez noms et données avant ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Oodrive vend une collaboration souveraine qualifiée SecNumCloud. Vos contrats clients publics ou santé, eux, ne doivent pas partir vers un LLM public : les pseudonymiser sur le poste, est-ce un sujet ?",
+  "objetEmail": "Oodrive, SecNumCloud et contrats clients"
  }
 ]

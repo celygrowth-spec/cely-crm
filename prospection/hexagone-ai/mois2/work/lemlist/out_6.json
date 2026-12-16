@@ -418,5 +418,271 @@
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : après le rachat de SharingCloud, Witco sert plus de 750 clients. Vos opérations M&A et contrats clients, vous les passez dans ChatGPT ou Claude ? Ou les noms et montants vous font éviter ces outils ? J'essaie de comprendre comment les secrétaires généraux gèrent ça en vrai.",
   "accrocheEmail": "Après le rachat de SharingCloud, Witco sert plus de 750 clients. Pour vos opérations M&A et contrats soumis à ChatGPT, une pseudonymisation sur le poste remplace noms et montants, puis les réinsère. Est-ce un sujet pour vous ?",
   "objetEmail": "Witco, SharingCloud et ChatGPT"
+ },
+ {
+  "id": 127,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Lu votre livre blanc Papin. Curieuse : vos contrats clients passent par une IA ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : entre la réforme Papin du titre-restaurant et vos contrats clients, la charge est forte. Vous déléguez à Claude ou ChatGPT, ou les noms de salariés et d'entreprises clientes vous font éviter ces outils ? Vous anonymisez à la main ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Entre la réforme Papin du titre-restaurant et vos contrats clients, beaucoup pourrait être confié à Claude. Une pseudonymisation sur le poste remplace noms de salariés et d'entreprises clientes avant l'envoi, puis les réinsère. Utilisez-vous déjà l'IA chez Worklife ?",
+  "objetEmail": "réforme Papin, contrats et Claude"
+ },
+ {
+  "id": 304,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Xelya lance aylex. Curieuse : vos propres contrats passent-ils par une IA ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Xelya lance aylex pour des clients avocats et experts-comptables, très attentifs au secret. Côté juridique interne, vos contrats passent-ils par un LLM ? Et vos clients vous demandent-ils comment leurs données sont protégées face à l'IA ? J'essaie de comprendre comment les éditeurs gèrent ça en vrai.",
+  "accrocheEmail": "Xelya vient de lancer aylex pour des métiers soumis au secret. Vos contrats peuvent passer par un LLM pseudonymisés sur le poste ; et pour vos clients avocats, ce serait une brique intégrable. Vos clients vous interrogent-ils déjà sur ce point ?",
+  "objetEmail": "aylex et le secret de vos clients"
+ },
+ {
+  "id": 314,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. YAGGO répond à chaque candidat. Curieuse : vos analyses RGPD passent par un LLM ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : YAGGO fait le screening et répond aux candidats pour Saint-Gobain et d'autres. Vos analyses RGPD et contrats clients, vous les préparez avec un LLM ? Ou les données candidats vous font éviter ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "YAGGO fait le screening et répond à chaque candidat pour Saint-Gobain et d'autres. Pour vos analyses RGPD ou contrats clients avec un LLM, une pseudonymisation sur le poste remplace noms et données candidats, puis les réinsère. Est-ce un sujet ?",
+  "objetEmail": "données candidats YAGGO et LLM"
+ },
+ {
+  "id": 117,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Curieuse : un contrat de copropriété dans Claude, les adresses et loyers vous freinent ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez Yespark, chaque contrat avec un bailleur ou une copropriété cite adresses, lots et loyers. Vous les relisez avec Claude ou ChatGPT, ou ces données vous font éviter ces outils ? Vous anonymisez à la main ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Chez Yespark, chaque contrat avec un bailleur ou une copropriété cite adresses, lots et loyers. Une pseudonymisation sur le poste fait que Claude ou ChatGPT ne voient que « Bailleur A, Parking B ». Utilisez-vous déjà l'IA sur ces contrats ?",
+  "objetEmail": "contrats bailleurs Yespark et Claude"
+ },
+ {
+  "id": 89,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Younited et Global POS. Curieuse : vos contrats de partenariat passent par une IA ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Younited décide grâce à l'Open Banking et à l'IA. Côté juridique, vos contrats de partenariat comme Global POS, vous les relisez avec Copilot ou Claude ? Ou le secret bancaire vous fait éviter ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Younited décide en ligne grâce à l'Open Banking et à l'IA. Pour vos contrats de partenariat comme Global POS, une pseudonymisation sur le poste remplace noms de partenaires et données bancaires avant Copilot ou Claude. Est-ce un sujet pour vous ?",
+  "objetEmail": "Global POS, partenariats et Claude"
+ },
+ {
+  "id": 150,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Formation gouvernance IA. Curieuse : l'anonymisation y est-elle un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : YouSchool forme à la « Conformité et gouvernance IA ». Que conseillez-vous concrètement à une PME qui veut passer un document confidentiel dans ChatGPT : anonymiser avant, ou s'abstenir ? J'essaie de comprendre comment les juristes spécialistes de l'IA gèrent ça en vrai.",
+  "accrocheEmail": "YouSchool forme à la « Conformité et gouvernance IA ». Un cas concret pour vos apprenants : un document confidentiel pseudonymisé sur le poste avant ChatGPT, puis les vrais noms réinsérés. Est-ce une pratique que vous enseignez déjà ?",
+  "objetEmail": "gouvernance IA et pseudonymisation"
+ },
+ {
+  "id": 33,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. L'AI Connector via MCP. Curieuse : le contrat est-il relu par l'IA avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Youtrust permet d'envoyer des contrats à signer depuis ChatGPT ou Claude via MCP. Côté juridique, vos propres contrats clients, vous les faites relire par un LLM ? Avec les noms en clair, ou anonymisés avant ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Youtrust permet d'envoyer des contrats à signer depuis ChatGPT ou Claude. Avant la signature, le contrat peut être revu par le LLM pseudonymisé sur le poste : le modèle ne voit que « Client A ». Est-ce une demande de vos clients ?",
+  "objetEmail": "AI Connector Youtrust et relecture"
+ },
+ {
+  "id": 118,
+  "noteLinkedin": "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. 15 M de données de santé. Curieuse : un compte rendu dans Claude, c'est exclu ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Zoī a analysé plus de 15 millions de points de données de santé. Un compte rendu ou un contrat de recherche, vous le passez dans Claude ou ChatGPT ? Ou c'est exclu tant qu'un patient reste identifiable ? J'essaie de comprendre comment les directions juridiques en santé gèrent ça en vrai.",
+  "accrocheEmail": "Zoī a analysé plus de 15 millions de points de données de santé. Pour qu'un compte rendu ou un contrat de recherche passe par Claude sans patient identifiable, une pseudonymisation sur le poste, hors ligne, les remplace puis réinsère. Est-ce un sujet ?",
+  "objetEmail": "données de santé Zoī et Claude"
+ },
+ {
+  "id": 833,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu le communiqué sur Copilot chez AXA, après Secure GPT. Curieuse : anonymiser les données d'assurés avant le modèle, c'est un sujet chez vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Copilot dans Outlook et Teams après Secure GPT, les données de sinistres et de santé circulent dans plus d'outils. Vous comptez sur les garanties contractuelles des éditeurs, ou vous voulez retirer les noms d'assurés avant tout envoi au modèle ? J'essaie de comprendre comment les DSI gèrent ça en vrai.",
+  "accrocheEmail": "Avec Copilot qui arrive dans Outlook et Teams après Secure GPT, les données d'assurés circulent dans plus d'outils. Une pseudonymisation on-premise, hors ligne, avant tout envoi au LLM les garde chez AXA, quel que soit le modèle. Est-ce un sujet pour vous ?",
+  "objetEmail": "Copilot, Secure GPT et données d'assurés"
+ },
+ {
+  "id": 789,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu qu'Abeille a bloqué ChatGPT au profit des outils Microsoft et Google. Curieuse : les dossiers nominatifs y passent-ils tels quels ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Abeille a bloqué ChatGPT et oriente salariés et agents vers Microsoft et Google. Mais quand un POC IA tourne sur de vrais dossiers sinistres, les noms d'assurés y restent-ils, ou vous les retirez avant ? J'essaie de comprendre comment les DSI de l'assurance gèrent ça en vrai.",
+  "accrocheEmail": "Abeille a bloqué ChatGPT et oriente salariés et agents vers les outils Microsoft et Google. Une pseudonymisation on-premise, hors ligne, retire noms d'assurés et numéros de sinistre avant ces outils. Vos POC IA tournent-ils déjà sur de vrais dossiers ?",
+  "objetEmail": "POC IA Abeille et dossiers sinistres"
+ },
+ {
+  "id": 831,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre explication sur les données « Red » hors IA externes. Curieuse : les documents mixtes Amber/Red, comment les traitez-vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : vous expliquiez que les données « Red » d'Airbus restent hors des IA externes. Pour un document mixte, Amber avec quelques éléments Red, il est bloqué en entier, ou vous le nettoyez avant Gemini ou Mistral ? J'essaie de comprendre comment les grands groupes gèrent ça en vrai.",
+  "accrocheEmail": "Vous expliquiez que les données « Red » d'Airbus restent hors des IA externes. Une pseudonymisation on-premise, hors ligne, retire noms de clients, fournisseurs et montants avant Gemini ou Mistral. Combien de documents mixtes restent bloqués aujourd'hui ?",
+  "objetEmail": "données Red, Amber et Mistral"
+ },
+ {
+  "id": 843,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le partenariat Airbus x Mistral on-premise. Curieuse : la direction juridique peut-elle y passer contrats et contentieux ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Airbus réserve ses données « Red » aux modèles internes. Pour la direction juridique, contrats clients, export control et contentieux, vous utilisez Mistral en interne, ou ces documents restent sans IA ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Airbus réserve ses données « Red » aux modèles internes et a signé avec Mistral pour des déploiements on-premise. Une pseudonymisation locale, hors ligne, retire noms de contreparties et montants avant tout modèle. La direction juridique en a-t-elle l'usage ?",
+  "objetEmail": "Mistral on-premise et direction juridique"
+ },
+ {
+  "id": 787,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu ALTO AI Studio présenté à VivaTech. Curieuse : quand un agent appelle un modèle externe, les noms de clients sont-ils retirés avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : ALTO AI Studio permet de bâtir des agents sur des données d'investissement réelles. Quand un agent ou un métier appelle un modèle externe, mandats et noms de clients institutionnels partent-ils en clair, ou vous les masquez avant ? J'essaie de comprendre comment les CDO gèrent ça en vrai.",
+  "accrocheEmail": "Amundi présente ALTO AI Studio comme un espace IA souverain pour bâtir des agents sur données réelles. Une pseudonymisation on-premise, hors ligne, protège noms de clients et mandats quand ces agents appellent un modèle externe. Est-ce un cas que vous rencontrez ?",
+  "objetEmail": "ALTO AI Studio et modèles externes"
+ },
+ {
+  "id": 783,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre table ronde aux Rencontres de la DSI. Curieuse : les dossiers de crédit collés dans des outils IA non validés, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : BNP Paribas PF déploie myCompanion et Annalise.ai sur des modèles Mistral internes. Le risque restant, ce sont les dossiers de crédit collés dans un outil non validé : vous le traitez par blocage, par sensibilisation, ou en masquant les données ? J'essaie de comprendre comment les RSSI gèrent ça en vrai.",
+  "accrocheEmail": "BNP Paribas PF déploie myCompanion et Annalise.ai, sur des modèles Mistral hébergés en interne. Le risque restant, ce sont les dossiers de crédit collés dans un outil non validé. Une pseudonymisation locale les rend inexploitables hors de vos murs. Est-ce un sujet ?",
+  "objetEmail": "myCompanion et dossiers de crédit"
+ },
+ {
+  "id": 772,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu que Betclic recrute un AI-Augmented Data Engineer. Curieuse : les données joueurs suivies par l'ANJ peuvent-elles passer par un LLM ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : les données de joueurs (identité, mises, auto-exclusions) sont parmi les plus sensibles. Côté data science, vous les passez dans un LLM interne ou externe, ou c'est exclu tant qu'elles ne sont pas pseudonymisées ? J'essaie de comprendre comment les équipes data gèrent ça en vrai.",
+  "accrocheEmail": "Betclic recrute un AI-Augmented Data Engineer. Les données de joueurs suivies par l'ANJ sont parmi les plus sensibles : une pseudonymisation on-premise, hors ligne, les remplace avant Copilot ou votre IA interne, puis les réinsère. Est-ce un frein aujourd'hui ?",
+  "objetEmail": "données joueurs Betclic et LLM"
+ },
+ {
+  "id": 776,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu que Bouygues Construction généralise ChatGPT interne, Copilot et NotebookLM. Curieuse : les prix des offres y passent-ils en clair ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec ChatGPT interne, Copilot et NotebookLM généralisés, des appels d'offres ou contrats de sous-traitance avec prix et noms de clients y passent-ils ? Vous avez des règles, ou vous retirez ces données avant ? J'essaie de comprendre comment les CDO gèrent ça en vrai.",
+  "accrocheEmail": "Bouygues Construction généralise ChatGPT interne, Copilot et NotebookLM. Une pseudonymisation on-premise, hors ligne, retire noms de clients, de sous-traitants et prix des offres avant l'envoi, puis les réinsère. Comment encadrez-vous ces données aujourd'hui ?",
+  "objetEmail": "NotebookLM, Copilot et appels d'offres"
+ },
+ {
+  "id": 813,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu la charte IA générative du CEA validée en COMEX. Curieuse : la pseudonymisation y figure-t-elle comme mesure de minimisation ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec la charte IA générative du CEA, comment traitez-vous les documents à diffusion restreinte ? Ils sont exclus des outils, ou vous envisagez de les pseudonymiser avant, comme mesure de minimisation documentée pour l'AI Act ? J'essaie de comprendre comment les responsables conformité IA gèrent ça en vrai.",
+  "accrocheEmail": "Le CEA s'est doté d'une charte IA générative validée en COMEX en février 2026. Une pseudonymisation on-premise, hors ligne, est une mesure de minimisation simple à documenter dans vos analyses AI Act. Est-ce une piste envisagée ?",
+  "objetEmail": "charte IA du CEA et minimisation"
+ },
+ {
+  "id": 797,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre retour d'expérience Copilot 365 à la masterclass FHF. Curieuse : les documents avec données patients y passent-ils ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : votre RETEX montrait que 60 % des utilisateurs de Copilot 365 ne veulent plus s'en passer. Mais un courrier ou un compte rendu avec données patients, ils peuvent le soumettre, ou c'est interdit ? J'essaie de comprendre comment les hôpitaux gèrent ça en vrai.",
+  "accrocheEmail": "Votre retour d'expérience Copilot 365 montrait que 60 % des utilisateurs ne veulent plus s'en passer. Une pseudonymisation on-premise permet d'y soumettre des documents avec données patients sans qu'elles quittent le CHRU. Est-ce un besoin exprimé ?",
+  "objetEmail": "Copilot 365 au CHRU et données patients"
+ },
+ {
+  "id": 798,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre slide sur les bacs à sable LLM (masterclass FHF). Curieuse : les vrais documents patients peuvent-ils y entrer ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans la masterclass FHF, vous évoquiez les limites des LLM et les bacs à sable. Aujourd'hui, ces bacs à sable tournent sur de vrais documents patients, ou sur des données fictives faute d'anonymisation ? J'essaie de comprendre comment les DSI hospitaliers gèrent ça en vrai.",
+  "accrocheEmail": "Dans la masterclass FHF, le DTNIB présentait Copilot 365 et les bacs à sable LLM. Une pseudonymisation locale, en amont du modèle, permettrait d'y ouvrir les vrais documents patients. Vos bacs à sable tournent-ils aujourd'hui sur des données réelles ?",
+  "objetEmail": "bacs à sable LLM au CHRU"
+ },
+ {
+  "id": 782,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre phrase au Cyber IA Expo : « Ce sont nos data, il faut ouvrir la boîte noire ». Curieuse : le shadow AI reste-t-il un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : vous disiez qu'une IA approuvée et de qualité réduit l'appétence pour le shadow AI. Mais quand les équipes veulent les meilleurs modèles externes sur des données clients, vous les bloquez, ou vous retirez les données avant ? J'essaie de comprendre comment les RSSI gèrent ça en vrai.",
+  "accrocheEmail": "Au Cyber IA Expo, vous disiez qu'une IA approuvée et de qualité réduit l'appétence pour le shadow AI. Une pseudonymisation locale permet d'ouvrir les meilleurs modèles aux équipes sans qu'une donnée client ne sorte. Est-ce une piste que vous explorez ?",
+  "objetEmail": "shadow AI et IA approuvée"
+ },
+ {
+  "id": 795,
+  "noteLinkedin": "Bonjour {{firstName}}, vous évoquiez 400 000 connexions par mois à ChatGPT dans les hôpitaux. Curieuse : anonymiser avant un modèle externe, c'est une piste ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : votre agent hébergé localement règle l'usage interne « sans que rien ne sorte ». Mais quand un soignant veut un modèle externe plus puissant, vous l'interdisez, ou vous envisagez de retirer les données patients avant l'envoi ? J'essaie de comprendre comment les hôpitaux gèrent ça en vrai.",
+  "accrocheEmail": "Vous évoquiez 400 000 connexions mensuelles à ChatGPT dans les hôpitaux. Votre agent local règle l'usage interne ; une pseudonymisation locale permettrait aussi d'utiliser un modèle externe sans faire sortir de données patients. Est-ce une piste au CHU ?",
+  "objetEmail": "400 000 connexions ChatGPT et données patients"
+ },
+ {
+  "id": 796,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre masterclass FHF sur la stratégie IA d'un établissement. Curieuse : les données de santé, un frein majeur pour vos équipes ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Alliance Santé IA, le CHU industrialise l'IA hospitalière. Au quotidien, comment vos équipes utilisent-elles les outils d'IA générative sans y saisir de données de santé ? Règles, blocages, outils internes ? J'essaie de comprendre comment les directions d'hôpitaux gèrent ça en vrai.",
+  "accrocheEmail": "Dans votre masterclass FHF sur la stratégie IA d'un établissement, vous abordiez l'usage de l'IA par les équipes. Une pseudonymisation locale retire les données de santé avant tout modèle, sans priver les soignants des outils. Est-ce une piste au CHU ?",
+  "objetEmail": "Alliance Santé IA et données de santé"
+ },
+ {
+  "id": 794,
+  "noteLinkedin": "Bonjour {{firstName}}, MedGPT, « la solution la plus souveraine à défaut de l'être complètement » : votre formule m'a parlé. Curieuse : l'écart restant vous gêne ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : vous disiez de MedGPT qu'il est « la solution la plus souveraine à défaut de l'être complètement », avec un hébergement sur Azure. Pour combler cet écart, vous comptez sur le contrat, ou vous envisagez de retirer les données patients avant chaque appel ? J'essaie de comprendre comment les DSI hospitaliers gèrent ça en vrai.",
+  "accrocheEmail": "Vous disiez de MedGPT qu'il est « la solution la plus souveraine à défaut de l'être complètement ». Pseudonymiser localement les données patients avant tout appel au modèle comble cet écart, quel que soit l'hébergeur. Est-ce une piste au CHU ?",
+  "objetEmail": "MedGPT, Azure et souveraineté"
+ },
+ {
+  "id": 799,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre table ronde Santexpo sur le DSI chef d'orchestre. Curieuse : un courrier de sortie dans une IA, il part nominatif ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un soignant veut résumer un compte rendu d'hospitalisation ou un courrier de sortie avec une IA générative, que prévoyez-vous au CHU de Reims ? Interdiction, outil interne, ou anonymisation avant envoi ? J'essaie de comprendre comment les DSI hospitaliers gèrent ça en vrai.",
+  "accrocheEmail": "À Santexpo, vous décriviez le DSI comme chef d'orchestre. Sur l'IA générative, cela passe par une règle simple : un courrier de sortie ne part jamais nominatif. Une pseudonymisation on-premise, hors ligne, l'applique automatiquement. Est-ce déjà votre règle ?",
+  "objetEmail": "courriers de sortie et IA générative"
+ },
+ {
+  "id": 800,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre masterclass FHF « La stratégie data à l'ère de l'IA ». Curieuse : à l'IIAS, utiliser un modèle externe, c'est possible ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : à l'IIAS, quand une équipe veut tester un modèle externe sur des données hospitalières, comment DPO, RSSI et DSI tranchent-ils ? Données fictives, anonymisation préalable, ou refus ? J'essaie de comprendre comment les hôpitaux gèrent ça en vrai.",
+  "accrocheEmail": "Dans votre masterclass sur la stratégie data à l'ère de l'IA, DPO, RSSI et DSI encadrent la sécurité des données. Une pseudonymisation locale leur donne un garde-fou concret quand les équipes de l'IIAS utilisent des modèles externes. Est-ce un besoin ?",
+  "objetEmail": "IIAS, modèles externes et données patients"
+ },
+ {
+  "id": 818,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu que vous prenez la nouvelle direction IA de CNP Assurances. Curieuse : les questionnaires de santé, un frein à l'industrialisation ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : CNP veut passer de l'expérimentation à l'industrialisation de l'IA. Pour les questionnaires de santé et dossiers emprunteurs, vous restez sur des modèles internes, ou vous envisagez d'anonymiser avant d'utiliser des modèles plus puissants ? J'essaie de comprendre comment les directions IA de l'assurance gèrent ça en vrai.",
+  "accrocheEmail": "Vous lancez la nouvelle direction IA de CNP Assurances au moment de passer à l'industrialisation. Pour les questionnaires de santé et dossiers emprunteurs, une anonymisation on-premise, hors ligne, avant tout LLM lève le premier frein. Est-ce le cas ?",
+  "objetEmail": "CNP, industrialisation IA et santé"
+ },
+ {
+  "id": 819,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu la politique IA de CNP sur la minimisation des données. Curieuse : comment l'appliquez-vous à l'assistant juridique GenAI ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : la politique IA de CNP impose la minimisation des données, et vos équipes outillent un assistant juridique et des assistants RAG. Concrètement, les données de santé des assurés sont retirées avant l'envoi au modèle, ou exclues des corpus ? J'essaie de comprendre comment les DSI gèrent ça en vrai.",
+  "accrocheEmail": "La politique IA de CNP impose la minimisation des données, alors que vos équipes outillent un assistant juridique et des assistants RAG. Une pseudonymisation on-premise, hors ligne, applique ce principe automatiquement sur les données de santé. Est-ce envisagé ?",
+  "objetEmail": "minimisation et assistants RAG chez CNP"
+ },
+ {
+  "id": 770,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu que Carrefour investit au moins 100 M€ par an dans l'IA. Curieuse : les données de fidélité passent-elles en clair dans vos cas d'usage ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec les investissements IA de Carrefour, vos cas d'usage marketing touchent forcément des données de fidélité. Elles restent sur des modèles internes, ou vous les pseudonymisez avant d'appeler Copilot ou un modèle externe ? J'essaie de comprendre comment les équipes data du retail gèrent ça en vrai.",
+  "accrocheEmail": "Avec au moins 100 M€ par an investis dans l'IA, vos cas d'usage marketing touchent des données de fidélité. Une pseudonymisation locale, hors ligne, les remplace avant Copilot ou vos modèles internes. Comment les protégez-vous aujourd'hui ?",
+  "objetEmail": "données de fidélité Carrefour et IA"
+ },
+ {
+  "id": 771,
+  "noteLinkedin": "Bonjour {{firstName}}, Carrefour investit au moins 100 M€ par an dans l'IA. Curieuse : les données de négociation fournisseurs peuvent-elles passer par un LLM ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : dans la Digital Factory Marchandise, les données de négociation fournisseurs (prix, conditions) sont très sensibles. Vous les exposez à Copilot ou à vos modèles internes, ou elles restent exclues de l'IA ? J'essaie de comprendre comment les CTO du retail gèrent ça en vrai.",
+  "accrocheEmail": "Dans la Digital Factory Marchandise, les données de négociation fournisseurs sont parmi les plus sensibles du groupe. Une pseudonymisation locale, hors ligne, les remplace avant Copilot ou vos modèles internes. Restent-elles exclues de l'IA aujourd'hui ?",
+  "objetEmail": "négociations fournisseurs Carrefour et LLM"
+ },
+ {
+  "id": 790,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre table ronde sur l'IA dans l'assurance (Rencontres de la DSI). Curieuse : les dossiers sinistres peuvent-ils passer par un LLM ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez Covéa, un dossier sinistre ou santé d'un sociétaire MAAF, MMA ou GMF, vous l'autorisez dans un LLM ? Seulement en interne, ou avec les noms retirés avant ? J'essaie de comprendre comment les DSI de l'assurance gèrent ça en vrai.",
+  "accrocheEmail": "Aux Rencontres de la DSI, vous débattiez de la place de l'IA dans l'assurance. Une pseudonymisation on-premise des dossiers sinistres permet d'utiliser les meilleurs modèles sans exposer les sociétaires MAAF, MMA ou GMF. Est-ce un frein chez Covéa ?",
+  "objetEmail": "dossiers sinistres Covéa et LLM"
+ },
+ {
+  "id": 778,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre entretien LMI sur la segmentation des habilitations face à l'IA. Curieuse : les modèles externes, un risque pour celle-ci ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : vous voulez éviter que l'IA défasse la segmentation des habilitations, et CAGIP étend son cloud privé pour l'inférence sur données critiques. Pour les usages qui passent quand même par un modèle externe, vous masquez les noms de clients avant ? J'essaie de comprendre comment les DSI bancaires gèrent ça en vrai.",
+  "accrocheEmail": "Vous expliquiez en février vouloir éviter que l'IA ne défasse la segmentation des habilitations. Pour les usages via des modèles externes, une pseudonymisation on-premise, en amont, garde les noms de clients chez CAGIP. Est-ce un cas que vous traitez ?",
+  "objetEmail": "habilitations, CAGIP et modèles externes"
+ },
+ {
+  "id": 779,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre keynote sur l'industrialisation des agents IA à Disrupt AI. Curieuse : un agent KYC peut-il voir les noms de clients ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : le KYC est en tête des déploiements agentiques du groupe. Un agent KYC travaille-t-il sur des données clients en clair, uniquement sur modèle interne ? Ou vous envisagez qu'il raisonne sur « Client A, société B » pour ouvrir d'autres modèles ? J'essaie de comprendre comment les CDO bancaires gèrent ça en vrai.",
+  "accrocheEmail": "À Disrupt AI, vous parliez d'industrialiser les agents IA ; le KYC est en tête de liste. Un agent KYC peut raisonner sur « Client A, société B » : la pseudonymisation locale le permet, même avec un modèle externe. Est-ce une piste ?",
+  "objetEmail": "agents KYC et pseudonymisation"
+ },
+ {
+  "id": 786,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu qu'Arkéa a entraîné son propre modèle avec la conformité. Curieuse : quand les métiers veulent ChatGPT ou Claude, que faites-vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Arkéa a entraîné son modèle génératif avec la conformité pour garder le contrôle de la donnée. Quand les métiers veulent aussi Copilot, ChatGPT ou Claude, vous refusez, ou vous retirez les données clients avant ? J'essaie de comprendre comment les CDO bancaires gèrent ça en vrai.",
+  "accrocheEmail": "Arkéa a entraîné son propre modèle génératif, avec la conformité, pour garder le contrôle de la donnée. Une pseudonymisation on-premise, hors ligne, prolonge cette logique quand les métiers veulent Copilot, ChatGPT ou Claude. Est-ce une demande chez vous ?",
+  "objetEmail": "modèle Arkéa et modèles externes"
+ },
+ {
+  "id": 811,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu la généralisation de Lumio à la DGFiP. Curieuse : les dossiers de contribuables pourront-ils y passer, vu le secret fiscal ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Lumio est généralisé et connaît la DGFiP. Pour aller jusqu'aux dossiers de contribuables, le secret fiscal est-il un frein, même sur des modèles open source internes ? Vous envisagez de pseudonymiser avant le modèle ? J'essaie de comprendre comment les administrations gèrent ça en vrai.",
+  "accrocheEmail": "Lumio connaît la DGFiP, ses sigles, son organisation. Pour aller jusqu'aux dossiers de contribuables, couverts par le secret fiscal, une pseudonymisation locale avant le modèle évite que le secret fiscal devienne un frein. Est-ce envisagé ?",
+  "objetEmail": "Lumio et le secret fiscal"
+ },
+ {
+  "id": 830,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu le socle IA souverain d'OUTSCALE. Curieuse : en interne, les documents RH passent-ils par un LLM, et sont-ils anonymisés avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Dassault Systèmes vend via OUTSCALE un socle IA souverain pour données sensibles. En interne, côté RH et SI, vos documents RH et clients passent-ils par un LLM ? Avec les noms en clair, ou retirés avant ? J'essaie de comprendre comment les DSI gèrent ça en vrai.",
+  "accrocheEmail": "Dassault Systèmes vend via OUTSCALE un socle IA souverain pour données sensibles. En interne, une anonymisation on-premise, hors ligne, de vos documents RH et clients avant tout LLM applique la même logique. Est-ce un sujet côté RH et SI ?",
+  "objetEmail": "OUTSCALE, documents RH et LLM"
+ },
+ {
+  "id": 802,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre entretien LMI : Watt traite les données jusqu'au niveau C2. Curieuse : les documents C3 pourraient-ils y entrer pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Watt s'arrête aux données C2. Pour les documents C3, la règle est l'exclusion pure, ou un document C3 dont on retire noms et éléments sensibles pourrait-il être traité ? J'essaie de comprendre comment les grands groupes gèrent ça en vrai.",
+  "accrocheEmail": "Watt traite les données jusqu'au niveau C2. Pour les documents C3, une pseudonymisation on-premise, avant le modèle, permettrait d'étendre l'assistant sans changer la classification de ce qui sort. Est-ce une piste envisagée chez EDF ?",
+  "objetEmail": "Watt, C2 et documents C3"
+ },
+ {
+  "id": 803,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu que Watt s'arrête aux données C2 chez EDF. Curieuse : des documents C3 pseudonymisés, c'est une piste pour de nouveaux cas d'usage ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : l'assistant Watt s'arrête aux données C2 et EDF a retenu S3NS et Bleu. Côté data, les cas d'usage sur données C3 sont abandonnés, ou vous cherchez à les traiter après pseudonymisation ? J'essaie de comprendre comment les CDO gèrent ça en vrai.",
+  "accrocheEmail": "L'assistant Watt d'EDF s'arrête aux données C2. Une pseudonymisation on-premise, hors ligne, des documents C3 avant un modèle interne ou externe ouvrirait de nouveaux cas d'usage sans déclasser l'information. Est-ce un sujet pour vous ?",
+  "objetEmail": "Watt, données C3 et cas d'usage"
+ },
+ {
+  "id": 821,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu ENGIE à VivaTech avec son IA responsable pour les collaborateurs. Curieuse : les contrats clients passent-ils par Copilot ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : ENGIE teste Copilot et met en avant une IA responsable au service des collaborateurs. Les contrats clients industriels et données de facturation, ils passent par Copilot tels quels, ou vous les retirez avant ? J'essaie de comprendre comment les grands groupes de l'énergie gèrent ça en vrai.",
+  "accrocheEmail": "ENGIE teste Copilot depuis 2024 et met en avant à VivaTech une IA responsable au service des collaborateurs. Une anonymisation on-premise, hors ligne, retire noms de clients et montants des contrats avant le modèle. Est-ce un sujet chez vous ?",
+  "objetEmail": "Copilot chez ENGIE et contrats clients"
  }
 ]

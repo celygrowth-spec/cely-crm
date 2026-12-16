@@ -173,5 +173,166 @@
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un usage IA à la MAIF passe par Azure, même en transit éphémère, les données de sociétaires sont-elles anonymisées avant d'atteindre le modèle ? Ou le transit court suffit-il au regard de votre charte numérique ? J'essaie de comprendre comment les CTO d'assureurs gèrent ça en vrai.",
   "accrocheEmail": "Vous expliquiez que les données des sociétaires ne font que transiter, de façon éphémère, par les clouds non européens. Avec une pseudonymisation locale, même ce transit vers un modèle d'IA ne contient plus aucune donnée identifiante. Est-ce cohérent avec votre charte numérique ?",
   "objetEmail": "MAIF, transit éphémère et IA"
+ },
+ {
+  "id": 793,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre table ronde Disrupt AI sur le CDO face à l'IA. Curieuse : anonymiser les données de santé des adhérents avant un LLM, c'est un sujet à la MGEN ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : à la MGEN, quand une équipe veut utiliser Copilot ou un modèle interne sur un dossier d'adhérent, que deviennent les données de santé ? Exclusion pure, anonymisation en amont, ou cas par cas ? Et entendez-vous la même chose chez les CDO de l'ANCDAO ? J'essaie de comprendre comment les CDO gèrent ça en vrai.",
+  "accrocheEmail": "Vous présidez l'ANCDAO et pilotez la data et l'IA d'une mutuelle santé. Comment donner l'IA générative aux équipes sans y faire entrer de données de santé ? Une pseudonymisation locale y répond. Est-ce une question que vous traitez à la MGEN ?",
+  "objetEmail": "MGEN, IA générative et données de santé"
+ },
+ {
+  "id": 828,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre accord de septembre avec les syndicats sur le déploiement de l'IA. Curieuse : anonymiser les données de santé avant un LLM, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur la détection des fraudes ou le traitement des demandes, quand un dossier d'arrêt de travail ou d'invalidité passe par l'IA, l'identité de l'assuré et les données de santé sont-elles retirées avant le modèle ? Ou ces dossiers restent-ils hors de l'IA générative ? J'essaie de comprendre comment les groupes de protection sociale gèrent ça en vrai.",
+  "accrocheEmail": "Votre accord de septembre 2026 encadre le déploiement de l'IA chez Malakoff Humanis. Côté données, une pseudonymisation locale, hors ligne, retire l'identité des assurés et leurs données de santé avant tout envoi à un LLM. Ce volet est-il déjà couvert ?",
+  "objetEmail": "Malakoff Humanis, IA et données de santé"
+ },
+ {
+  "id": 840,
+  "noteLinkedin": "Bonjour {{firstName}}, Naval Group vise « une IA souveraine et maîtrisée » avec cortAIx. Curieuse : anonymiser les documents avant l'IA générative de bureau, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : en dehors des systèmes critiques couverts par cortAIx, quand un ingénieur veut résumer un document interne avec une IA générative, que fait-il des noms de programmes ou de marines clientes ? Interdiction, poste déconnecté, ou anonymisation manuelle ? J'essaie de comprendre comment les directions techniques de la défense gèrent ça en vrai.",
+  "accrocheEmail": "Naval Group veut « une IA souveraine et maîtrisée ». Pour l'IA générative de bureau, une pseudonymisation locale, fonctionnant sur poste déconnecté, retire noms de programmes et de marines clientes avant l'envoi au modèle. Comment ces usages sont-ils cadrés ?",
+  "objetEmail": "Naval Group, cortAIx et IA de bureau"
+ },
+ {
+  "id": 841,
+  "noteLinkedin": "Bonjour {{firstName}}, Naval Group entre à 20 % dans cortAIx pour une IA souveraine. Curieuse : anonymiser les données sensibles avant l'IA générative du quotidien, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : cortAIx vise l'IA des systèmes critiques. Pour l'IA générative du quotidien (notes, présentations, échanges avec les partenaires), comment Naval Group évite-t-il que des données sensibles partent vers un modèle ? Règles, outils internes, anonymisation ? J'essaie de comprendre comment les industriels de défense gèrent ça en vrai.",
+  "accrocheEmail": "Naval Group entre à 20 % au capital de cortAIx France pour une IA souveraine. Pour l'IA générative du quotidien, une pseudonymisation locale, hors ligne, protège dès maintenant les données sensibles avant l'envoi à un LLM. Ce besoin est-il identifié ?",
+  "objetEmail": "Naval Group, cortAIx et données sensibles"
+ },
+ {
+  "id": 764,
+  "noteLinkedin": "Bonjour {{firstName}}, BNP Paribas a ouvert sa plateforme LLM as a Service aux métiers. Curieuse : anonymiser IBAN et identités avant le modèle, est-ce un sujet chez Nickel ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez Nickel, quand une équipe veut passer des données clients (IBAN, identités, alertes LCB-FT) dans un LLM, via la plateforme du groupe ou un autre outil, l'anonymisation se fait-elle en amont ? Ou ces données restent-elles hors IA pour la conformité RGPD et IA Act ? J'essaie de comprendre comment les CDO bancaires gèrent ça en vrai.",
+  "accrocheEmail": "BNP Paribas a ouvert aux métiers sa plateforme LLM as a Service. Chez Nickel, une pseudonymisation locale, hors ligne, garderait IBAN et identités clients hors de tout modèle, en ligne avec vos exigences RGPD et IA Act. Comment ce point est-il traité ?",
+  "objetEmail": "Nickel, LLM et données clients"
+ },
+ {
+  "id": 815,
+  "noteLinkedin": "Bonjour {{firstName}}, vous prenez l'IA d'Orange avec 86 000 utilisateurs de Live Intelligence. Curieuse : anonymiser les données d'abonnés avant le modèle, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec 22 millions de requêtes sur Live Intelligence, savez-vous quelle part contient des données d'abonnés ? L'anonymisation se fait-elle avant le modèle, ou repose-t-elle sur la doctrine d'usage ? J'essaie de comprendre comment les Chief AI Officers gèrent ça en vrai.",
+  "accrocheEmail": "Vous prenez la direction IA d'Orange avec 86 000 utilisateurs de Live Intelligence et un objectif de 600 M€ d'ici 2028. Une pseudonymisation locale avant le LLM réduirait le risque sur les données abonnés sans freiner l'adoption. Est-ce dans votre feuille de route ?",
+  "objetEmail": "Orange, Live Intelligence et données abonnés"
+ },
+ {
+  "id": 816,
+  "noteLinkedin": "Bonjour {{firstName}}, 86 000 collaborateurs d'Orange utilisent Live Intelligence. Curieuse : anonymiser les données d'abonnés avant chaque requête, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur Live Intelligence, quand un collaborateur colle un échange client ou un dossier d'entreprise cliente, les noms et numéros sont-ils retirés avant le modèle ? Ou la sécurité repose-t-elle sur l'hébergement interne ? J'essaie de comprendre comment les directions technologie des opérateurs gèrent ça en vrai.",
+  "accrocheEmail": "Avec 86 000 collaborateurs sur Live Intelligence, chaque requête peut contenir des données d'abonnés. En complément de votre IA interne, une pseudonymisation locale, appliquée avant le modèle, retirerait noms et numéros sans toucher à l'architecture. Est-ce déjà traité ?",
+  "objetEmail": "Live Intelligence et données d'abonnés"
+ },
+ {
+  "id": 804,
+  "noteLinkedin": "Bonjour {{firstName}}, plus de 750 collaborateurs d'Orano sont passés par les ateliers IA. Curieuse : anonymiser un rapport de site avant Copilot ou l'IA interne, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand un collaborateur Orano veut résumer un rapport de site ou un document de sûreté avec une IA générative, que fait-il des noms et références ? Interdiction, outil interne, ou anonymisation en amont ? Orano porte aussi l'exposition juridictionnelle aux Assises, d'où ma question. J'essaie de comprendre comment les DSI de l'industrie critique gèrent ça en vrai.",
+  "accrocheEmail": "Plus de 750 collaborateurs d'Orano ont suivi des ateliers IA. Pour les documents sensibles, une pseudonymisation locale, hors ligne, permet d'envoyer un rapport de site vers Copilot ou un modèle externe sans nom ni référence. Comment ces usages sont-ils cadrés ?",
+  "objetEmail": "Orano, IA générative et rapports de site"
+ },
+ {
+  "id": 805,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre table ronde sur le « déluge des vulnérabilités » aux Rencontres de la DSI. Curieuse : filtrer les données industrielles avant un LLM, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : côté OT, quand un collaborateur veut passer un plan ou un rapport d'incident dans un assistant IA, même autorisé, qu'est-ce qui empêche une donnée identifiable de sortir ? Règles d'usage, blocage, ou anonymisation en amont ? J'essaie de comprendre comment les RSSI industriels gèrent ça en vrai.",
+  "accrocheEmail": "Aux Rencontres de la DSI, vous parliez des vulnérabilités que les nouveaux modèles d'IA font émerger. Une pseudonymisation locale, hors ligne, garantit qu'aucune donnée industrielle identifiable ne quitte le site avant un LLM. Est-ce un risque que vous traitez déjà ?",
+  "objetEmail": "Orano, IA et données industrielles"
+ },
+ {
+  "id": 766,
+  "noteLinkedin": "Bonjour {{firstName}}, chez PwC, Copilot est l'outil principal et ChatPwC sert aux sujets pointus. Curieuse : anonymiser une data room avant ces outils, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une équipe d'audit veut passer une liasse ou une data room dans Copilot ou ChatPwC, le nom du client et les montants partent-ils tels quels, couverts par le contrat ? Ou les données sont-elles anonymisées avant ? J'essaie de comprendre comment les cabinets d'audit gèrent ça en vrai.",
+  "accrocheEmail": "Chez PwC, Copilot est l'outil principal et ChatPwC sert aux sujets pointus. Une pseudonymisation locale, hors ligne, ferait qu'une data room ou une liasse d'audit n'atteigne ces outils qu'avec « Client A », réidentifié au retour. Comment le secret professionnel y est-il géré ?",
+  "objetEmail": "PwC, Copilot et data rooms"
+ },
+ {
+  "id": 765,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu Sillon, le petit modèle conçu avec Pleias pour la RATP. Curieuse : anonymiser les messages voyageurs avant un LLM, est-ce un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : Sillon traite des messages d'urgence avec un petit modèle. Pour les autres usages (signalements, données de sûreté), quand une équipe veut un LLM plus gros, Copilot ou RAIL, les données sont-elles anonymisées avant ? J'essaie de comprendre comment les équipes data des opérateurs de transport gèrent ça en vrai.",
+  "accrocheEmail": "Avec Sillon, la RATP a montré qu'un petit modèle suffit pour un usage critique. La même logique vaut pour la confidentialité : une pseudonymisation locale, hors ligne, avant Copilot ou la plateforme RAIL. Les signalements voyageurs sont-ils déjà concernés ?",
+  "objetEmail": "RATP, Sillon et messages voyageurs"
+ },
+ {
+  "id": 824,
+  "noteLinkedin": "Bonjour {{firstName}}, l'« assistant augmenté » de Ramsay Santé est ouvert à tous les salariés. Curieuse : anonymiser un compte rendu patient avant chaque requête, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur l'assistant augmenté, quand un soignant ou un administratif colle un compte rendu ou un extrait de dossier patient, l'identité est-elle retirée avant le LLM ? Ou la conformité repose-t-elle sur l'infrastructure sécurisée ? J'essaie de comprendre comment les groupes de santé gèrent ça en vrai.",
+  "accrocheEmail": "Votre « assistant augmenté », sur infrastructure LLM sécurisée, est ouvert à tous les salariés de Ramsay Santé. En complément, une pseudonymisation locale, hors ligne, retirerait l'identité du patient d'un compte rendu avant chaque requête. Est-ce déjà prévu ?",
+  "objetEmail": "Ramsay Santé, assistant IA et comptes rendus"
+ },
+ {
+  "id": 768,
+  "noteLinkedin": "Bonjour {{firstName}}, Rexel lie sa hausse de 4 % de productivité au S1 2026 à l'IA. Curieuse : anonymiser contrats-cadres et remises avant le LLM, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une équipe Rexel veut passer un contrat-cadre ou une grille de remises client dans Copilot ou un chatbot interne, les noms d'installateurs et les prix sont-ils retirés avant ? Ou ces documents restent-ils hors IA ? J'essaie de comprendre comment les équipes data de la distribution gèrent ça en vrai.",
+  "accrocheEmail": "Rexel attribue sa hausse de 4 % de productivité au S1 2026 à sa transformation IA. Pour étendre ces usages aux contrats-cadres et remises clients, une pseudonymisation locale, hors ligne, garde ces données hors du modèle. Ces documents sont-ils dans le périmètre ?",
+  "objetEmail": "Rexel, IA et remises clients"
+ },
+ {
+  "id": 812,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre pitch Disrupt AI « construire une IA digne de confiance ». Curieuse : anonymiser les données d'usagers avant le modèle, c'est un sujet à la Région ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : à la Région, quand une équipe veut utiliser un LLM sur des dossiers de lycéens ou de bénéficiaires d'aides, les données personnelles sont-elles retirées avant ? Ou ces dossiers restent-ils hors IA ? J'essaie de comprendre comment les directions de la donnée des collectivités gèrent ça en vrai.",
+  "accrocheEmail": "Votre pitch « construire une IA digne de confiance » allait au-delà de la qualité des réponses. Une IA digne de confiance ne voit pas les données personnelles des usagers : une pseudonymisation locale s'en charge. Comment la Région l'aborde-t-elle ?",
+  "objetEmail": "Région Île-de-France et IA digne de confiance"
+ },
+ {
+  "id": 822,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre intervention au Data & AI Leaders Summit. Curieuse : anonymiser données d'abonnés et contrats de collectivités avant un LLM, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une équipe SUEZ veut utiliser Copilot ou une IA interne sur un contrat de délégation de service public ou un fichier d'abonnés, l'anonymisation se fait-elle en amont ? Ou ces dossiers restent-ils hors IA générative ? J'essaie de comprendre comment les directions data des opérateurs d'eau gèrent ça en vrai.",
+  "accrocheEmail": "Vous portez la data et l'IA de SUEZ, avec des données d'abonnés et de collectivités sous contrat. Une anonymisation locale, hors ligne, avant tout envoi à un LLM ouvre l'IA générative à ces dossiers sans débat sur l'hébergement. Ce sujet est-il ouvert chez vous ?",
+  "objetEmail": "SUEZ, IA et contrats de collectivités"
+ },
+ {
+  "id": 823,
+  "noteLinkedin": "Bonjour {{firstName}}, l'équipe data et IA de SUEZ prend la parole en 2026. Curieuse : anonymiser une réponse à appel d'offres de collectivité avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand une équipe prépare une réponse à appel d'offres ou travaille sur un fichier d'abonnés avec Copilot ou une IA interne, comment SUEZ évite-t-il que les noms de collectivités et d'abonnés partent au modèle ? Règles, outils, anonymisation ? J'essaie de comprendre comment les directions IT gèrent ça en vrai.",
+  "accrocheEmail": "La transformation IT de SUEZ s'appuie sur une équipe data et IA qui prend la parole en 2026. Pour une réponse à appel d'offres de collectivité ou un fichier d'abonnés, une pseudonymisation locale avant le LLM sécurise le passage à l'échelle. Est-ce un sujet ?",
+  "objetEmail": "SUEZ, appels d'offres et IA générative"
+ },
+ {
+  "id": 762,
+  "noteLinkedin": "Bonjour {{firstName}}, Safran réserve le ChatGPT public aux données publiques. Curieuse : anonymiser les documents d'ingénierie pour élargir l'IA, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec le ChatGPT sécurisé pour les données propriétaires, reste-t-il des documents (programmes défense, données clients) qu'aucun outil IA ne voit aujourd'hui ? Si oui, est-ce la confidentialité qui bloque, ou autre chose ? J'essaie de comprendre comment les DSI de l'aéronautique gèrent ça en vrai.",
+  "accrocheEmail": "Safran réserve le ChatGPT public aux données publiques et a bâti un ChatGPT sécurisé pour le reste. Une pseudonymisation locale, même air-gapped, élargirait les documents d'ingénierie soumis à l'IA sans exposer programmes ni clients. Est-ce un besoin chez Safran ?",
+  "objetEmail": "Safran, ChatGPT sécurisé et documents sensibles"
+ },
+ {
+  "id": 775,
+  "noteLinkedin": "Bonjour {{firstName}}, Safran limite le ChatGPT public aux données publiques. Curieuse : anonymiser les documents moteurs avant votre IA interne, est-ce un sujet pour vos équipes ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : les documents moteurs les plus sensibles (essais, plans, données clients militaires) passent-ils par le ChatGPT sécurisé ou Bedrock, ou restent-ils hors IA ? Et si oui, est-ce faute de pouvoir les anonymiser ? J'essaie de comprendre comment les CDAO de l'aéronautique gèrent ça en vrai.",
+  "accrocheEmail": "Safran réserve le ChatGPT public aux données publiques et a bâti un ChatGPT sécurisé pour le reste. Pour les documents moteurs les plus sensibles, une pseudonymisation 100 % hors ligne, en amont de votre IA interne, serait-elle utile chez Safran Helicopter Engines ?",
+  "objetEmail": "Safran Helicopter Engines et documents moteurs"
+ },
+ {
+  "id": 817,
+  "noteLinkedin": "Bonjour {{firstName}}, vous avez fait héberger Concierge en interne chez Sanofi. Curieuse : anonymiser patients et investigateurs avant un modèle externe, est-ce un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Concierge hébergé en interne et plai utilisé par 20 000 Sanofiens par jour, que se passe-t-il quand un modèle externe serait meilleur sur un rapport qualité ou un document clinique ? Les noms sont-ils retirés avant, ou ces cas restent-ils en interne ? J'essaie de comprendre comment les directions digitales pharma gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez fait héberger Concierge en interne, signe que les données de Sanofi ne doivent pas sortir. Quand un modèle externe reste utile, une pseudonymisation locale, hors ligne, retire noms de patients et d'investigateurs avant l'envoi. Ce cas se présente-t-il ?",
+  "objetEmail": "Sanofi, Concierge et modèles externes"
+ },
+ {
+  "id": 850,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu votre intervention à ADOPT AI avec Olivier Laureau. Curieuse : anonymiser les données patients avant vos partenaires IA, c'est un sujet chez Servier ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand Servier travaille des données cliniques avec des partenaires comme Owkin ou sur Google Cloud, l'anonymisation des patients se fait-elle chez vous avant l'envoi, ou chez le partenaire ? Et pour les usages internes de l'IA générative ? J'essaie de comprendre comment les DSI pharma gèrent ça en vrai.",
+  "accrocheEmail": "À ADOPT AI, vous présentiez l'ambition « best-in-class Digital Performer » de Servier. Pour les données cliniques partagées avec vos partenaires IA, une pseudonymisation locale, hors ligne, retire l'identité des patients avant tout envoi. Où se fait-elle aujourd'hui ?",
+  "objetEmail": "Servier, données cliniques et partenaires IA"
+ },
+ {
+  "id": 763,
+  "noteLinkedin": "Bonjour {{firstName}}, le groupe Société Générale est passé de SoGPT à Copilot. Curieuse : anonymiser les dossiers santé et prévoyance avant Copilot, c'est un sujet pour vous ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : depuis le passage de SoGPT à Copilot, quand un gestionnaire veut résumer un dossier santé ou prévoyance, les données de l'assuré partent-elles dans Copilot ? Ou ces dossiers sont-ils exclus ? J'essaie de comprendre comment les directions Data & IA des assureurs gèrent ça en vrai.",
+  "accrocheEmail": "Depuis que le groupe est passé de SoGPT à Copilot, les dossiers santé et prévoyance d'assurés restent le point sensible. Une pseudonymisation locale, hors ligne, ferait que Copilot ne voie jamais un assuré identifiable. Comment ces dossiers sont-ils traités aujourd'hui ?",
+  "objetEmail": "SG Assurances, Copilot et prévoyance"
+ },
+ {
+  "id": 814,
+  "noteLinkedin": "Bonjour {{firstName}}, Thales a déployé un ChatGPT interne pour toutes ses fonctions. Curieuse : anonymiser les contrats export avant le modèle, est-ce un sujet côté finance ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : côté finance, quand une équipe passe un contrat export ou une donnée client étatique dans le ChatGPT interne, le nom du client y figure-t-il ? Ou ces documents restent-ils hors IA malgré l'internalisation ? J'essaie de comprendre comment les directions finance et SI de la défense gèrent ça en vrai.",
+  "accrocheEmail": "Thales a déployé un ChatGPT interne pour toutes ses fonctions via un accord spécifique avec OpenAI. Côté finance et SI, une pseudonymisation locale, hors ligne, ferait qu'un contrat export ne parte jamais avec le nom du client étatique. Est-ce un besoin ?",
+  "objetEmail": "Thales, ChatGPT interne et contrats export"
+ },
+ {
+  "id": 801,
+  "noteLinkedin": "Bonjour {{firstName}}, vous portiez aux Assises les conclusions sur la maîtrise des dépendances face à l'IA. Curieuse : anonymiser les données de donneurs avant l'IA, c'est un sujet ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : à l'EFS, quand une équipe veut utiliser Copilot ou une IA interne sur un document contenant des données de donneurs, l'anonymisation se fait-elle en amont ? Ou ces données restent-elles hors IA pour limiter la dépendance aux plateformes ? J'essaie de comprendre comment les RSSI de santé gèrent ça en vrai.",
+  "accrocheEmail": "Aux Assises, vous portiez les conclusions sur la maîtrise des dépendances face à l'IA. Une pseudonymisation locale réduit cette dépendance : le fournisseur de modèle peut changer, les données de donneurs ne sortent jamais en clair. Est-ce une piste à l'EFS ?",
+  "objetEmail": "EFS, dépendances IA et données de donneurs"
  }
 ]
