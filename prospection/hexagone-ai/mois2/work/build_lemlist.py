@@ -24,7 +24,7 @@ C = {
    "quand vous voulez utiliser Claude ou ChatGPT sur un document confidentiel, vous masquez les noms à la main, ou vous évitez tout simplement ces outils ?", "les professionnels du droit"),
  'Warm LinkedIn': ('7_warm_linkedin', PERSO_PITCH, "", "les équipes juridiques"),
 }
-H = ['email','firstName','lastName','companyName','jobTitle','linkedinUrl','phone','salutation','ligne_attention','noteLinkedin','vraieQuestion','accrocheEmail','objetEmail','pitch','questionCible','cibleLabel','score','aVerifier']
+H = ['email','firstName','lastName','companyName','jobTitle','linkedinUrl','phone','noteCorps','vqCorps','accrocheEmail','objetEmail','pitch','questionCible','cibleLabel','score','aVerifier']
 def clean(s): s = re.split(r'\s[-–|]\s|,', s or '')[0]; return re.sub(r"[^\w\s'\-\.]", '', s).strip()
 rows = collections.defaultdict(list); miss = []
 for i, r in enumerate(d):
@@ -52,11 +52,15 @@ for i, r in enumerate(d):
     flag = ''
     t = (r.get('qualif_commentaire','') + ' ' + r.get('statut_verification','')).lower()
     if 'à vérifier' in t or 'a verifier' in t: flag = 'oui'
-    rows[slug].append([e or gen, pr, nm, r['entreprise'], r.get('poste',''), li, r.get('telephone',''), sal, att, note,
-                       o.get('vraieQuestion',''), o.get('accrocheEmail',''), o.get('objetEmail',''), pitch, q, lab,
+    corps = re.sub(r'^Bonjour[^,]{0,40},\s*', '', note)
+    vq = re.sub(r'^Merci[^!]{0,40}pour la connexion\s*!\s*', '', o.get('vraieQuestion',''))
+    acc = o.get('accrocheEmail','')
+    if att: acc = f"Je me permets de vous écrire à l'attention de {pr} {nm}. " + acc
+    rows[slug].append([e or gen, pr, nm, r['entreprise'], r.get('poste',''), li, r.get('telephone',''), corps,
+                       vq, acc, o.get('objetEmail',''), pitch, q, lab,
                        r.get('score_revu') or r.get('score_priorite'), flag])
 for slug, rs in rows.items():
     with open(f'{OUT}/{slug}.csv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh); w.writerow(H); w.writerows(rs)
-    print(slug, len(rs), 'notes >200:', sum(len(x[9]) > 200 for x in rs), 'vides:', sum(not x[9] for x in rs))
+    print(slug, len(rs), 'note max:', max(len(x[7]) + 10 + len(x[1]) for x in rs), 'vides:', sum(not x[7] for x in rs), 'corps commençant par Bonjour:', sum(x[7].startswith('Bonjour') for x in rs), 'vq Merci:', sum(x[8].startswith('Merci') for x in rs))
 print('sans message :', len(miss), miss[:20])
