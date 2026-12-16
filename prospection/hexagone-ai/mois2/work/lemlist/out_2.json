@@ -572,5 +572,117 @@
   "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une enquête harcèlement, quand vous voulez faire tirer la synthèse et la chronologie des auditions par Claude ou ChatGPT, retirer les noms des témoins et des mis en cause avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les avocats en droit social gèrent ça en vrai.",
   "accrocheEmail": "Une enquête harcèlement, ce sont des auditions où chaque témoin est nommé. Claude pourrait en tirer la synthèse et la chronologie en ne voyant que « Salarié A / Manager B », pseudonymisés sur votre poste. Est-ce envisageable ?",
   "objetEmail": "enquêtes harcèlement Voltaire et Claude"
+ },
+ {
+  "id": 565,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu l'analyse de votre cabinet sur le contrôle ARCOM des concentrations médias. Curieuse : une notification, vous la passeriez dans l'IA pseudonymisée ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier de concentration dans les médias, quand vous voulez faire préparer la notification par Claude ou ChatGPT, masquer les groupes, les titres, les parts de marché et les business plans avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les avocats en concurrence gèrent ça en vrai.",
+  "accrocheEmail": "Avec un contrôle ARCOM qui s'ajouterait à celui de l'Autorité, les dossiers de concentration dans les médias vont s'alourdir. Claude pourrait préparer la notification en ne voyant que « Groupe A / Titre B », réidentifiés sur votre poste. Est-ce envisageable ?",
+  "objetEmail": "concentrations médias, ARCOM et Claude"
+ },
+ {
+  "id": 597,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre aperçu au JCP E sur les enjeux concurrentiels de l'IA générative. Curieuse : un dossier de prix client, vous le passeriez dans l'IA pseudonymisé ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un dossier de concurrence ou de distribution, quand vous voulez faire analyser des prix, des parts de marché ou des données commerciales clients par Claude ou ChatGPT, masquer les noms et chiffres avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les avocats en concurrence gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez analysé dans la JCP E les enjeux concurrentiels de l'IA générative. Côté cabinet, un dossier de prix client pourrait passer dans Claude en « Société A, Marché B », pseudonymisé sur votre poste. Est-ce envisageable ?",
+  "objetEmail": "IA générative, concurrence et vos dossiers"
+ },
+ {
+  "id": 519,
+  "noteLinkedin": "Bonjour {{firstName}}, vous accompagnez des opérations de capital-investissement chez Woog. Curieuse : un pacte d'associés, vous le passeriez dans l'IA une fois les noms pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une levée ou une opération de capital-investissement, quand vous voulez faire relire un pacte d'associés par Claude ou ChatGPT, masquer le fonds, les fondateurs et les montants avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les avocats corporate gèrent ça en vrai.",
+  "accrocheEmail": "Sur vos levées, le pacte d'associés pourrait passer dans Claude en « Fonds A / Fondateur B », pseudonymisé sur votre poste et réidentifié au retour, sans qu'un nom ne quitte Woog. Est-ce un usage envisageable ?",
+  "objetEmail": "pactes d'associés Woog et Claude"
+ },
+ {
+  "id": 520,
+  "noteLinkedin": "Bonjour {{firstName}}, vous traitez le capital-risque chez Woog après douze ans chez Alterlex. Curieuse : une term sheet avant signature, vous la passeriez dans l'IA pseudonymisée ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : en capital-risque, quand vous voulez faire comparer la term sheet au pacte d'associés par Claude ou ChatGPT avant signature, masquer le fonds, la start-up et la valorisation avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les avocats M&A gèrent ça en vrai.",
+  "accrocheEmail": "En capital-risque, la term sheet circule avant signature. Claude pourrait la comparer au pacte d'associés en ne voyant que « Fonds A / Start-up B », pseudonymisés sur votre poste puis réidentifiés au retour. Est-ce envisageable ?",
+  "objetEmail": "term sheets et Claude"
+ },
+ {
+  "id": 611,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre article sur la fouille de textes et l'IA. Curieuse : les pièces d'une action en contrefaçon, vous les passeriez dans l'IA une fois pseudonymisées ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une action en contrefaçon, quand vous voulez faire analyser les pièces par Claude ou ChatGPT, masquer le titulaire et ses créations non divulguées avant, c'est un problème concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les avocats en propriété intellectuelle gèrent ça en vrai.",
+  "accrocheEmail": "Vous avez écrit sur la fouille de textes et l'IA. Pour une action en contrefaçon, confier les pièces à ChatGPT sans que le nom du titulaire ni ses créations inédites quittent le cabinet suppose de les pseudonymiser avant. Le faites-vous ?",
+  "objetEmail": "contrefaçon, fouille de textes et IA"
+ },
+ {
+  "id": 612,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai lu votre article dans Option Finance sur la directive anticorruption. Curieuse : les mails d'une enquête interne, vous les passeriez dans l'IA pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une enquête interne anticorruption, quand vous voulez faire trier des milliers de mails par Claude ou ChatGPT, retirer les noms des salariés et des intermédiaires avant, c'est un problème concret ? Ou vous évitez ces outils sur ces pièces ? J'essaie de comprendre comment les pénalistes des affaires gèrent ça en vrai.",
+  "accrocheEmail": "La directive anticorruption que vous analysez dans Option Finance va multiplier les enquêtes internes. Des milliers de mails à trier : ChatGPT le ferait, à condition de ne voir que « Salarié A, Intermédiaire B ». Est-ce envisageable ?",
+  "objetEmail": "directive anticorruption et enquêtes internes"
+ },
+ {
+  "id": 746,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu les acquisitions de Lendopolis et d'INFI par 123 IM. Curieuse : des dossiers d'épargnants, vous les passeriez dans l'IA une fois les noms pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos équipes veulent faire relire des dossiers de souscription ou une documentation d'acquisition par Claude, ChatGPT ou Copilot, masquer les noms des épargnants et les montants avant, c'est un problème concret ? Ou vous évitez ces outils sur ces pièces ? J'essaie de comprendre comment les RCCI et directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Après Lendopolis, INFI et le lancement de Pierres Responsables REIM, vos équipes manipulent des milliers de dossiers d'épargnants. Les relire avec l'IA suppose de pseudonymiser noms et montants en local avant. Est-ce un sujet chez 123 IM ?",
+  "objetEmail": "Lendopolis, INFI et dossiers d'épargnants"
+ },
+ {
+  "id": 711,
+  "noteLinkedin": "Bonjour {{firstName}}, AG2R La Mondiale a choisi Almia, une IA générative interne hébergée en France. Curieuse : les noms d'assurés dans les dossiers juridiques, Almia les voit-elle ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec Almia hébergée en France, quand vos équipes juridiques y passent un dossier contentieux ou de prévoyance, retirer les noms d'assurés et les montants avant, c'est un sujet concret ? Ou l'hébergement suffit-il ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Avec Almia, AG2R La Mondiale a choisi une IA générative hébergée en France pour ses données sensibles. Une pseudonymisation locale retirerait en plus noms d'assurés et montants avant tout traitement. L'hébergement vous suffit-il ?",
+  "objetEmail": "Almia et les données d'assurés"
+ },
+ {
+  "id": 747,
+  "noteLinkedin": "Bonjour {{firstName}}, vous êtes directeur juridique d'Abénex. Curieuse : un SPA en négociation ou une data room sous NDA, vous les passeriez dans l'IA une fois les noms pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur une opération LBO mid-cap, quand vous voulez faire relire un SPA ou une garantie de passif par Claude, ChatGPT ou Copilot avant signing, masquer la cible et le cédant avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les directions juridiques de fonds gèrent ça en vrai.",
+  "accrocheEmail": "Un SPA en cours de négociation chez Abénex ne devrait arriver dans Claude qu'en « Cédant A, Cible B ». Data room et garanties de passif peuvent être pseudonymisées en local, hors ligne si besoin, avant tout envoi. Est-ce un sujet pour vous ?",
+  "objetEmail": "Abénex, vos SPA et Claude"
+ },
+ {
+  "id": 729,
+  "noteLinkedin": "Bonjour {{firstName}}, j'ai vu les 500 000+ requêtes traitées sur GAIA en 2025. Curieuse : quand un SPA ou un pacte passe dans GAIA, les noms des cibles sont-ils masqués avant ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec GAIA et le partenariat Mistral, quand les équipes y passent un SPA, un pacte ou une data room, masquer les noms des cibles et des contreparties avant l'envoi au modèle, c'est un sujet concret ? Ou l'outil interne suffit-il ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Avec plus de 500 000 requêtes sur GAIA en 2025, la question n'est plus d'utiliser l'IA mais de savoir ce qu'elle voit d'un SPA ou d'un pacte. Une pseudonymisation locale avant l'envoi au modèle répondrait-elle à ce point ?",
+  "objetEmail": "GAIA et ce que voit le modèle"
+ },
+ {
+  "id": 730,
+  "noteLinkedin": "Bonjour {{firstName}}, GAIA compte 800+ utilisateurs actifs par mois chez Ardian. Curieuse : une information privilégiée dans une requête, comment la conformité l'encadre-t-elle ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec plus de 800 utilisateurs mensuels de GAIA, quand une requête contient le nom d'une cible ou d'un investisseur, masquer ces noms avant l'envoi au modèle, c'est un sujet concret pour la conformité ? Ou l'outil interne suffit-il ? J'essaie de comprendre comment les équipes conformité gèrent ça en vrai.",
+  "accrocheEmail": "Plus de 800 utilisateurs actifs de GAIA chaque mois, c'est autant de requêtes où une information privilégiée peut passer. Pseudonymiser noms de cibles et d'investisseurs en local, avant l'envoi au modèle, serait-il utile ?",
+  "objetEmail": "GAIA et informations privilégiées"
+ },
+ {
+  "id": 748,
+  "noteLinkedin": "Bonjour {{firstName}}, vous êtes RCCI d'Atland Voisin. Curieuse : une réclamation d'associé de SCPI ou un bail commercial, vous les passeriez dans l'IA une fois les noms pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos équipes veulent faire résumer une réclamation d'associé, un bulletin de souscription ou un bail commercial par Copilot ou ChatGPT, retirer les noms des épargnants et locataires avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les RCCI gèrent ça en vrai.",
+  "accrocheEmail": "Une réclamation d'associé de SCPI ou un bail commercial résumé par un LLM, c'est un épargnant ou un locataire nommé qui sort. Ces documents peuvent être pseudonymisés en local avant l'envoi. Est-ce un sujet chez Atland Voisin ?",
+  "objetEmail": "SCPI, réclamations d'associés et IA"
+ },
+ {
+  "id": 721,
+  "noteLinkedin": "Bonjour {{firstName}}, Crédit Mutuel Alliance Fédérale fait tourner son IA générative sur infrastructure interne. Curieuse : en banque privée, un mémo patrimonial y passe-t-il nominatif ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : avec l'IA générative du groupe sur watsonx, quand la banque privée veut y passer un mémo patrimonial ou une structure de détention, masquer les noms des clients et des holdings avant, c'est un sujet concret ? Ou le secret bancaire exclut ces usages ? J'essaie de comprendre comment les secrétariats généraux gèrent ça en vrai.",
+  "accrocheEmail": "Le groupe Crédit Mutuel Alliance Fédérale fait tourner son IA générative sur infrastructure interne. En banque privée, un mémo patrimonial pourrait n'atteindre le modèle qu'en « Client A, Holding B ». Est-ce un sujet pour vous ?",
+  "objetEmail": "banque privée, watsonx et secret bancaire"
+ },
+ {
+  "id": 716,
+  "noteLinkedin": "Bonjour {{firstName}}, Bessé publie sur la question « Quand l'IA dérape, qui est responsable ? ». Curieuse : en interne, un programme d'assurance client passe-t-il dans l'IA nominatif ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : quand vos équipes veulent faire synthétiser un programme d'assurance ou un dossier sinistre client par Claude, ChatGPT ou Copilot, retirer les noms et montants avant, c'est un problème concret ? Ou vous évitez ces outils sur ces pièces ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Bessé aide ses clients à savoir qui est responsable « quand l'IA dérape ». En interne, le risque le plus probable est un programme d'assurance client collé dans un LLM. Le pseudonymiser en local avant l'envoi, est-ce un sujet ?",
+  "objetEmail": "quand l'IA dérape chez Bessé"
+ },
+ {
+  "id": 717,
+  "noteLinkedin": "Bonjour {{firstName}}, vous êtes secrétaire général de Bessé. Curieuse : la synthèse d'un dossier sinistre par l'IA, le nom de l'assuré y passe-t-il, ou c'est exclu sans pseudonymisation ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : chez un courtier, la synthèse d'un dossier sinistre est souvent le premier usage de l'IA. Quand vos équipes le font avec Claude, ChatGPT ou Copilot, retirer le nom de l'assuré et les montants avant, c'est un problème concret ? Ou c'est exclu ? J'essaie de comprendre comment les secrétariats généraux gèrent ça en vrai.",
+  "accrocheEmail": "Chez un courtier comme Bessé, la synthèse d'un dossier sinistre est souvent le premier usage de l'IA, avec le nom de l'assuré à chaque ligne. Ces documents peuvent être pseudonymisés en local avant l'envoi. Est-ce un sujet ?",
+  "objetEmail": "dossiers sinistres Bessé et IA"
+ },
+ {
+  "id": 736,
+  "noteLinkedin": "Bonjour {{firstName}}, CAPZA forme ses participations à l'IA. Curieuse : côté juridique, une term sheet de dette privée, vous la passeriez dans l'IA une fois les noms pseudonymisés ?",
+  "vraieQuestion": "Merci {{firstName}} pour la connexion ! Vraie question : sur un financement de dette privée ou un LBO, quand vous voulez faire relire une term sheet ou des covenants par Claude, ChatGPT ou Copilot, masquer l'emprunteur, le sponsor et les montants avant, c'est un problème concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les directions juridiques de fonds gèrent ça en vrai.",
+  "accrocheEmail": "CAPZA forme ses participations à un usage responsable de l'IA. Côté juridique, cet usage commence avec une term sheet de dette privée pseudonymisée en local avant Claude ou Copilot. Est-ce déjà le cas chez vous ?",
+  "objetEmail": "CAPZA, formation IA et dette privée"
  }
 ]
