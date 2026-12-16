@@ -46,7 +46,8 @@ for r in ALL:
         'Signal': r.get('signal',''), 'Source du signal': r.get('source_signal',''), 'Source du contact': r.get('source_contact',''),
         'Statut de vérification': r.get('statut_verification',''), 'À vérifier avant envoi': flag(r, dns),
         'Commentaire de qualification': r.get('qualif_commentaire',''), 'Autres signaux': r.get('autres_signaux',''),
-        'Maturité IA': r.get('maturite_ia',''), 'Outils IA cités': r.get('outils_ia_cites','')})
+        'Maturité IA': r.get('maturite_ia',''), 'Outils IA cités': r.get('outils_ia_cites',''),
+        'Faits de personnalisation (sources)': r.get('perso_faits',''), 'Douleur confidentialité': r.get('douleur_confidentialite','')})
 order = {c: i for i, (c, _) in enumerate(CAMPS)}
 rows.sort(key=lambda x: (order.get(x['Campagne'], 9), x['Score'] or 'Z', x['Entreprise'] or ''))
 HEAD = list(rows[0].keys())
@@ -54,8 +55,8 @@ AR = Font(name='Arial', size=10); ARB = Font(name='Arial', size=10, bold=True); 
 NAVY = PatternFill('solid', fgColor='1F3864'); SC = {'A': 'C6EFCE', 'B': 'FFEB9C', 'C': 'F4CCCC'}
 WR = Alignment(wrap_text=True, vertical='top'); TOP = Alignment(vertical='top'); BD = Border(bottom=Side(style='thin', color='D9D9D9'))
 WID = {'Campagne': 24, 'Score': 7, 'Prénom': 13, 'Nom': 16, 'Poste': 28, 'Entreprise': 22, 'E-mail à utiliser': 32, "Type d'e-mail": 20,
-       'Délivrabilité (DNS)': 16, 'LinkedIn': 22, 'Accroche (1er message)': 70, 'Signal': 45, 'Commentaire de qualification': 50, 'À vérifier avant envoi': 30}
-WRAP = {'Accroche (1er message)', 'Signal', 'Commentaire de qualification', 'Poste', 'À vérifier avant envoi', 'Autres signaux'}
+       'Délivrabilité (DNS)': 16, 'LinkedIn': 22, 'Accroche (1er message)': 70, 'Signal': 45, 'Commentaire de qualification': 50, 'Faits de personnalisation (sources)': 60, 'Douleur confidentialité': 40, 'À vérifier avant envoi': 30}
+WRAP = {'Faits de personnalisation (sources)', 'Douleur confidentialité', 'Accroche (1er message)', 'Signal', 'Commentaire de qualification', 'Poste', 'À vérifier avant envoi', 'Autres signaux'}
 def sheet(ws, head, data):
     for j, h in enumerate(head, 1):
         c = ws.cell(1, j, h); c.font = HF; c.fill = NAVY; c.alignment = Alignment(wrap_text=True, vertical='center')

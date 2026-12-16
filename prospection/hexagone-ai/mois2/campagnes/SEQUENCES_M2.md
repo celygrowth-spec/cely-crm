@@ -88,7 +88,7 @@ Objet : `{{companyName}} : Claude sur vos dossiers, sans le nom de vos clients`
 
 ## Campagne 2 · Directions juridiques · réseau FLIT
 
-L'accroche du CSV commence déjà par « Albéric Sakon, notre head of legal, fait partie du FLIT network comme vous ». Ne pas répéter cette mention dans le corps du message.
+L'accroche du CSV est 100 % personnalisée. La mention du FLIT est écrite dans le corps de l'e-mail.
 
 **J0 · LinkedIn** : visite du profil, puis invitation sans note.
 
@@ -99,7 +99,7 @@ Objet : `FLIT : vos contrats dans Copilot ou Claude, sans les données de vos cl
 >
 > {{accroche}}
 >
-> Hexagone AI s'installe en complément de l'IA que vous utilisez déjà (Copilot, ChatGPT Enterprise, Claude) : chaque document est pseudonymisé localement avant l'envoi, puis les vrais noms sont réinsérés dans la réponse.
+> Albéric Sakon, notre head of legal, fait partie du FLIT network comme vous. Hexagone AI s'installe en complément de l'IA que vous utilisez déjà (Copilot, ChatGPT Enterprise, Claude) : chaque document est pseudonymisé localement avant l'envoi, puis les vrais noms sont réinsérés dans la réponse.
 >
 > Seriez-vous d'accord pour un échange de 20 minutes, entre membres du FLIT ?
 >
