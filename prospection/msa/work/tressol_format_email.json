@@ -1,0 +1,23 @@
+{
+ "domaines": [
+  "tressol-chabrier.com (domaine actuel, aussi utilisé par les sites PAROT)",
+  "groupe-parot.com (ancien domaine PAROT, MX Google actif)",
+  "by-parot.com (site web, redirige vers tressol-chabrier.com)"
+ ],
+ "format_observe": "prenom.nom@tressol-chabrier.com (minuscules, sans accents, particules collées : guillaume.deazevedo@)",
+ "exemple": "thierry.gilet@tressol-chabrier.com ; benoit.gauthier@tressol-chabrier.com ; christian.herpin@tressol-chabrier.com",
+ "source_url": "https://brive.mazda.fr/contact/ ; https://perigueux.mazda.fr/contact/",
+ "format_secondaire": "initiale.nom@groupe-parot.com (ex. c.gatellier@groupe-parot.com — https://lesgarages.fr/16/gond-pontouvre/ford-angouleme-parot-by-tressol-chabrier-1hpl) — ancien format PAROT",
+ "generiques": [
+  "serviceclient@tressol-chabrier.com",
+  "rh@tressol-chabrier.com",
+  "dpo@tressol-chabrier.com",
+  "recrutement@groupe-parot.com"
+ ],
+ "dns": {
+  "tressol-chabrier.com": "MX smtp.google.com ; SPF oui (google, zendesk, brevo…) ; DMARC oui p=none → OK",
+  "groupe-parot.com": "MX aspmx.l.google.com ; SPF oui ; DMARC oui p=none → OK",
+  "by-parot.com": "MX Google présent (non utilisé pour e-mails observés)",
+  "parot-vi.com": "MX Outlook ; SPF oui ; pas de DMARC (non observé en e-mail)"
+ }
+}

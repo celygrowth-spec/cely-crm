@@ -1,0 +1,59 @@
+{
+ "domaines": [
+  "mary.fr (e-mails publiés : relationclient@, dpo@, rp@, job@)",
+  "maryautomobiles.fr (site web, MX Proofpoint, SPF -all, DMARC quarantine)",
+  "groupemary.fr (rp@groupemary.fr dans anciens CP, MX Proofpoint, DMARC p=none)"
+ ],
+ "format_observe": "",
+ "exemple": "",
+ "source_url": "",
+ "emails_generiques_publies": [
+  {
+   "email": "relationclient@mary.fr",
+   "source": "https://www.maryautomobiles.fr/faq"
+  },
+  {
+   "email": "dpo@mary.fr",
+   "source": "https://www.maryautomobiles.fr/page/politique-de-confidentialite"
+  },
+  {
+   "email": "rp@mary.fr",
+   "source": "https://docs.mary.fr/doc/communique-presse-victor-mary.pdf"
+  },
+  {
+   "email": "job@mary.fr",
+   "source": "https://docs.mary.fr/doc/ (communiqué presse PDF)"
+  },
+  {
+   "email": "rp@groupemary.fr",
+   "source": "https://www.mary.fr/documents/ (anciens CP 2021-2022)"
+  }
+ ],
+ "hypothese_non_prouvee": "prenom.nom@mary.fr selon prospeo.io (source tierce, non vérifiée sur le domaine) — NE PAS utiliser sans preuve",
+ "dns": {
+  "mary.fr": {
+   "mx": "mxa/mxb-00b03d01.gslb.pphosted.com",
+   "spf": "oui (-all)",
+   "dmarc": "oui (p=quarantine)",
+   "verdict": "OK"
+  },
+  "maryautomobiles.fr": {
+   "mx": "Proofpoint",
+   "spf": "oui (-all)",
+   "dmarc": "oui (p=quarantine)",
+   "verdict": "OK"
+  },
+  "groupemary.fr": {
+   "mx": "Proofpoint",
+   "spf": "oui (-all, inclut outlook)",
+   "dmarc": "oui (p=none)",
+   "verdict": "OK"
+  },
+  "groupe-mary.fr": {
+   "mx": "webmo.fr",
+   "spf": "oui",
+   "dmarc": "oui (p=none)",
+   "verdict": "OK — domaine probablement NON lié au groupe, ne pas utiliser"
+  }
+ }
+}

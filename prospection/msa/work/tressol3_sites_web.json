@@ -1,0 +1,56 @@
+[
+ {
+  "row": 411,
+  "adresse_publiee": "39 chemin de la Capellane 83190 Ollioules",
+  "email_site_publie": "",
+  "tel_atelier_publie": "04 94 11 00 80",
+  "email_generique_atelier": "serviceclient@tressol-chabrier.com (générique groupe)",
+  "email_a_utiliser": "guillaume.rives@tressol-chabrier.com",
+  "email_type": "déduit (motif prenom.nom observé sur tressol-chabrier.com : benoit.gauthier@ — https://brive.mazda.fr/contact/) — décideur Guillaume Rives",
+  "source": "https://www.tressol-chabrier.com/concessions/opel-ollioules-tressol-chabrier",
+  "dns_mx": "smtp.google.com (Google Workspace)",
+  "dns_spf": "oui",
+  "dns_dmarc": "oui",
+  "dns_verdict": "OK"
+ },
+ {
+  "row": 364,
+  "adresse_publiee": "18 rue Clément Ader 91700 Fleury-Mérogis (SIRENE, siret 38302177100035)",
+  "email_site_publie": "",
+  "tel_atelier_publie": "",
+  "email_generique_atelier": "",
+  "email_a_utiliser": "",
+  "email_type": "aucun e-mail publié",
+  "source": "https://recherche-entreprises.api.gouv.fr/search?q=383021771",
+  "dns_mx": "",
+  "dns_spf": "",
+  "dns_dmarc": "",
+  "dns_verdict": ""
+ },
+ {
+  "row": 349,
+  "email_site_publie": "",
+  "tel_atelier_publie": "05 53 73 80 52",
+  "email_generique_atelier": "serviceclient@tressol-chabrier.com (générique groupe)",
+  "email_a_utiliser": "steve.desrame@tressol-chabrier.com",
+  "email_type": "déduit (motif prenom.nom observé sur tressol-chabrier.com : benoit.gauthier@ — https://brive.mazda.fr/contact/) — décideur Stève Desrame",
+  "source": "fullenrich (décideur) ; tel : fichier sites",
+  "dns_mx": "smtp.google.com (Google Workspace)",
+  "dns_spf": "oui",
+  "dns_dmarc": "oui",
+  "dns_verdict": "OK"
+ },
+ {
+  "row": 406,
+  "email_site_publie": "",
+  "tel_atelier_publie": "04 99 52 63 67",
+  "email_generique_atelier": "serviceclient@tressol-chabrier.com (générique groupe)",
+  "email_a_utiliser": "bruce.mansuy@tressol-chabrier.com",
+  "email_type": "déduit (motif prenom.nom observé sur tressol-chabrier.com : benoit.gauthier@ — https://brive.mazda.fr/contact/) — décideur Bruce Mansuy",
+  "source": "fullenrich (décideur)",
+  "dns_mx": "smtp.google.com (Google Workspace)",
+  "dns_spf": "oui",
+  "dns_dmarc": "oui",
+  "dns_verdict": "OK"
+ }
+]
