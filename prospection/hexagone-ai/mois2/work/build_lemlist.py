@@ -6,18 +6,18 @@ msg = {}
 for f in sorted(glob.glob(f'{HERE}/lemlist/out_*.json')):
     for o in json.load(open(f)): msg[o['id']] = o
 # Corrections manuelles
-OVR = {45: {'noteLinkedin': "Bonjour {{firstName}}, Albéric Sakon (head of legal chez nous) est au FLIT comme vous. Qonto ouvre Claude et ChatGPT aux données clients via MCP. Curieuse : et côté juridique ?"}}
+OVR = {45: {'noteLinkedin': "Bonjour {{firstName}}, Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Qonto ouvre Claude et ChatGPT aux données clients via MCP. Curieuse : et côté juridique ?"}}
 EM = re.compile(r"[A-Za-z0-9._%+'-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PERSO_PITCH = "Je suis cofondatrice d'Hexagone AI : vos documents sont pseudonymisés sur votre poste avant ChatGPT, Claude ou Copilot, puis les vrais noms reviennent dans la réponse."
 C = {
  "Avocats d'affaires": ('1_avocats_affaires', PERSO_PITCH + " Rien d'identifiant ne quitte le cabinet.",
    "quand vous voulez faire travailler Claude ou ChatGPT sur un dossier, vous masquez les noms et les montants à la main, ou vous évitez tout simplement ces outils sur les pièces sensibles ?", "les cabinets d'affaires"),
- 'Directions juridiques · réseau FLIT': ('2_dj_reseau_flit', "Albéric Sakon, notre head of legal, fait partie du FLIT comme vous. Hexagone AI pseudonymise vos contrats sur votre poste avant Copilot, ChatGPT ou Claude, puis réinsère les vrais noms dans la réponse.",
+ 'Directions juridiques · réseau FLIT': ('2_dj_reseau_flit', "Albéric Sakon, notre directeur des affaires juridiques, fait partie du FLIT comme vous. Hexagone AI pseudonymise vos contrats sur votre poste avant Copilot, ChatGPT ou Claude, puis réinsère les vrais noms dans la réponse.",
    "quand vos équipes passent un contrat ou un dossier précontentieux dans Copilot ou ChatGPT, les noms et les montants sont-ils masqués avant, ou ces documents restent-ils hors de l'IA ?", "les directions juridiques"),
  'Directions juridiques (nos listes)': ('3_dj_nos_listes', "Hexagone AI pseudonymise vos contrats sur votre poste avant Copilot, ChatGPT ou Claude, puis réinsère les vrais noms dans la réponse : rien d'identifiant ne sort.",
    "quand vos équipes passent un contrat ou un dossier précontentieux dans Copilot ou ChatGPT, les noms et les montants sont-ils masqués avant, ou ces documents restent-ils hors de l'IA ?", "les directions juridiques"),
- 'Grands comptes on-premise': ('4_grands_comptes', "Hexagone AI ne remplace ni Copilot ni votre IA interne : c'est une brique d'anonymisation installée sur vos serveurs, hors ligne, avant tout appel à un LLM. Les vraies données reviennent dans la réponse.",
-   "aujourd'hui, quels documents restent interdits dans Copilot ou dans votre IA interne, faute de pouvoir les anonymiser ?", "les grandes entreprises"),
+ 'Grands comptes on-premise': ('4_grands_comptes', "Hexagone AI ne remplace ni Copilot ni votre IA interne : c'est une brique de pseudonymisation installée sur vos serveurs, hors ligne, avant tout appel à un LLM. Les vraies données reviennent dans la réponse.",
+   "aujourd'hui, quels documents restent interdits dans Copilot ou dans votre IA interne, faute de pouvoir les pseudonymiser ?", "les grandes entreprises"),
  'Intégrateurs IA (partenaires)': ('5_integrateurs_ia', "Hexagone AI pseudonymise localement et de façon réversible les documents avant Claude, ChatGPT, Mistral ou Copilot : une brique que vous pourriez intégrer dans vos projets chez des clients réglementés.",
    "chez vos clients réglementés, comment traitez-vous les données personnelles avant de les envoyer au modèle : masquage maison, données synthétiques, ou périmètre réduit ?", "les intégrateurs IA"),
  'Séminaire Transformations du droit': ('6_seminaire', PERSO_PITCH,

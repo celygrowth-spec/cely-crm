@@ -1,0 +1,527 @@
+[
+ {
+  "key": "2_dj_reseau_flit#150",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : votre équipe juridique utilise-t-elle déjà l'IA sur ses contrats data ?",
+  "vqCorps": "Vraie question : sur vos contrats data et NTIC, votre équipe utilise-t-elle ChatGPT ou Copilot, ou les noms de partenaires et les montants vous font-ils éviter ces outils ? Y a-t-il une règle interne au groupe ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats data et NTIC citent partenaires et montants. Pseudonymisés sur votre poste avant ChatGPT ou Copilot, puis les vrais noms réinsérés dans la réponse : est-ce ainsi que votre équipe pourrait utiliser l'IA ?",
+  "objetEmail": "vos contrats data et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#151",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : votre équipe utilise-t-elle l'IA sur ses litiges de paiement ?",
+  "vqCorps": "Vraie question : sur un litige de paiement ou un contrat restaurateur, avec noms, cartes et montants, votre équipe utilise-t-elle Claude ou ChatGPT pour gagner du temps ? Ou ces données vous font-elles éviter ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos litiges de paiement et contrats restaurateurs contiennent noms, cartes et montants. Pseudonymisés sur votre poste avant Claude ou ChatGPT, puis les vrais noms réinsérés dans la réponse : votre équipe utilise-t-elle déjà l'IA sur ces dossiers ?",
+  "objetEmail": "vos litiges de paiement et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#152",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats défense, votre équipe les relit-elle avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez faire relire un contrat défense ou une annexe technique par une IA, c'est exclu d'emblée chez vous ? Ou vous cherchez un moyen de pseudonymiser localement noms et montants avant ? J'essaie de comprendre comment les directions juridiques du spatial gèrent ça en vrai.",
+  "accrocheEmail": "Un contrat défense ou une annexe technique ne peut pas partir en clair vers ChatGPT. Pseudonymisé sur votre poste, hors ligne, avant l'IA, puis les vrais noms réinsérés dans la réponse : est-ce un besoin pour votre équipe ?",
+  "objetEmail": "vos contrats défense et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#153",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats R&D avec les laboratoires, les relisez-vous avec un LLM ?",
+  "vqCorps": "Vraie question : vos contrats R&D avec des laboratoires contiennent cibles, molécules et milestones confidentiels. Quand vous voulez les relire avec un LLM, vous pseudonymisez avant ? Ou c'est exclu chez vous ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats R&D avec des laboratoires citent cibles, molécules et milestones. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce envisageable pour vous ?",
+  "objetEmail": "vos contrats R&D et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#154",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de cession de brevets, les relisez-vous avec un LLM ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un contrat de cession de brevets ou un dossier M&A avec un LLM, le risque de divulgation est-il un frein concret ? Ou votre équipe évite-t-elle ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Une cession de brevets ou un dossier M&A ne peut pas partir en clair dans un LLM. Pseudonymisé sur votre poste avant l'IA, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "vos contrats IP et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#155",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : votre équipe juridique utilise-t-elle l'IA sur ses litiges clients ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser un litige client ou un contrat avec ChatGPT, les adresses de clients finaux et les données de techniciens sont-elles un frein concret ? Ou votre équipe évite-t-elle ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos litiges clients et contrats contiennent adresses de clients finaux et données de techniciens. Pseudonymisées sur votre poste avant ChatGPT, puis réinsérées dans la réponse : est-ce ainsi que vous utiliseriez l'IA ?",
+  "objetEmail": "vos litiges clients et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#156",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats IT clients et fournisseurs passent-ils déjà par une IA ?",
+  "vqCorps": "Vraie question : vos contrats IT clients et fournisseurs, les passer dans ChatGPT ou Claude avec les noms et les prix dedans, c'est envisageable chez vous ? Ou vous pseudonymisez à la main, voire évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats IT clients et fournisseurs citent noms et prix. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce une piste pour votre équipe ?",
+  "objetEmail": "vos contrats IT et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#157",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats clients HPC, votre équipe les relit-elle avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez revoir des contrats clients HPC ou des conventions intra-groupe avec un outil IA, les noms de clients industriels sont-ils un frein concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats clients HPC et conventions intra-groupe citent des clients industriels. Pseudonymisés sur votre poste avant l'outil IA, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats HPC et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#158",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats supply/demand et DPA passent-ils par une IA ?",
+  "vqCorps": "Vraie question : vos contrats supply/demand et DPA, avec noms d'annonceurs et identifiants, vous les passez dans Claude ou Copilot ? Ou c'est exclu dans votre équipe ? J'essaie de comprendre comment les directions juridiques de l'adtech gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats supply/demand et DPA citent annonceurs, montants et identifiants. Pseudonymisés sur votre poste avant Claude ou Copilot, puis les vrais noms réinsérés dans la réponse : utilisez-vous déjà l'IA sur ces contrats ?",
+  "objetEmail": "vos contrats supply/demand et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#159",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de distribution passent-ils déjà par ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : quand un dossier d'assuré ou un contrat de distribution passe par ChatGPT ou Claude dans votre équipe, pseudonymisez-vous avant ? Ou vous évitez ces outils ? J'essaie de comprendre comment les équipes juridique et compliance gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers d'assurés et contrats de distribution citent noms et montants. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce un besoin pour votre équipe ?",
+  "objetEmail": "vos contrats de distribution et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#160",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats avec banques et acquéreurs, les relisez-vous avec un LLM ?",
+  "vqCorps": "Vraie question : vos contrats avec banques et acquéreurs touchent données de transactions et PI. Quand votre équipe veut utiliser ChatGPT ou Claude dessus, vous pseudonymisez avant ? Ou c'est exclu ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats avec banques et acquéreurs citent partenaires et conditions. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "vos contrats bancaires et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#161",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de flexibilité, votre équipe les relit-elle avec une IA ?",
+  "vqCorps": "Vraie question : vos contrats de flexibilité contiennent courbes de charge, noms de sites et prix. Les passer dans ChatGPT ou Claude, c'est envisageable chez vous ? Ou vous pseudonymisez avant, voire évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats de flexibilité contiennent courbes de charge, noms de sites et prix. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce une piste pour votre équipe ?",
+  "objetEmail": "vos contrats de flexibilité et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#162",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos rapports d'incident clients, les relisez-vous avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un contrat ou un rapport d'incident client avec un LLM, les noms d'organisations attaquées sont-ils un frein concret ? Ou votre équipe évite-t-elle ces outils sur ces dossiers ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos rapports d'incident et contrats clients citent des organisations attaquées. Pseudonymisés sur votre poste avant le LLM, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos rapports d'incident et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#163",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats clients aéroports, les relisez-vous avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : vos contrats clients aéroports et industriels, les passer dans ChatGPT ou Claude avec noms et prix dedans, c'est envisageable chez vous ? Ou vous pseudonymisez avant, voire évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats clients aéroports et industriels citent noms et prix. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce une piste pour votre équipe ?",
+  "objetEmail": "vos contrats clients et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#164",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats BaaS et DPA, votre équipe les passe-t-elle par une IA ?",
+  "vqCorps": "Vraie question : vos contrats BaaS et DPA, les passer dans Claude ou ChatGPT, c'est envisageable chez vous, ou les noms de clients et données de paiement l'interdisent ? Vous pseudonymisez à la main, ou vous évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats BaaS et DPA citent clients et données de paiement. Pseudonymisés sur votre poste avant Claude ou ChatGPT, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos DPA et Claude"
+ },
+ {
+  "key": "2_dj_reseau_flit#165",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos DPA clients, les relisez-vous avec Claude ou ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous relisez un DPA ou un contrat SaaS touchant aux données marketing des clients finaux, Claude ou ChatGPT sont-ils utilisés ? Ou ces données l'excluent-elles ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
+  "accrocheEmail": "Vos DPA et contrats SaaS contiennent noms de clients et données personnelles. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce un besoin ?",
+  "objetEmail": "vos DPA clients et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#166",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos alertes LCB-FT, les analysez-vous déjà avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser une alerte LCB-FT ou un dossier KYC avec ChatGPT, les identités et flux transfrontaliers sont-ils un problème concret ? Ou votre équipe évite-t-elle ces outils sur ces dossiers ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Une alerte LCB-FT ou un dossier KYC contient identités et flux transfrontaliers. Pseudonymisés sur votre poste avant ChatGPT, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "vos alertes LCB-FT et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#167",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers M&A, les passez-vous déjà par un LLM ?",
+  "vqCorps": "Vraie question : quand un dossier M&A du groupe ou un contrat client passe par un LLM, pseudonymisez-vous avant ? Ou c'est exclu dans votre équipe ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers M&A et contrats commerciaux citent cibles, clients et montants. Pseudonymisés sur votre poste avant le LLM, puis les vrais noms réinsérés dans la réponse : est-ce envisageable pour vous ?",
+  "objetEmail": "vos dossiers M&A et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#168",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats hospitaliers, les relisez-vous avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : quand un contrat hospitalier ou un dossier cite des données de santé, utilisez-vous ChatGPT ou Claude ? Ou vous pseudonymisez avant, voire évitez ces outils ? J'essaie de comprendre comment les juristes en santé gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats hospitaliers citent établissements et parfois données de santé. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats hospitaliers et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#169",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos marchés publics, les relisez-vous déjà avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un marché public ou un contrat NTIC avec ChatGPT, le nom du réseau client et les clauses de données, c'est un frein concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Un marché public ou un contrat NTIC cite le réseau client et ses clauses de données. Pseudonymisé sur votre poste avant ChatGPT, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos marchés publics et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#170",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers de droit social, les relisez-vous avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un dossier disciplinaire ou une rupture conventionnelle avec ChatGPT, les noms et rémunérations, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes en droit social gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier disciplinaire ou une rupture conventionnelle contient noms et rémunérations. Pseudonymisés sur votre poste avant ChatGPT, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos dossiers de droit social et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#171",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de staking, les relisez-vous avec Claude ou ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un contrat de staking ou un dossier KYC institutionnel avec Claude ou ChatGPT, les noms de clients et volumes, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats de staking et dossiers KYC institutionnels citent clients et volumes. Pseudonymisés sur votre poste avant Claude, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats de staking et Claude"
+ },
+ {
+  "key": "2_dj_reseau_flit#172",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos DPA et demandes RGPD, les traitez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : vos DPA et demandes clients touchent paie, salaires et entretiens de salariés. Quand vous les traitez, utilisez-vous ChatGPT ou Claude ? Ou vous pseudonymisez avant, voire évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos DPA et demandes clients touchent des données RH très sensibles. Salariés et salaires pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce utile pour vous ?",
+  "objetEmail": "vos DPA RH et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#173",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de droits sportifs, les relisez-vous avec un outil IA ?",
+  "vqCorps": "Vraie question : un contrat de droits sportifs ou de distribution chez DAZN mentionne ligues, distributeurs et montants. Le faire relire par ChatGPT ou Claude, c'est exclu ? Ou vous pseudonymisez avant ? J'essaie de comprendre comment les juristes média gèrent ça en vrai.",
+  "accrocheEmail": "Un contrat de droits sportifs mentionne ligues, distributeurs et montants. Remplacés sur votre poste par « Ligue A / X M€ » avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un besoin pour vous ?",
+  "objetEmail": "vos contrats de droits sportifs et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#174",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos accords de R&D, les travaillez-vous déjà avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous travaillez un accord de R&D ou une licence de brevet, utilisez-vous ChatGPT ou Claude ? Ou les partenaires et montants l'excluent-ils ? J'essaie de comprendre comment les juristes de deeptech gèrent ça en vrai.",
+  "accrocheEmail": "Un accord de R&D ou une licence de brevet ne peut pas partir tel quel dans ChatGPT. Partenaires et montants pseudonymisés sur votre poste avant l'envoi, puis réinsérés dans la réponse : est-ce un besoin ?",
+  "objetEmail": "vos accords de R&D et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#175",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos due diligences, les menez-vous déjà avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : sur une due diligence avec code, contrats clients et PI de la cible, utilisez-vous ChatGPT ou Claude ? Ou vous pseudonymisez avant, voire évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos due diligences citent cibles, clients et montants. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : est-ce une piste pour votre équipe ?",
+  "objetEmail": "vos due diligences et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#176",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats assureurs, les relisez-vous déjà avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un contrat assureur ou un DPA avec ChatGPT ou Claude, les noms de clients et données de santé d'assurés, c'est un frein concret ? Ou vous évitez ces outils sur ces contrats ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats assureurs et DPA touchent des données de santé d'assurés. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats assureurs et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#177",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : l'assistant IA testé à Bercy, l'utilisez-vous sur vos dossiers ?",
+  "vqCorps": "Vraie question : avec l'assistant IA testé à Bercy, quand vous voulez l'utiliser sur une note ou un dossier contentieux, les noms d'entreprises et de personnes, c'est un frein concret ? Ou ces dossiers restent hors IA ? J'essaie de comprendre comment les juristes du ministère gèrent ça en vrai.",
+  "accrocheEmail": "Bercy teste un assistant IA auprès de 2 500 agents. Un avis ou un contentieux nominatif, pseudonymisé sur votre poste avant l'envoi, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "l'assistant IA de Bercy et vos dossiers"
+ },
+ {
+  "key": "2_dj_reseau_flit#178",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos DPA clients, les relisez-vous déjà avec Claude ?",
+  "vqCorps": "Vraie question : quand vous remplissez un questionnaire sécurité ou relisez un DPA client, Claude vous aide-t-il ? Le nom de l'annonceur est-il un frein, ou vous l'enlevez à la main ? J'essaie de comprendre comment les juristes RGPD gèrent ça en vrai.",
+  "accrocheEmail": "Vous couvrez le RGPD et l'IA chez AB Tasty. Un DPA ou un questionnaire sécurité pseudonymisé sur votre poste avant Claude, puis le nom de l'annonceur réinséré dans la réponse : est-ce un besoin ?",
+  "objetEmail": "vos DPA, questionnaires sécurité et Claude"
+ },
+ {
+  "key": "2_dj_reseau_flit#179",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de licence, les négociez-vous déjà avec une IA ?",
+  "vqCorps": "Vraie question : quand vous négociez un contrat de licence avec un diffuseur ou une plateforme, l'IA vous aide-t-elle ? Barèmes négociés et noms d'ayants droit sont-ils le frein ? J'essaie de comprendre comment les services de droits audiovisuels gèrent ça en vrai.",
+  "accrocheEmail": "Un contrat de licence avec un diffuseur contient barèmes négociés et noms d'ayants droit. Pseudonymisés sur votre poste avant ChatGPT, puis réinsérés dans la réponse : est-ce une piste pour votre service ?",
+  "objetEmail": "vos licences audiovisuelles et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#180",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats de recherche, les relisez-vous avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : vos contrats de recherche et licences de brevets sont très confidentiels. Les faire relire par ChatGPT ou Claude, c'est envisageable chez vous ? Ou vous pseudonymisez avant, voire évitez ces outils ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats de recherche et licences de brevets citent partenaires et montants. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats de recherche et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#181",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers RH, les traitez-vous déjà avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : sur un dossier disciplinaire ou une enquête interne, les noms et éléments personnels des salariés rendent-ils ChatGPT ou Claude inutilisables ? Ou vous pseudonymisez à la main avant ? J'essaie de comprendre comment les équipes compliance RH gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier disciplinaire ou une enquête interne cite noms et éléments personnels de salariés. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce utile pour vous ?",
+  "objetEmail": "vos dossiers RH et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#182",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos pactes d'associés, les relisez-vous déjà avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un pacte d'associés ou un DPA de participation avec ChatGPT ou Claude, les fondateurs, valorisations et données de santé, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes DPO de start-up studios gèrent ça en vrai.",
+  "accrocheEmail": "Un pacte d'associés cite fondateurs et valorisations. Pseudonymisés sur votre poste avant ChatGPT, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos pactes d'associés et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#183",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers KYC investisseurs, les analysez-vous avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser un dossier KYC investisseur ou une data room sous NDA avec ChatGPT ou Claude, les noms et montants, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les équipes compliance des fonds gèrent ça en vrai.",
+  "accrocheEmail": "Une data room sous NDA ou un KYC investisseur cite noms et montants. Pseudonymisés sur votre poste avant ChatGPT, puis réinsérés dans la réponse : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "vos dossiers KYC et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#184",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos demandes d'accès RGPD, les traitez-vous avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : quand vous traitez une demande d'accès ou un incident sur des données de joueurs, utilisez-vous ChatGPT ou Claude ? Ou ces données vous en empêchent-elles ? J'essaie de comprendre comment les DPO gèrent ça en vrai.",
+  "accrocheEmail": "Une demande d'accès ou un incident contient des données de joueurs, parfois mineurs. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse : est-ce envisageable ?",
+  "objetEmail": "vos demandes d'accès et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#185",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats clients sensibles, les relisez-vous avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un contrat client défense ou santé avec un outil IA, les noms et données sensibles, c'est exclu d'emblée ? Ou vous pseudonymisez avant ? J'essaie de comprendre comment les juristes IP/IT gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats clients défense ou santé ne peuvent pas aller en clair vers un LLM public. Pseudonymisés sur votre poste, hors ligne, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats sensibles et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#186",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos accords de partage de données, les relisez-vous avec une IA ?",
+  "vqCorps": "Vraie question : vos accords de partage de données avec les enseignes partenaires sont sensibles. Les relire avec Claude ou Copilot, c'est envisageable chez vous en DPO adjoint, ou exclu tant que noms d'enseignes et données clients sont visibles ? J'essaie de comprendre comment les DPO gèrent ça en vrai.",
+  "accrocheEmail": "Vos accords de partage de données citent enseignes et données clients. Pseudonymisés sur votre poste avant Claude ou Copilot, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos accords de données et Claude"
+ },
+ {
+  "key": "2_dj_reseau_flit#187",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : quels outils IA votre équipe juridique utilise-t-elle aujourd'hui ?",
+  "vqCorps": "Vraie question : en legal ops, quand vous évaluez un outil IA pour l'équipe, la question des données d'utilisateurs dans les contrats et litiges est-elle bloquante ? Ou réglée par la politique interne ? J'essaie de comprendre comment les legal ops gèrent ça en vrai.",
+  "accrocheEmail": "En legal ops, vous choisissez les outils de l'équipe juridique de BlaBlaCar. Contrats et litiges pseudonymisés sur le poste avant ChatGPT ou Claude, puis les vrais noms réinsérés : est-ce sur votre feuille de route ?",
+  "objetEmail": "legal ops BlaBlaCar et outils IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#188",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : des données de membres dans les prompts internes, un sujet DPO ?",
+  "vqCorps": "Vraie question : chez Veepee, des noms, adresses ou commandes de membres finissent-ils dans les prompts des équipes ? En DPO adjointe, vous l'encadrez par une politique d'usage, de la pseudonymisation, ou en limitant les outils ? J'essaie de comprendre comment les DPO gèrent ça en vrai.",
+  "accrocheEmail": "En DPO adjointe, vous voyez passer des dossiers contenant noms, adresses et commandes de membres. Pseudonymisés sur le poste avant le LLM, puis réinsérés dans la réponse : comment encadrez-vous ces usages ?",
+  "objetEmail": "données membres et usage interne des LLM"
+ },
+ {
+  "key": "2_dj_reseau_flit#189",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos demandes d'accès RGPD, votre équipe les traite-t-elle avec un LLM ?",
+  "vqCorps": "Vraie question : une demande d'accès RGPD d'un joueur ou une analyse d'incident contient identifiants et historique d'achats. Utiliser un LLM pour les traiter à l'échelle européenne, c'est envisagé chez vous, ou l'exposition des données l'empêche ? J'essaie de comprendre comment les équipes privacy gèrent ça en vrai.",
+  "accrocheEmail": "Une demande d'accès RGPD de joueur contient identifiants et historique d'achats. Pseudonymisés sur le poste, ou on-premise, avant le LLM, puis réinsérés dans la réponse : comment traitez-vous ce volume aujourd'hui ?",
+  "objetEmail": "demandes RGPD joueurs et LLM"
+ },
+ {
+  "key": "2_dj_reseau_flit#190",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos licences de brevets, les relisez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : vos contrats clients et licences de brevets hydrogène, les relire avec un LLM, c'est envisageable chez vous, ou la technologie et les partenaires l'interdisent ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats clients et licences de brevets hydrogène citent partenaires et technologie. Pseudonymisés sur votre poste, hors ligne, avant le LLM, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos licences de brevets et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#191",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos alertes LCB-FT, les analysez-vous déjà avec une IA ?",
+  "vqCorps": "Vraie question : une alerte LCB-FT ou un dossier KYC chez Fintecture contient IBAN et noms de payeurs, sous secret professionnel. Quand vous voulez utiliser ChatGPT ou Claude dessus, vous pseudonymisez avant ? Ou c'est exclu ? J'essaie de comprendre comment les équipes risques et conformité gèrent ça en vrai.",
+  "accrocheEmail": "Une alerte LCB-FT ou un dossier KYC contient IBAN et noms de payeurs. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un besoin pour votre équipe ?",
+  "objetEmail": "vos alertes LCB-FT et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#192",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos analyses LCB-FT, votre équipe utilise-t-elle déjà l'IA dessus ?",
+  "vqCorps": "Vraie question : quand vous préparez une analyse LCB-FT, un dossier KYC ou une déclaration de soupçon, les noms et montants rendent-ils ChatGPT ou Claude inutilisables ? Ou vous avez trouvé un moyen d'pseudonymiser avant ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Une analyse LCB-FT ou une déclaration de soupçon cite clients et montants. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : cela changerait-il votre usage de l'IA ?",
+  "objetEmail": "vos analyses LCB-FT et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#193",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos DPA éditeurs et annonceurs, les relisez-vous avec une IA ?",
+  "vqCorps": "Vraie question : chez Equativ, DPA avec éditeurs et annonceurs, consentements TCF et identifiants publicitaires représentent des volumes massifs de données personnelles. Quand vous voulez utiliser ChatGPT ou Claude sur ces dossiers, vous pseudonymisez avant ? Ou vous évitez ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
+  "accrocheEmail": "Vos DPA et dossiers TCF citent éditeurs, annonceurs et identifiants publicitaires. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un besoin pour vous ?",
+  "objetEmail": "vos DPA et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#194",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos analyses de données consommateurs passent-elles par une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser avec un outil IA une base CRM ou les données d'un service digital (diagnostic de peau, e-commerce), les données consommateurs, c'est un frein concret ? Ou vous restez sur des outils internes ? J'essaie de comprendre comment les DPO de grands groupes gèrent ça en vrai.",
+  "accrocheEmail": "Vos analyses CRM et dossiers de services digitaux contiennent des données consommateurs. Pseudonymisées sur votre poste avant l'outil IA, puis réinsérées dans la réponse : est-ce un sujet pour votre équipe ?",
+  "objetEmail": "données consommateurs et usage de l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#195",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos revues privacy, les préparez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : en revue privacy d'une nouvelle fonction, spécifications et captures contiennent des données de santé de membres ; un LLM vous aide-t-il quand même ? Ou ces documents restent hors IA ? J'essaie de comprendre comment les juristes produit gèrent ça en vrai.",
+  "accrocheEmail": "En revue privacy, spécifications et captures contiennent des données de santé de membres. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse : est-ce utile pour vous ?",
+  "objetEmail": "vos revues privacy et LLM"
+ },
+ {
+  "key": "2_dj_reseau_flit#196",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos alertes LCB-FT, les analysez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : une alerte LCB-FT ou fraude cite porteurs et IBAN. Quand vous voulez l'analyser avec ChatGPT ou Claude, vous pseudonymisez avant ? Ou ces outils sont exclus ? J'essaie de comprendre comment les équipes risques et conformité gèrent ça en vrai.",
+  "accrocheEmail": "Une alerte LCB-FT ou fraude cite porteurs et IBAN. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce envisageable pour votre équipe ?",
+  "objetEmail": "vos alertes LCB-FT et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#197",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers de droit social, les traitez-vous avec une IA ?",
+  "vqCorps": "Vraie question : en tant que DPO, comment traitez-vous vos propres dossiers de droit social ou vos DPA ? ChatGPT ou Claude avec des noms de salariés, c'est exclu, ou vous pseudonymisez avant ? J'essaie de comprendre comment les DPO gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers de droit social et DPA citent salariés et clients. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : utilisez-vous déjà un LLM sur ces dossiers ?",
+  "objetEmail": "vos dossiers de droit social et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#198",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos propres DPA, les relisez-vous déjà avec Claude ?",
+  "vqCorps": "Vraie question : pour vos propres analyses (DPA clients, demandes d'accès), quand vous voulez utiliser ChatGPT ou Claude, les noms et salaires de collaborateurs, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les DPO d'éditeurs RH gèrent ça en vrai.",
+  "accrocheEmail": "Vos DPA clients et demandes d'accès citent noms et salaires de collaborateurs. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos DPA et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#199",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats internationaux, les passez-vous déjà par un LLM ?",
+  "vqCorps": "Vraie question : vos contrats et dossiers compliance internationaux, vous les passez dans un LLM ? Ou c'est exclu dans votre équipe tant que tout n'est pas pseudonymisé ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats et dossiers compliance internationaux citent clients et partenaires. Pseudonymisés sur votre poste, hors ligne, avant le LLM, puis réinsérés dans la réponse : comment encadrez-vous ces usages ?",
+  "objetEmail": "vos dossiers compliance et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#200",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers RGPD et Sapin 2, les traitez-vous avec une IA ?",
+  "vqCorps": "Vraie question : pour vos dossiers RGPD ou Sapin 2, votre équipe utilise-t-elle Claude ou ChatGPT ? Ou les noms de clients et les éléments d'enquête l'excluent-ils ? J'essaie de comprendre comment les compliance officers gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers RGPD et Sapin 2 citent clients, salariés et montants. Pseudonymisés sur votre poste avant Claude ou ChatGPT, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos dossiers Sapin 2 et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#201",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos litiges hôte/voyageur, les analysez-vous avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser un ticket support ou un litige hôte/voyageur avec ChatGPT, les noms, adresses et données de profils, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les DPO de plateformes gèrent ça en vrai.",
+  "accrocheEmail": "Un litige hôte/voyageur mêle noms, adresses et données de profils. Pseudonymisés sur votre poste avant ChatGPT, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos litiges hôte/voyageur et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#202",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos due diligences anticorruption, les préparez-vous avec une IA ?",
+  "vqCorps": "Vraie question : vos due diligences anticorruption et devoir de vigilance citent fournisseurs et intermédiaires. Les préparer avec ChatGPT ou Claude, c'est possible chez Verkor, ou ces noms vous font éviter ces outils ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Vos due diligences anticorruption et devoir de vigilance citent fournisseurs et intermédiaires. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un sujet ?",
+  "objetEmail": "vos due diligences et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#203",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos analyses privacy, les préparez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : vos analyses privacy sur des données de participants, les préparer avec ChatGPT ou Claude, c'est envisageable chez vous, ou vous évitez ces outils tant que des noms y figurent ? J'essaie de comprendre comment les juristes data protection gèrent ça en vrai.",
+  "accrocheEmail": "Vos analyses privacy portent sur des données de participants. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis les vrais noms réinsérés dans la réponse : utilisez-vous un LLM pour ces analyses ?",
+  "objetEmail": "vos analyses privacy et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#204",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers fintech, les passez-vous déjà par ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez passer un dossier fintech adossé au Crédit Agricole dans ChatGPT ou un autre LLM, le secret bancaire et les données clients, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les DPO de fintech bancaires gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier fintech adossé au Crédit Agricole relève du secret bancaire. Pseudonymisé sur votre poste avant ChatGPT, puis les vrais noms réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos dossiers fintech et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#205",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos contrats et litiges vendeurs, les passez-vous par ChatGPT ?",
+  "vqCorps": "Vraie question : côté juridique, vos contrats et litiges vendeurs, vous les passez dans ChatGPT ? Ou en DPO, vous l'évitez tant que les membres sont identifiables ? J'essaie de comprendre comment les directions juridiques gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats et litiges vendeurs citent des membres identifiables. Pseudonymisés sur votre poste, ChatGPT ne voit que « Vendeur A », puis les vrais noms sont réinsérés dans la réponse. Utilisez-vous déjà ChatGPT côté juridique ?",
+  "objetEmail": "vos litiges vendeurs et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#206",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos analyses d'impact, les préparez-vous avec un assistant IA ?",
+  "vqCorps": "Vraie question : quand vous préparez une analyse d'impact ou une réponse à un régulateur sur un incident, un assistant IA vous aide-t-il ? Ou les données personnelles en jeu l'excluent-elles ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
+  "accrocheEmail": "Une analyse d'impact ou une réponse à la CNIL sur un incident contient noms et identifiants. Pseudonymisés sur votre poste avant l'assistant IA, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos analyses d'impact et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#207",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos enquêtes de conformité, les préparez-vous avec une IA ?",
+  "vqCorps": "Vraie question : sur une enquête de conformité qui cite des salariés ou des consommateurs, les données personnelles vous empêchent-elles d'utiliser ChatGPT ou Claude ? Ou vous pseudonymisez à la main avant ? J'essaie de comprendre comment les compliance officers gèrent ça en vrai.",
+  "accrocheEmail": "Une enquête de conformité cite salariés et consommateurs. Pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce un besoin concret pour vous ?",
+  "objetEmail": "vos enquêtes de conformité et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#208",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos DPIA, les préparez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : côté privacy, vos DPIA et contrats fournisseurs, vous les préparez avec un LLM ? Ou les noms et adresses de couples vous font-ils éviter ces outils ? J'essaie de comprendre comment les équipes privacy gèrent ça en vrai.",
+  "accrocheEmail": "Vos DPIA et contrats fournisseurs citent noms et adresses de couples. Pseudonymisés sur votre poste avant le LLM, puis réinsérés dans la réponse : est-ce déjà votre pratique ?",
+  "objetEmail": "vos DPIA et l'IA en interne"
+ },
+ {
+  "key": "2_dj_reseau_flit#209",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers de fraude, votre équipe les analyse-t-elle avec un LLM ?",
+  "vqCorps": "Vraie question : analyser des litiges de remboursement ou des dossiers de fraude avec un LLM serait utile. Mais c'est envisageable chez vous, ou les données de membres l'interdisent ? Vous pseudonymisez avant ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers de fraude et litiges de remboursement citent des membres. Pseudonymisés sur votre poste avant le LLM, puis réinsérés dans la réponse : est-ce envisagé dans votre équipe ?",
+  "objetEmail": "vos dossiers de fraude et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#210",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers de paie, les analysez-vous déjà avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser un dossier de paie ou une question de conformité avec ChatGPT, les salaires, NIR et arrêts maladie, c'est un frein concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les équipes payroll compliance gèrent ça en vrai.",
+  "accrocheEmail": "Un dossier de paie contient salaires, NIR et arrêts maladie. Pseudonymisés sur votre poste avant ChatGPT, puis réinsérés dans la réponse : est-ce un sujet pour votre équipe France ?",
+  "objetEmail": "vos dossiers de paie et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#211",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos analyses LCB-FT, les rédigez-vous avec ChatGPT ?",
+  "vqCorps": "Vraie question : sur une analyse LCB-FT ou un dossier KYC, ChatGPT est-il exclu chez Blank ? Ou cherchez-vous un moyen de rédiger la synthèse sans exposer identité et soupçon ? J'essaie de comprendre comment les compliance officers de néobanques gèrent ça en vrai.",
+  "accrocheEmail": "Une analyse LCB-FT contient identité, flux et soupçon : impossible à coller telle quelle dans ChatGPT. Pseudonymisée sur votre poste avant la synthèse, puis les vrais noms réinsérés : est-ce utile ?",
+  "objetEmail": "vos analyses LCB-FT et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#212",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : un dossier KYC de joueur dans un LLM, c'est un transfert pour vous ?",
+  "vqCorps": "Vraie question : traiter une demande RGPD ou un dossier KYC de joueur avec un LLM, vous le considérez comme un transfert ? Chez Sorare, avec des joueurs dans plusieurs pays, vous autorisez ces outils seulement sur des données pseudonymisées, ou pas du tout ? J'essaie de comprendre comment les DPO gèrent ça en vrai.",
+  "accrocheEmail": "Traiter une demande RGPD ou un dossier KYC de joueur avec un LLM, c'est déjà un transfert. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse, les données ne sortent pas en clair. Comment l'encadrez-vous ?",
+  "objetEmail": "KYC joueurs et usage interne des LLM"
+ },
+ {
+  "key": "2_dj_reseau_flit#213",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers livreurs, les analysez-vous avec ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser un dossier mêlant livreurs, clients et restaurants avec ChatGPT ou Claude, vous pseudonymisez avant ? Ou ces outils sont exclus dans votre équipe ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers mêlent données de livreurs, clients et restaurants. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos dossiers livreurs et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#214",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers concurrence, les passez-vous par ChatGPT ou Claude ?",
+  "vqCorps": "Vraie question : chez Exotec, contrats clients, appels d'offres et dossiers concurrence relèvent du secret des affaires. Quand vous voulez utiliser ChatGPT ou Claude dessus, vous pseudonymisez avant ? Ou vous évitez ces outils ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats, appels d'offres et dossiers concurrence relèvent du secret des affaires. Clients et prix pseudonymisés sur votre poste avant ChatGPT ou Claude, puis réinsérés dans la réponse : est-ce envisageable ?",
+  "objetEmail": "vos dossiers concurrence et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#215",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : des données de membres dans les prompts internes, vous l'encadrez ?",
+  "vqCorps": "Vraie question : comment encadrez-vous les usages internes des LLM chez Vestiaire Collective ? Des noms, adresses ou commandes de membres finissent-ils dans des prompts, ou vous l'interdisez ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "En compliance, vous encadrez les usages internes des LLM. Noms, adresses et commandes de membres pseudonymisés sur le poste avant l'envoi, puis réinsérés dans la réponse : est-ce une piste pour votre politique d'usage ?",
+  "objetEmail": "données membres et usage interne des LLM"
+ },
+ {
+  "key": "2_dj_reseau_flit#216",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos demandes d'accès RGPD, les traitez-vous avec ChatGPT ?",
+  "vqCorps": "Vraie question : quand vous voulez traiter une demande d'accès RGPD ou une analyse d'incident avec ChatGPT ou Claude, les adresses et identités de clients, c'est un frein concret ? Ou vous évitez ces outils sur ces dossiers ? J'essaie de comprendre comment les juristes data protection gèrent ça en vrai.",
+  "accrocheEmail": "Une demande d'accès RGPD contient adresses et identités de clients. Pseudonymisées sur votre poste avant ChatGPT, puis réinsérées dans la réponse : est-ce un besoin pour vous ?",
+  "objetEmail": "vos demandes RGPD et ChatGPT"
+ },
+ {
+  "key": "2_dj_reseau_flit#217",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos dossiers avec données patients passent-ils par un LLM ?",
+  "vqCorps": "Vraie question : quand vous voulez utiliser ChatGPT ou Claude sur un dossier juridique contenant photos dentaires ou données de santé, ou sur un brevet, vous pseudonymisez avant ? Ou vous évitez simplement ces outils ? J'essaie de comprendre comment les DPO en santé gèrent ça en vrai.",
+  "accrocheEmail": "Vos dossiers juridiques contiennent photos dentaires et données de santé de patients. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse : est-ce envisageable ?",
+  "objetEmail": "vos dossiers patients et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#218",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos analyses RGPD, les préparez-vous déjà avec un LLM ?",
+  "vqCorps": "Vraie question : vos analyses RGPD portent sur des profils de candidats. Vous les préparez avec un LLM ? Ou vous l'évitez tant que des données candidats y figurent ? J'essaie de comprendre comment les juristes privacy gèrent ça en vrai.",
+  "accrocheEmail": "Vos analyses RGPD portent sur des données de candidats. Noms et profils pseudonymisés sur votre poste avant le LLM, puis réinsérés dans la réponse : est-ce déjà votre pratique ?",
+  "objetEmail": "vos analyses RGPD et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#219",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : ce qui entre dans NesGPT, comment le cadrez-vous ?",
+  "vqCorps": "Vraie question : avec NesGPT utilisé jusque dans les équipes juridiques, quand quelqu'un veut y passer un dossier consommateur, RH ou fournisseur, les données personnelles, c'est un frein concret ? Comment cadrez-vous ce qui y entre ? J'essaie de comprendre comment les juristes data gèrent ça en vrai.",
+  "accrocheEmail": "NesGPT est utilisé jusque dans les équipes juridiques de Nestlé. Données consommateurs, RH ou fournisseurs pseudonymisées sur le poste avant l'envoi, puis réinsérées dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "NesGPT et données personnelles"
+ },
+ {
+  "key": "2_dj_reseau_flit#220",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : quelle règle IA donnez-vous aux équipes pour un dossier emprunteur ?",
+  "vqCorps": "Vraie question : avec la data privacy et l'IA dans votre périmètre chez AVIV, quelle règle donnez-vous aux équipes pour un dossier d'emprunteur Meilleurs Taux ? Pseudonymisation avant, interdiction, ou outil interne ? J'essaie de comprendre comment les privacy counsels gèrent ça en vrai.",
+  "accrocheEmail": "Vous couvrez données personnelles et IA chez AVIV. Revenus, noms et adresses d'un dossier emprunteur pseudonymisés sur le poste avant le LLM, puis réinsérés dans la réponse : est-ce une piste ?",
+  "objetEmail": "dossiers emprunteurs et usage des LLM"
+ },
+ {
+  "key": "2_dj_reseau_flit#221",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos demandes d'accès patients, les traitez-vous avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser une demande d'accès ou un incident avec ChatGPT, les données de santé et le secret médical, c'est un frein concret ? Ou vous évitez tout simplement ces outils ? J'essaie de comprendre comment les DPO en e-santé gèrent ça en vrai.",
+  "accrocheEmail": "Chaque demande d'accès ou incident relève du secret médical. Données patients pseudonymisées sur votre poste avant l'outil IA, puis réinsérées dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "secret médical et usage de l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#222",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : un contrat défense dans un outil IA, c'est exclu chez vous ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un contrat défense ou un dossier export contrôlé avec un outil IA, c'est tout simplement exclu ? Ou vous pseudonymisez localement avant ? J'essaie de comprendre comment les compliance managers défense gèrent ça en vrai.",
+  "accrocheEmail": "Vos contrats défense et dossiers export contrôlé ne peuvent pas partir en clair. Noms et montants pseudonymisés sur votre poste, hors ligne, avant l'outil IA, puis réinsérés : est-ce un sujet pour vous ?",
+  "objetEmail": "vos contrats défense et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#223",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos enquêtes de concurrence, les analysez-vous avec une IA ?",
+  "vqCorps": "Vraie question : quand vous voulez analyser une enquête de concurrence ou une alerte éthique avec un outil IA, les échanges commerciaux et noms de salariés, c'est un frein concret ? Ou vous évitez ces outils ? J'essaie de comprendre comment les équipes compliance gèrent ça en vrai.",
+  "accrocheEmail": "Une enquête de concurrence ou une alerte éthique cite échanges commerciaux et salariés. Pseudonymisés sur votre poste avant l'outil IA, puis réinsérés dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos enquêtes de concurrence et l'IA"
+ },
+ {
+  "key": "2_dj_reseau_flit#224",
+  "noteCorps": "Albéric Sakon, notre directeur des affaires juridiques, est au FLIT comme vous. Curieuse : vos DPIA et contrats Life Sciences passent-ils par un LLM ?",
+  "vqCorps": "Vraie question : quand vous voulez relire un DPIA ou un contrat Life Sciences avec ChatGPT ou Claude, les données de patients en oncologie, c'est un frein concret ? Ou vous évitez ces outils sur ces documents ? J'essaie de comprendre comment les privacy counsels en santé gèrent ça en vrai.",
+  "accrocheEmail": "Vos DPIA et contrats Life Sciences touchent des données de patients en oncologie. Pseudonymisées sur votre poste avant ChatGPT ou Claude, puis réinsérées dans la réponse : est-ce un sujet pour vous ?",
+  "objetEmail": "vos DPIA et l'IA en interne"
+ }
+]

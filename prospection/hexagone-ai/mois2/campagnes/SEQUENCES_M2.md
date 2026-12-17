@@ -99,7 +99,7 @@ Objet : `FLIT : vos contrats dans Copilot ou Claude, sans les données de vos cl
 >
 > {{accroche}}
 >
-> Albéric Sakon, notre head of legal, fait partie du FLIT network comme vous. Hexagone AI s'installe en complément de l'IA que vous utilisez déjà (Copilot, ChatGPT Enterprise, Claude) : chaque document est pseudonymisé localement avant l'envoi, puis les vrais noms sont réinsérés dans la réponse.
+> Albéric Sakon, notre directeur des affaires juridiques, fait partie du FLIT network comme vous. Hexagone AI s'installe en complément de l'IA que vous utilisez déjà (Copilot, ChatGPT Enterprise, Claude) : chaque document est pseudonymisé localement avant l'envoi, puis les vrais noms sont réinsérés dans la réponse.
 >
 > Seriez-vous d'accord pour un échange de 20 minutes, entre membres du FLIT ?
 >
@@ -144,7 +144,7 @@ Même séquence que la campagne 2, sans aucune mention du FLIT ni d'Albéric. Ob
 > Merci pour la connexion, {{firstName}}. {{accroche}} Est-ce un sujet chez {{companyName}} ?
 
 **J3 · E-mail 1**
-Objet : `{{companyName}} : en complément de Copilot, une anonymisation on-premise`
+Objet : `{{companyName}} : en complément de Copilot, une pseudonymisation on-premise`
 
 > {{ligne_attention}}
 >
@@ -152,7 +152,7 @@ Objet : `{{companyName}} : en complément de Copilot, une anonymisation on-premi
 >
 > {{accroche}}
 >
-> Hexagone AI ne remplace ni Copilot ni votre IA interne. C'est une brique d'anonymisation installée sur vos serveurs, hors ligne : les documents sont pseudonymisés avant tout appel à un LLM, puis les vraies données sont réinsérées dans la réponse.
+> Hexagone AI ne remplace ni Copilot ni votre IA interne. C'est une brique de pseudonymisation installée sur vos serveurs, hors ligne : les documents sont pseudonymisés avant tout appel à un LLM, puis les vraies données sont réinsérées dans la réponse.
 >
 > 20 minutes avec votre équipe IA ou sécurité, pour voir si cela ouvre des cas d'usage aujourd'hui bloqués ?
 >
