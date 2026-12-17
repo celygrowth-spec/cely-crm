@@ -1,0 +1,17 @@
+{
+ "domaines": [
+  "amplitude-auto.com"
+ ],
+ "format_observe": "",
+ "exemple": "",
+ "source_url": "",
+ "indice_non_prouve": "Zeliq affiche des e-mails nominatifs obfusqués du type x.xxxxx@amplitude-auto.com (ex. président 'g vencb.rvugzcs@'), suggérant prenom.nom@ ; non vérifiable, non utilisé.",
+ "indice_source": "https://www.zeliq.com/company/france/retail/retail-motor-vehicles/groupe-amplitude",
+ "generiques_publies": "Un e-mail par concession, motif marque-ville@amplitude-auto.com (ex. ford-troyes@amplitude-auto.com), + premiumautomobiles-troyes@, premiumautomobiles-auxerre@, troyes@",
+ "generiques_source": "https://www.amplitude-auto.com/concessions",
+ "dns_mx": "amplitude-auto.mailinblack.com (prio 5)",
+ "dns_spf": "oui",
+ "dns_dmarc": "oui",
+ "dns_verdict": "OK",
+ "dns_detail": "MX = MailInBlack (filtre anti-spam à challenge/captcha possible pour expéditeurs inconnus) ; SPF = outlook + mailinblack, -all ; DMARC p=none"
+}

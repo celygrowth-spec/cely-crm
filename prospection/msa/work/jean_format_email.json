@@ -1,0 +1,50 @@
+{
+ "domaines": [
+  "jeanlain.com"
+ ],
+ "format_observe": "{initiale prénom}{nom}@jeanlain.com (minuscules, sans séparateur)",
+ "exemple": "gdufosse@jeanlain.com = Grégoire Dufossé (Expert Audi, page Expo Audi Albertville)",
+ "source_url": "https://mobilite.jeanlain.com/audi/actualites/post/expo-audi-albertville/",
+ "autres_adresses_meme_motif_observees": [
+  {
+   "email": "jvarennes@jeanlain.com",
+   "source": "https://mobilite.jeanlain.com/actualites/2016/skoda-vous-regale-ce-week-end-a-la-feclaz/"
+  },
+  {
+   "email": "lbaray@jeanlain.com",
+   "source": "https://mobilite.jeanlain.com/ligier-microcar/actualites/post/bonus-ecologique-quels-changements-en-2024/"
+  },
+  {
+   "email": "cvincent@jeanlain.com",
+   "source": "https://mobilite.jeanlain.com/actualites/2026/nouveautes-automobiles-2026/ (meta author)"
+  },
+  {
+   "email": "alegrand@jeanlain.com",
+   "source": "https://www.xpeng.com/fr/find-us/annemasse/RSFR0022"
+  },
+  {
+   "email": "cstamper@jeanlain.com",
+   "source": "https://www.xpeng.com/fr/find-us/annecy/RSFR0026"
+  }
+ ],
+ "generiques_publies": {
+  "relationclient@jeanlain.com": "https://mobilite.jeanlain.com/actualites/2020/vente-et-services-a-distance/",
+  "info@jeanlain.com": "https://mobilite.jeanlain.com/actualites/2020/annonces-gouvernementales/",
+  "dpo@jeanlain.com": "pages concessions (mention RGPD)"
+ },
+ "note": "Un seul nom complet relié à son adresse (Dufossé) ; les autres adresses sont cohérentes (initiale+nom) mais sans nom associé. Cas non prouvés : prénoms composés (Jean-Noël -> j ou jn ?) et noms à particule (Le Joncour -> lejoncour ?). Tiers (LeadIQ) donne aussi FLast majoritaire.",
+ "dns": {
+  "jeanlain.com": {
+   "mx": "10 jeanlain-com.mail.protection.outlook.com",
+   "spf": "oui (include spf.protection.outlook.com, sendgrid, mailjet, sendinblue…)",
+   "dmarc": "oui, p=reject",
+   "verdict": "OK"
+  },
+  "jean-lain.com": {
+   "mx": "OVH (mx1/mx2/mxb.ovh.net)",
+   "spf": "oui",
+   "dmarc": "non",
+   "verdict": "OK mais domaine non utilisé par le groupe a priori — ne pas utiliser"
+  }
+ }
+}

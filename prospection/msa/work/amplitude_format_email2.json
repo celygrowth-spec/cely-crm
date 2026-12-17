@@ -1,0 +1,15 @@
+{
+ "domaines": ["amplitude-auto.com"],
+ "format_observe": "{initiale prénom}{nom}@amplitude-auto.com (minuscules, sans accent ni séparateur)",
+ "exemple": "crebibo@amplitude-auto.com = Chloé REBIBO, Responsable RH du groupe (citée comme responsable de publication dans les mentions légales / CGU du site carrière Softy du groupe)",
+ "source_url": "https://amplitude-groupe.softy.pro/offre/178910-technicien-expert-apres-vente-automobile-h-f",
+ "source_url_2": "https://amplitude-groupe.softy.pro/entreprise/627875",
+ "statut_preuve": "Adresse et nom vus dans l'index du moteur de recherche (requête exacte \"crebibo@amplitude-auto.com\" : 2 pages Softy du groupe). Les deux pages ont expiré depuis (302/404) et la page /legal-notice actuelle n'affiche plus l'adresse : la preuve repose sur l'index, pas sur une copie locale.",
+ "corroboration": "RocketReach, page format e-mail amplitude-auto.com : initiale du prénom + nom (jdoe@) 97,3 %, prénom-nom 1,7 %, prenom.nom 1,0 % (https://rocketreach.co/amplitude-auto-email-format_b47f4028fc54c0c7)",
+ "autres_publiees": "contact@amplitude-auto.com (Facebook du groupe), recrutement@amplitude-auto.com (offre d'emploi, droits RGPD), smarketing@amplitude-auto.com (L'argus), + adresses par site marque-ville@",
+ "dns_mx": "amplitude-auto.mailinblack.com (prio 5)",
+ "dns_spf": "oui",
+ "dns_dmarc": "oui",
+ "dns_verdict": "OK",
+ "dns_detail": "MX MailInBlack : risque de challenge/captcha pour les expéditeurs inconnus ; SPF -all ; DMARC p=none"
+}
