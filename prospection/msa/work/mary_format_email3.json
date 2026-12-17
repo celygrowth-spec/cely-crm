@@ -1,0 +1,25 @@
+{
+ "statut": "INDICE FORT, PAS PREUVE DIRECTE sur mary.fr",
+ "format_observe": "prenom.nom",
+ "domaine_observe": "prepacar.fr (PrépaCar, filiale de préparation de véhicules du groupe Mary)",
+ "exemple": "isabelle.huet@prepacar.fr",
+ "source_url": "https://www.mary.fr/actualites/myjante-de-prepacar",
+ "source_detail": "Actualité du 15/07/2022 sur le site du groupe : « Contactez Isabelle de PrépaCar Caen par mail isabelle.huet@prepacar.fr » (adresse masquée par Cloudflare, décodée)",
+ "pourquoi_applicable_a_mary_fr": [
+  "Même passerelle de messagerie : prepacar.fr, mary.fr, maryautomobiles.fr, groupemary.fr, mdpr.fr, amc-pieces.fr, api-pieces.fr et mary-cycles.fr ont tous le MX Proofpoint mxa/mxb-00b03d01.gslb.pphosted.com (même identifiant client 00b03d01) et un SPF incluant spf-00b03d01.pphosted.com et letsignit (signatures communes).",
+  "Les identifiants Microsoft 365 du tenant 'holdingfranaoismary' sont sur mary.fr : lien SharePoint publié dans le PDF https://docs.mary.fr/doc/cp-journee-alternants.pdf → /personal/communication_interne_mary_fr/ (SharePoint remplace '.' et '@' par '_', donc l'UPN est communication.interne@mary.fr ou communication_interne@mary.fr)."
+ ],
+ "format_propose_mary_fr": "prenom.nom@mary.fr (sans accents, tirets conservés)",
+ "niveau_confiance": "probable — aucune adresse nominative @mary.fr n'a été trouvée publiée. Sources tierces non probantes : prospeo prenom.nom@mary.fr, LeadIQ First.Last@groupemary.fr, ContactOut {f}{last}@mary.fr.",
+ "recommandation": "Garder relationclient@mary.fr en email_a_utiliser ; utiliser email_deduit_candidat (prenom.nom@mary.fr) seulement après un envoi test (sur 3 à 5 contacts) : un rejet net (NDR) de Proofpoint permet de trancher. Une vérification SMTP en ligne ne marchera pas, car Proofpoint accepte souvent tout.",
+ "recherches_negatives": [
+  "toutes les pages du sitemap mary.fr hors offres (335), 150 pages maryautomobiles.fr, 53 offres d'emploi, 46 PDF de presse (texte et métadonnées auteur)",
+  "mdpr.fr, amc-pieces.fr, api-pieces.fr, mary-cycles.fr, mary-moto.fr : uniquement des adresses génériques par site (mdpr.ouest@mdpr.fr, contact-caen@amc-pieces.fr, comptoir.vernon@api-pieces.fr, contact.deauville@mary-cycles.fr…)",
+  "WebSearch '@mary.fr', '@groupemary.fr', '@maryautomobiles.fr', clubs sponsorisés (Rouen Métropole Basket, Périers Cyclisme, Marathon de la Liberté), règlements de jeux, posts LinkedIn de recrutement : aucune adresse nominative",
+  "Wayback Machine bloqué par la politique réseau ; moteurs Bing, DuckDuckGo, Brave et Google en scraping : captcha ou blocage"
+ ],
+ "dns": {
+  "mary.fr": {"mx": "Proofpoint 00b03d01", "spf": "oui (-all)", "dmarc": "oui (p=quarantine)", "verdict": "OK"},
+  "prepacar.fr": {"mx": "Proofpoint 00b03d01", "spf": "oui (-all, outlook + pphosted)", "dmarc": "oui (p=none)", "verdict": "OK"}
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "domaines": [
+  "amplitude-auto.com"
+ ],
+ "format_observe": "{initiale prénom}{nom}@amplitude-auto.com (minuscules, sans accent ni séparateur)",
+ "preuve_en_ligne": {
+  "adresse": "sliebaut@amplitude-auto.com",
+  "page": "https://ccifp.fr/boursedelemploi/le-groupe-amplitude-recherche-4-techniciensne-mecanicienneavec-experience-h-f/",
+  "contexte": "Bourse de l'emploi CCIFP : « Le Groupe Amplitude recherche 4 Techniciens(ne)/Mécanicien(ne) avec expérience H/F », localisation Sens / Melun / Brie-Comte-Robert, « Si vous êtes intéressé veuillez contacter l'adresse suivante : sliebaut@amplitude-auto.com »",
+  "verifie_le": "2026-12-17 (HTTP 200, adresse présente dans la page)",
+  "archive": "http://web.archive.org/web/20260614102638/https://ccifp.fr/boursedelemploi/le-groupe-amplitude-recherche-4-techniciensne-mecanicienneavec-experience-h-f/",
+  "copie_locale": "web_amp/proof3/ccifp_sliebaut.html",
+  "limite": "Titulaire non identifié (S. Liebaut, introuvable sur FullEnrich/LinkedIn) : la page prouve la forme 1 lettre + nom de famille, pas l'identité."
+ },
+ "preuves_index": [
+  {
+   "adresse": "exiberras@amplitude-auto.com",
+   "personne": "Eric XIBERRAS, directeur APV (cité « Personnes à contacter » dans les offres Opel Sens technicien/mécanicien et Opel Auxerre secrétaire APV)",
+   "urls": [
+    "https://opel-sens.amplitude-auto.com/offres-emploi/technicien-mecanicien",
+    "https://opel-auxerre.amplitude-auto.com/offres-emploi/secretaire-apres-vente-a-auxerre-h-f"
+   ],
+   "statut": "pages expirées (redirection error-404 le 2026-12-17), vues dans l'index du moteur ; Eric Xiberras est aujourd'hui Directeur de concession chez Groupe Maurin (FullEnrich)"
+  },
+  {
+   "adresse": "jauribot@amplitude-auto.com",
+   "personne": "Jérémy Auribot, Directeur Stratégie, Transformation & Marketing",
+   "urls": [
+    "https://fr.linkedin.com/posts/groupe-alternance-troyes_groupealternancetroyes-groupealternance-activity-6849275410417496064-b_uz"
+   ],
+   "statut": "post LinkedIn (recrutement chargé(e) de communication en alternance) vu dans l'index ; LinkedIn exige une connexion, texte non récupérable"
+  },
+  {
+   "adresse": "crebibo@amplitude-auto.com",
+   "personne": "Chloé Rebibo, RRH groupe",
+   "urls": [
+    "https://amplitude-groupe.softy.pro/offre/178910-technicien-expert-apres-vente-automobile-h-f"
+   ],
+   "statut": "index uniquement (passe 2)"
+  }
+ ],
+ "corroboration": "RocketReach : jdoe@ 97,3 % (https://rocketreach.co/amplitude-auto-email-format_b47f4028fc54c0c7)",
+ "conclusion": "Format {initiale}{nom} : 1 preuve en ligne vérifiée aujourd'hui (sliebaut@, ccifp.fr) + 3 preuves nominatives concordantes dans l'index (crebibo@, exiberras@, jauribot@). Aucune adresse prenom.nom@ observée.",
+ "noms_composes": "non observé (Das Neves, De Oliveira Neves, Di Giusto : séparateur inconnu → préférer l'e-mail générique du site ou tester)",
+ "dns_mx": "amplitude-auto.mailinblack.com (prio 5)",
+ "dns_spf": "oui",
+ "dns_dmarc": "oui",
+ "dns_verdict": "OK",
+ "dns_detail": "MX MailInBlack (challenge possible pour expéditeur inconnu), SPF -all, DMARC p=none"
+}
